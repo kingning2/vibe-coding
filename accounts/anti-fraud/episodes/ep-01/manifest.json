@@ -1,0 +1,2609 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "ep-01",
+  "account": "anti-fraud",
+  "archetype": "anti-fraud",
+  "title": "借名空壳跨境过账黑灰产拆解",
+  "fps": 30,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDurationSec": 196.752,
+  "assets": {
+    "voiceover": "assets/voiceover.mp3",
+    "bgm": "assets/bgm.mp3",
+    "cover": "assets/cover.png"
+  },
+  "useCharacter": true,
+  "sections": [
+    {
+      "id": "hook",
+      "layer": "hook",
+      "startSec": 0,
+      "endSec": 33.432,
+      "narration": "跨境副业，别只想到代购。今天拆一条更隐蔽的链子：借名空壳卖货链。他们备齐的工具就两样。一沓境外公司注册书，和一份借名合同。38 块收的旧表壳，挂到境外卖 2900 美金，不用露脸、不找客户、不投广告。31 岁男人替人搭了六个卖怀表的页面，44 小时到账 78 万欧元，转头 1600 万被扣。在这之前，他窝在 47 平办公室，十个月流水 430 万，扣完只剩 28 万，还欠 8.2 万尾款。",
+      "shots": [
+        {
+          "id": "s-h1",
+          "layer": "hook",
+          "startSec": 0,
+          "endSec": 6.432,
+          "narration": "跨境副业，别只想到代购。今天拆一条更隐蔽的链子：借名空壳卖货链。",
+          "code": "案卷·S001",
+          "variant": "editorial",
+          "kicker": "案卷 07",
+          "headline": "借名空壳卖货链",
+          "subtitle": "一块旧表壳，怎么卖出 2900 美金？",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / full）：奶油米白纸底，主角动漫插画占满大圆角画框；右上角标识「案卷·S001」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/h1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 0,
+              "atFrame": 0,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "顶部标题上浮出现",
+              "atSec": 0.35,
+              "atFrame": 11,
+              "offsetSec": 0.35,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s1-1",
+          "layer": "hook",
+          "startSec": 6.432,
+          "endSec": 8.064,
+          "narration": "他们备齐的工具就两样。",
+          "kicker": "转场 · 准备工具",
+          "headline": "先备齐两样工具",
+          "subtitle": "注册书 + 借名合同",
+          "variant": "device",
+          "code": "转场",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "转场电脑动画（device-mockup-3d）：3D 笔记本屏幕展示随后画面——一沓境外公司注册书 + 借名合同（与转场后画面一致）；左下角主角头像徽章，底部白色字幕。",
+          "visualAsset": "assets/setup-tools-wide.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 6.432,
+              "atFrame": 193,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 6.682,
+              "atFrame": 200,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 6.932,
+              "atFrame": 208,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s1-1b",
+          "layer": "hook",
+          "startSec": 8.064,
+          "endSec": 11.52,
+          "narration": "一沓境外公司注册书，和一份借名合同。",
+          "variant": "full",
+          "code": "案卷·S002",
+          "scene": "anime-panel",
+          "characterPosition": "bottom-left",
+          "visual": "动漫演绎页（anime-panel / full）：奶油米白纸底大圆角画框，展示与上一镜电脑屏幕相同的画面——一沓境外公司注册书 + 借名合同；底部黑色圆角字幕条。",
+          "visualAsset": "assets/setup-tools-wide.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 8.064,
+              "atFrame": 242,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "画框出现",
+              "atSec": 8.414,
+              "atFrame": 252,
+              "offsetSec": 0.35,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h2-4",
+          "layer": "hook",
+          "startSec": 11.52,
+          "endSec": 18.36,
+          "narration": "38 块收的旧表壳，挂到境外卖 2900 美金，不用露脸、不找客户、不投广告。",
+          "kicker": "模式对比",
+          "headline": "旧表壳卖 2900 美金",
+          "variant": "biglist",
+          "points": [
+            "38 块→2900 美金",
+            "不用露脸",
+            "不找客户·不投广告"
+          ],
+          "code": "案卷·S003",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / biglist）：标题「标价 2900 美金的旧表壳」+ 顺序大编号列表；左下角圆形主角头像徽章，右上角标识「案卷·S005」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 11.52,
+              "atFrame": 346,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 11.77,
+              "atFrame": 353,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 12.02,
+              "atFrame": 361,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h4",
+          "layer": "hook",
+          "startSec": 18.36,
+          "endSec": 25.416,
+          "narration": "31 岁男人替人搭了六个卖怀表的页面，44 小时到账 78 万欧元，转头 1600 万被扣。",
+          "code": "案卷·S004",
+          "emojis": [
+            {
+              "emoji": "❗",
+              "x": 68,
+              "y": 24,
+              "rotate": 10,
+              "atInFrames": 10
+            }
+          ],
+          "variant": "editorial",
+          "kicker": "真实案例",
+          "headline": "红字弹出：1600 万被扣",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / editorial）：奶油米白纸底，主角动漫插画位于左侧大画框，右侧为标题卡；右上角标识「案卷·S009」，底部黑色圆角字幕条。 画面叠加 emoji 拍点（caption-emoji-beat）。",
+          "visualAsset": "assets/anime/h4.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 18.36,
+              "atFrame": 551,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "顶部标题上浮出现",
+              "atSec": 18.71,
+              "atFrame": 561,
+              "offsetSec": 0.35,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "“1600 万被扣”红字弹出时",
+              "atSec": 18.76,
+              "atFrame": 563,
+              "offsetSec": 0.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h5",
+          "layer": "hook",
+          "startSec": 25.416,
+          "endSec": 33.432,
+          "narration": "在这之前，他窝在 47 平办公室，十个月流水 430 万，扣完只剩 28 万，还欠 8.2 万尾款。",
+          "code": "案卷·S005",
+          "variant": "strip",
+          "kicker": "案发之前",
+          "headline": "47 平办公室，熬了 10 个月",
+          "subtitle": "流水 430 万，扣完只剩 28 万",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / strip）：奶油米白纸底，主角动漫插画位于标题下方横幅画框；右上角标识「案卷·S010」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/h5.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 25.416,
+              "atFrame": 762,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "顶部标题上浮出现",
+              "atSec": 25.766,
+              "atFrame": 773,
+              "offsetSec": 0.35,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "layer": "setup",
+      "startSec": 33.432,
+      "endSec": 48.6,
+      "narration": "不用找真实客户，不用货源，只要你会搭页面、肯借名字。整条链分四步：造壳挂价、扩盘借名、换壳转嫁、封口清算。420 亿过一趟，抽六个点，就是 25 亿。",
+      "shots": [
+        {
+          "id": "s-s3",
+          "layer": "setup",
+          "startSec": 33.432,
+          "endSec": 37.464,
+          "narration": "不用找真实客户，不用货源，只要你会搭页面、肯借名字。",
+          "code": "案卷·S006",
+          "variant": "editorial",
+          "kicker": "门槛",
+          "headline": "只要你的手艺和名字",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / editorial）：奶油米白纸底，主角动漫插画位于左侧大画框，右侧为标题卡；右上角标识「案卷·S020」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/s3.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 33.432,
+              "atFrame": 1003,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "顶部标题上浮出现",
+              "atSec": 33.782,
+              "atFrame": 1013,
+              "offsetSec": 0.35,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s4-1",
+          "layer": "setup",
+          "startSec": 37.464,
+          "endSec": 43.728,
+          "narration": "整条链分四步：造壳挂价、扩盘借名、换壳转嫁、封口清算。",
+          "kicker": "拆解路径",
+          "headline": "四步拆解这条链",
+          "variant": "flow",
+          "steps": [
+            {
+              "title": "识局",
+              "description": "造空壳接暗单"
+            },
+            {
+              "title": "拆链",
+              "description": "扩盘借名"
+            },
+            {
+              "title": "留证",
+              "description": "换壳另立门户"
+            },
+            {
+              "title": "设防",
+              "description": "清算落网"
+            }
+          ],
+          "code": "案卷·S007",
+          "itemTimingsSec": [
+            0.81,
+            1.37,
+            1.93,
+            2.5
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / flow）：标题「四步看清这条链」+ 横向步骤流；左下角圆形主角头像徽章，右上角标识「案卷·S021」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 37.464,
+              "atFrame": 1124,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 37.714,
+              "atFrame": 1131,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 37.964,
+              "atFrame": 1139,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s5-1",
+          "layer": "setup",
+          "startSec": 43.728,
+          "endSec": 48.6,
+          "narration": "420 亿过一趟，抽六个点，就是 25 亿。",
+          "kicker": "一个数",
+          "headline": "420 亿过一趟账",
+          "variant": "bars",
+          "subtitle": "抽 6 个点 = 25 亿",
+          "barChart": {
+            "data": [
+              {
+                "label": "过账",
+                "value": 420
+              },
+              {
+                "label": "抽成",
+                "value": 25
+              }
+            ],
+            "title": "420 亿过一趟账",
+            "subtitle": "抽 6 个点 = 25 亿",
+            "highlightLabel": "抽成",
+            "suffix": "亿"
+          },
+          "code": "案卷·S008",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / stat）：大数字 420 亿 · 过账资金；左下角圆形主角头像徽章，右上角标识「案卷·S023」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 43.728,
+              "atFrame": 1312,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 43.978,
+              "atFrame": 1319,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 44.228,
+              "atFrame": 1327,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-1",
+      "layer": "body",
+      "stepTerm": "识局",
+      "startSec": 48.6,
+      "endSec": 90.288,
+      "narration": "第一步，造壳。深夜十一点，佛山南海，他对着电脑发愁：流水 430 万，净剩 28 万。资金大姐约他见面，在餐巾纸上写下一个数：420 亿。只要页面手艺，不用找客户，广告费也不掏。可白掉的饼，底下压着牢门。最容易踩的坑：货真、报关真、税也交足，可被买走的不是货，是你这个人。八份注册文件搭出三个钟表站，38 块的表壳挂 2900 美金，三地订单半夜响个不停。36 小时 400 万到账，结清尾款，他给自己划了条线：到 900 万就停手。",
+      "shots": [
+        {
+          "id": "s-b1-1",
+          "layer": "body",
+          "stepTerm": "识局",
+          "startSec": 48.6,
+          "endSec": 57.84,
+          "narration": "第一步，造壳。深夜十一点，佛山南海，他对着电脑发愁：流水 430 万，净剩 28 万。",
+          "code": "案卷·S009",
+          "variant": "strip",
+          "kicker": "第一步 · 识局",
+          "headline": "深夜 11 点，47 平办公室",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / strip）：奶油米白纸底，主角动漫插画位于标题下方横幅画框；右上角标识「案卷·S025」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b1-1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 48.6,
+              "atFrame": 1458,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "图片画框弹性弹出",
+              "atSec": 48.9,
+              "atFrame": 1467,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "尾款通知单被风吹起时",
+              "atSec": 49.8,
+              "atFrame": 1494,
+              "offsetSec": 1.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-2",
+          "layer": "body",
+          "stepTerm": "识局",
+          "startSec": 57.84,
+          "endSec": 62.496,
+          "narration": "资金大姐约他见面，在餐巾纸上写下一个数：420 亿。",
+          "code": "案卷·S010",
+          "emojis": [
+            {
+              "emoji": "💸",
+              "x": 72,
+              "y": 26,
+              "rotate": 8,
+              "atInFrames": 14
+            }
+          ],
+          "variant": "full",
+          "kicker": "第一步 · 识局",
+          "headline": "纸巾上写着：420 亿",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / full）：奶油米白纸底，主角动漫插画占满大圆角画框；右上角标识「案卷·S026」，底部黑色圆角字幕条。 画面叠加 emoji 拍点（caption-emoji-beat）。",
+          "visualAsset": "assets/anime/b1-2.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 57.84,
+              "atFrame": 1735,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "图片画框弹性弹出",
+              "atSec": 58.14,
+              "atFrame": 1744,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "纸巾上写下 420 亿时",
+              "atSec": 58.64,
+              "atFrame": 1759,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "手机消息亮起时",
+              "atSec": 59.24,
+              "atFrame": 1777,
+              "offsetSec": 1.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-4",
+          "layer": "body",
+          "stepTerm": "识局",
+          "startSec": 62.496,
+          "endSec": 68.736,
+          "narration": "只要页面手艺，不用找客户，广告费也不掏。可白掉的饼，底下压着牢门。",
+          "code": "案卷·S011",
+          "emojis": [
+            {
+              "emoji": "⚠️",
+              "x": 22,
+              "y": 28,
+              "rotate": -8,
+              "atInFrames": 10
+            }
+          ],
+          "variant": "editorial",
+          "kicker": "第一步 · 识局",
+          "headline": "白掉的饼，下面是牢门",
+          "subtitle": "占小便宜，可能坐牢",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / editorial）：奶油米白纸底，主角动漫插画位于左侧大画框，右侧为标题卡；右上角标识「案卷·S029」，底部黑色圆角字幕条。 画面叠加 emoji 拍点（caption-emoji-beat）。",
+          "visualAsset": "assets/anime/b1-4.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 62.496,
+              "atFrame": 1875,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句标题落定",
+              "atSec": 63.196,
+              "atFrame": 1896,
+              "offsetSec": 0.7,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "“底下压着的是牢门”落定时",
+              "atSec": 63.196,
+              "atFrame": 1896,
+              "offsetSec": 0.7,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-6",
+          "layer": "body",
+          "stepTerm": "识局",
+          "startSec": 68.736,
+          "endSec": 75.984,
+          "narration": "最容易踩的坑：货真、报关真、税也交足，可被买走的不是货，是你这个人。",
+          "code": "案卷·S012",
+          "variant": "strip",
+          "kicker": "最容易踩的坑",
+          "headline": "买走的不是货，是你",
+          "subtitle": "货真、报关真、税交足，唯独人是假的",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / strip）：奶油米白纸底，主角动漫插画位于标题下方横幅画框；右上角标识「案卷·S032」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b1-6.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 68.736,
+              "atFrame": 2062,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句标题落定",
+              "atSec": 69.436,
+              "atFrame": 2083,
+              "offsetSec": 0.7,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-7-1",
+          "layer": "body",
+          "stepTerm": "识局",
+          "startSec": 75.984,
+          "endSec": 83.856,
+          "narration": "八份注册文件搭出三个钟表站，38 块的表壳挂 2900 美金，三地订单半夜响个不停。",
+          "kicker": "第一步 · 识局",
+          "headline": "旧表壳挂 2900 美金",
+          "variant": "window",
+          "points": [
+            "8 份注册书",
+            "3 个钟表站",
+            "38 块→2900 美金"
+          ],
+          "code": "案卷·S013",
+          "itemTimingsSec": [
+            1.05,
+            1.4,
+            3.15
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / window）：标题「38 块旧表壳，挂 2900 美金」+ 圆角窗口展示静态动漫场景图 + 要点卡片；左下角圆形主角头像徽章，右上角标识「案卷·S033」，底部白色字幕无底条。",
+          "visualAsset": "assets/step1-watch.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 75.984,
+              "atFrame": 2280,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 76.234,
+              "atFrame": 2287,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 76.484,
+              "atFrame": 2295,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-9-1",
+          "layer": "body",
+          "stepTerm": "识局",
+          "startSec": 83.856,
+          "endSec": 90.288,
+          "narration": "36 小时 400 万到账，结清尾款，他给自己划了条线：到 900 万就停手。",
+          "kicker": "第一步 · 识局",
+          "headline": "36 小时到账 400 万",
+          "variant": "stat",
+          "stat": {
+            "value": 400,
+            "suffix": " 万",
+            "label": "36 小时到账",
+            "caption": "等值外币进收款账户"
+          },
+          "code": "案卷·S014",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / stat）：大数字 400 万 · 36 小时到账；左下角圆形主角头像徽章，右上角标识「案卷·S035」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 83.856,
+              "atFrame": 2516,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 84.106,
+              "atFrame": 2523,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 84.356,
+              "atFrame": 2531,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "layer": "body",
+      "stepTerm": "拆链",
+      "startSec": 90.288,
+      "endSec": 118.32,
+      "narration": "第二步，扩盘。他租下老厂房整层，招 18 个新人分三组，手里 320 张执照。流水蹿到亿级：头月 2.3 亿，次月 6.8 亿，私人账户 6400 万。第四个月，马耳他弹来红字：冻结 2.7 亿。老崔翻脸：六个点不是技术费，是买你伸手接这一笔。避坑点：你以为只是借个名，其实你是链上唯一被灯照着的人。",
+      "shots": [
+        {
+          "id": "s-b2-1-1",
+          "layer": "body",
+          "stepTerm": "拆链",
+          "startSec": 90.288,
+          "endSec": 97.104,
+          "narration": "第二步，扩盘。他租下老厂房整层，招 18 个新人分三组，手里 320 张执照。",
+          "kicker": "第二步 · 拆链",
+          "headline": "扩租老厂房",
+          "variant": "window",
+          "points": [
+            "老厂房整层",
+            "320 张执照",
+            "18 个新人"
+          ],
+          "code": "案卷·S015",
+          "itemTimingsSec": [
+            0.92,
+            1.58,
+            2.25
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / window）：标题「老厂房整层，新人分三组」+ 圆角窗口展示静态动漫场景图 + 要点卡片；左下角圆形主角头像徽章，右上角标识「案卷·S040」，底部白色字幕无底条。",
+          "visualAsset": "assets/step2-factory.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 90.288,
+              "atFrame": 2709,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 90.538,
+              "atFrame": 2716,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 90.788,
+              "atFrame": 2724,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-2-1",
+          "layer": "body",
+          "stepTerm": "拆链",
+          "startSec": 97.104,
+          "endSec": 103.776,
+          "narration": "流水蹿到亿级：头月 2.3 亿，次月 6.8 亿，私人账户 6400 万。",
+          "kicker": "第二步 · 拆链",
+          "headline": "流水蹿到亿级",
+          "variant": "bars",
+          "barChart": {
+            "data": [
+              {
+                "label": "头月",
+                "value": 2.3
+              },
+              {
+                "label": "次月",
+                "value": 6.8
+              },
+              {
+                "label": "私户",
+                "value": 0.64
+              }
+            ],
+            "title": "流水蹿到亿级",
+            "subtitle": "头月 2.3 亿 → 次月 6.8 亿 → 私户 6400 万",
+            "highlightLabel": "次月",
+            "suffix": "亿"
+          },
+          "code": "案卷·S016",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / stat）：大数字 2.3 亿 · 头月流水；左下角圆形主角头像徽章，右上角标识「案卷·S044」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 97.104,
+              "atFrame": 2913,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 97.354,
+              "atFrame": 2921,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 97.604,
+              "atFrame": 2928,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-3",
+          "layer": "body",
+          "stepTerm": "拆链",
+          "startSec": 103.776,
+          "endSec": 108.024,
+          "narration": "第四个月，马耳他弹来红字：冻结 2.7 亿。",
+          "code": "案卷·S017",
+          "variant": "editorial",
+          "kicker": "第二步 · 拆链",
+          "headline": "马耳他冻结 2.7 亿",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / editorial）：奶油米白纸底，主角动漫插画位于左侧大画框，右侧为标题卡；右上角标识「案卷·S046」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b2-3.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 103.776,
+              "atFrame": 3113,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "顶部标题上浮出现",
+              "atSec": 104.126,
+              "atFrame": 3124,
+              "offsetSec": 0.35,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "马耳他红字弹出时",
+              "atSec": 104.276,
+              "atFrame": 3128,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-4",
+          "layer": "body",
+          "stepTerm": "拆链",
+          "startSec": 108.024,
+          "endSec": 113.088,
+          "narration": "老崔翻脸：六个点不是技术费，是买你伸手接这一笔。",
+          "code": "案卷·S018",
+          "variant": "strip",
+          "kicker": "摊牌",
+          "headline": "6 个点不是技术费，是让你顶罪",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / strip）：奶油米白纸底，主角动漫插画位于标题下方横幅画框；右上角标识「案卷·S047」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b2-4.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 108.024,
+              "atFrame": 3241,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句标题落定",
+              "atSec": 108.724,
+              "atFrame": 3262,
+              "offsetSec": 0.7,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "“六个点不是技术费”落定时",
+              "atSec": 108.824,
+              "atFrame": 3265,
+              "offsetSec": 0.8,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-6",
+          "layer": "body",
+          "stepTerm": "拆链",
+          "startSec": 113.088,
+          "endSec": 118.32,
+          "narration": "避坑点：你以为只是借个名，其实你是链上唯一被灯照着的人。",
+          "code": "案卷·S019",
+          "variant": "full",
+          "kicker": "避坑点",
+          "headline": "你只是“借个名”？",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / full）：奶油米白纸底，主角动漫插画占满大圆角画框；右上角标识「案卷·S051」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b2-6.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 113.088,
+              "atFrame": 3393,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "第 1 条要点勾出",
+              "atSec": 113.588,
+              "atFrame": 3408,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "第 2 条要点勾出",
+              "atSec": 114.038,
+              "atFrame": 3421,
+              "offsetSec": 0.95,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "第 3 条要点勾出",
+              "atSec": 114.488,
+              "atFrame": 3435,
+              "offsetSec": 1.4,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "layer": "body",
+      "stepTerm": "留证",
+      "startSec": 118.32,
+      "endSec": 153.744,
+      "narration": "第三步，换壳。他飞吉隆坡，42 万雇七人技术组，注册六家离岸行，法人全是陌生人。每批旧木家具都配齐装箱单、提单和完税凭证，一条完整出口链就成了。他绕过秦叔，在苏州老宅推过去 40 页方案，答应一年 140 亿，条件是踢秦叔出局。11 个月后，他管着 1700 家借名行，买下独栋，却还住月租 3200 的老小区。最反常识的坑：转手出去的风险不会消失，只会沿签字线原路找回来。",
+      "shots": [
+        {
+          "id": "s-b3-2-1",
+          "layer": "body",
+          "stepTerm": "留证",
+          "startSec": 118.32,
+          "endSec": 126.576,
+          "narration": "第三步，换壳。他飞吉隆坡，42 万雇七人技术组，注册六家离岸行，法人全是陌生人。",
+          "kicker": "第三步 · 留证",
+          "headline": "飞吉隆坡，42 万雇技术组",
+          "variant": "map-flight",
+          "mapFlight": {
+            "from": [
+              113.12,
+              23.02
+            ],
+            "fromLabel": "佛山",
+            "to": [
+              101.6869,
+              3.139
+            ],
+            "toLabel": "吉隆坡"
+          },
+          "code": "案卷·S020",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / window）：标题「吉隆坡，42 万雇七人技术组」+ 圆角窗口展示静态动漫场景图 + 要点卡片；左下角圆形主角头像徽章，右上角标识「案卷·S053」，底部白色字幕无底条。",
+          "visualAsset": "assets/step3-kl.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 118.32,
+              "atFrame": 3550,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 118.57,
+              "atFrame": 3557,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 118.82,
+              "atFrame": 3565,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-3-1",
+          "layer": "body",
+          "stepTerm": "留证",
+          "startSec": 126.576,
+          "endSec": 132.84,
+          "narration": "每批旧木家具都配齐装箱单、提单和完税凭证，一条完整出口链就成了。",
+          "kicker": "第三步 · 留证",
+          "headline": "一条“完整”出口链",
+          "variant": "flow",
+          "steps": [
+            "装箱单",
+            "提单",
+            "完税凭证"
+          ],
+          "code": "案卷·S021",
+          "itemTimingsSec": [
+            0.55,
+            1.76,
+            2.75
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / flow）：标题「一条“完整”出口链」+ 横向步骤流；左下角圆形主角头像徽章，右上角标识「案卷·S056」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 126.576,
+              "atFrame": 3797,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 126.826,
+              "atFrame": 3805,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 127.076,
+              "atFrame": 3812,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-4",
+          "layer": "body",
+          "stepTerm": "留证",
+          "startSec": 132.84,
+          "endSec": 140.472,
+          "narration": "他绕过秦叔，在苏州老宅推过去 40 页方案，答应一年 140 亿，条件是踢秦叔出局。",
+          "code": "案卷·S022",
+          "variant": "strip",
+          "kicker": "第三步 · 留证",
+          "headline": "苏州老宅：40 页方案换 140 亿",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / strip）：奶油米白纸底，主角动漫插画位于标题下方横幅画框；右上角标识「案卷·S058」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b3-4.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 132.84,
+              "atFrame": 3985,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "图片画框弹性弹出",
+              "atSec": 133.14,
+              "atFrame": 3994,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "40 页方案推到对方面前时",
+              "atSec": 133.84,
+              "atFrame": 4015,
+              "offsetSec": 1,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-6-1",
+          "layer": "body",
+          "stepTerm": "留证",
+          "startSec": 140.472,
+          "endSec": 146.904,
+          "narration": "11 个月后，他管着 1700 家借名行，买下独栋，却还住月租 3200 的老小区。",
+          "kicker": "第三步 · 留证",
+          "headline": "1700 家借名行",
+          "variant": "stat",
+          "stat": {
+            "value": 1700,
+            "suffix": " 家",
+            "label": "借名行",
+            "caption": "11 个月后的规模"
+          },
+          "code": "案卷·S023",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / stat）：大数字 1700 家 · 借名行；左下角圆形主角头像徽章，右上角标识「案卷·S060」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 140.472,
+              "atFrame": 4214,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 140.722,
+              "atFrame": 4222,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 140.972,
+              "atFrame": 4229,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-8",
+          "layer": "body",
+          "stepTerm": "留证",
+          "startSec": 146.904,
+          "endSec": 153.744,
+          "narration": "最反常识的坑：转手出去的风险不会消失，只会沿签字线原路找回来。",
+          "code": "案卷·S024",
+          "emojis": [
+            {
+              "emoji": "⚠️",
+              "x": 74,
+              "y": 26,
+              "rotate": 6,
+              "atInFrames": 12
+            }
+          ],
+          "variant": "strip",
+          "kicker": "最反常识的坑",
+          "headline": "转出去的风险，原路回来",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / strip）：奶油米白纸底，主角动漫插画位于标题下方横幅画框；右上角标识「案卷·S066」，底部黑色圆角字幕条。 画面叠加 emoji 拍点（caption-emoji-beat）。",
+          "visualAsset": "assets/anime/b3-8.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 146.904,
+              "atFrame": 4407,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句标题落定",
+              "atSec": 147.604,
+              "atFrame": 4428,
+              "offsetSec": 0.7,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "layer": "body",
+      "stepTerm": "设防",
+      "startSec": 153.744,
+      "endSec": 181.824,
+      "narration": "第四步，清算。十八天后阿坤被带走，审讯室里摆出回执、仓库钥匙、报关扫码枪。同一天，三条收款通路亮红灯，2.4 亿垫款冻在闸口。霍老板只回七个字：别乱动，等我说。41 个国家的资金同时亮起红点，连成一张网。最后一笔 3.8 亿，只有你能签；倒计时归零，钱转向了母亲的名字。",
+      "shots": [
+        {
+          "id": "s-b4-1-1",
+          "layer": "body",
+          "stepTerm": "设防",
+          "startSec": 153.744,
+          "endSec": 155.376,
+          "narration": "第四步，清算。",
+          "kicker": "CHAPTER 04",
+          "headline": "清算",
+          "subtitle": "这条链最终怎么崩",
+          "variant": "chapter",
+          "chapterNo": "04",
+          "code": "案卷·S025",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / chapter）：超大章节号「04」+ 标题「清算」；左下角圆形主角头像徽章，右上角标识「案卷·S067」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 153.744,
+              "atFrame": 4612,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 153.994,
+              "atFrame": 4620,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 154.244,
+              "atFrame": 4627,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-2-1",
+          "layer": "body",
+          "stepTerm": "设防",
+          "startSec": 155.376,
+          "endSec": 161.64,
+          "narration": "十八天后阿坤被带走，审讯室里摆出回执、仓库钥匙、报关扫码枪。",
+          "kicker": "第四步 · 设防",
+          "headline": "审讯室里的三件东西",
+          "variant": "window",
+          "points": [
+            "回执",
+            "仓库钥匙",
+            "扫码枪"
+          ],
+          "code": "案卷·S026",
+          "itemTimingsSec": [
+            1.05,
+            3.15,
+            3.5
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / window）：标题「审讯室里的三件东西」+ 圆角窗口展示静态动漫场景图 + 要点卡片；左下角圆形主角头像徽章，右上角标识「案卷·S068」，底部白色字幕无底条。",
+          "visualAsset": "assets/step4-evidence.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 155.376,
+              "atFrame": 4661,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 155.626,
+              "atFrame": 4669,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 155.876,
+              "atFrame": 4676,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-3-1",
+          "layer": "body",
+          "stepTerm": "设防",
+          "startSec": 161.64,
+          "endSec": 167.28,
+          "narration": "同一天，三条收款通路亮红灯，2.4 亿垫款冻在闸口。",
+          "kicker": "第四步 · 设防",
+          "headline": "2.4 亿冻在闸口",
+          "variant": "stat",
+          "stat": {
+            "value": 2.4,
+            "decimals": 1,
+            "suffix": " 亿",
+            "label": "垫款被冻",
+            "caption": "三条收款路同时红灯"
+          },
+          "code": "案卷·S027",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / stat）：大数字 2.4 亿 · 垫款冻在闸口；左下角圆形主角头像徽章，右上角标识「案卷·S070」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 161.64,
+              "atFrame": 4849,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 161.89,
+              "atFrame": 4857,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 162.14,
+              "atFrame": 4864,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-4",
+          "layer": "body",
+          "stepTerm": "设防",
+          "startSec": 167.28,
+          "endSec": 170.736,
+          "narration": "霍老板只回七个字：别乱动，等我说。",
+          "code": "案卷·S028",
+          "variant": "full",
+          "kicker": "第四步 · 设防",
+          "headline": "“别乱动，等我说”",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / full）：奶油米白纸底，主角动漫插画占满大圆角画框；右上角标识「案卷·S071」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b4-4.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 167.28,
+              "atFrame": 5018,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句标题落定",
+              "atSec": 167.98,
+              "atFrame": 5039,
+              "offsetSec": 0.7,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "加密手机抖动时",
+              "atSec": 167.78,
+              "atFrame": 5033,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-6-4",
+          "layer": "body",
+          "stepTerm": "设防",
+          "startSec": 170.736,
+          "endSec": 174.768,
+          "narration": "41 个国家的资金同时亮起红点，连成一张网。",
+          "kicker": "第四步 · 设防",
+          "headline": "41 国连成一张网",
+          "variant": "map-markers",
+          "mapFlight": {
+            "from": [
+              113.12,
+              23.02
+            ],
+            "markers": [
+              [
+                116.4,
+                39.9
+              ],
+              [
+                121.5,
+                25
+              ],
+              [
+                103.8,
+                1.35
+              ],
+              [
+                100.5,
+                13.75
+              ],
+              [
+                106.8,
+                -6.2
+              ],
+              [
+                77.2,
+                28.6
+              ],
+              [
+                72.9,
+                19.1
+              ],
+              [
+                55.3,
+                25.2
+              ],
+              [
+                46.7,
+                24.7
+              ],
+              [
+                31.2,
+                30
+              ],
+              [
+                28,
+                -26.2
+              ],
+              [
+                36.8,
+                -1.3
+              ],
+              [
+                3.4,
+                6.5
+              ],
+              [
+                -0.1,
+                51.5
+              ],
+              [
+                2.35,
+                48.85
+              ],
+              [
+                13.4,
+                52.5
+              ],
+              [
+                37.6,
+                55.75
+              ],
+              [
+                29,
+                41
+              ],
+              [
+                -3.7,
+                40.4
+              ],
+              [
+                12.5,
+                41.9
+              ],
+              [
+                18.1,
+                59.3
+              ],
+              [
+                -74,
+                40.7
+              ],
+              [
+                -79.4,
+                43.6
+              ],
+              [
+                -99.1,
+                19.4
+              ],
+              [
+                -46.6,
+                -23.5
+              ],
+              [
+                -58.4,
+                -34.6
+              ],
+              [
+                -70.7,
+                -33.4
+              ],
+              [
+                151.2,
+                -33.9
+              ],
+              [
+                174.8,
+                -41.3
+              ],
+              [
+                44.4,
+                33.3
+              ],
+              [
+                35.2,
+                31.8
+              ],
+              [
+                15,
+                45.8
+              ],
+              [
+                19,
+                47.5
+              ],
+              [
+                -6.9,
+                62
+              ],
+              [
+                10.75,
+                59.9
+              ],
+              [
+                24.9,
+                60.2
+              ],
+              [
+                25.5,
+                45.94
+              ],
+              [
+                23.7,
+                38
+              ],
+              [
+                28.6,
+                43.2
+              ],
+              [
+                -7.6,
+                33.6
+              ],
+              [
+                18.42,
+                -33.92
+              ]
+            ]
+          },
+          "code": "案卷·S029",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / quote）：标题「地图上的一张网」+ 居中金句；左下角圆形主角头像徽章，右上角标识「案卷·S076」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 170.736,
+              "atFrame": 5122,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 170.986,
+              "atFrame": 5130,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 171.236,
+              "atFrame": 5137,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-9",
+          "layer": "body",
+          "stepTerm": "设防",
+          "startSec": 174.768,
+          "endSec": 181.824,
+          "narration": "最后一笔 3.8 亿，只有你能签；倒计时归零，钱转向了母亲的名字。",
+          "code": "案卷·S030",
+          "variant": "full",
+          "kicker": "第四步 · 设防",
+          "headline": "最后一笔，转到母亲名下",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / full）：奶油米白纸底，主角动漫插画占满大圆角画框；右上角标识「案卷·S081」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/b4-9.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 174.768,
+              "atFrame": 5243,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "顶部标题上浮出现",
+              "atSec": 175.118,
+              "atFrame": 5254,
+              "offsetSec": 0.35,
+              "status": "pending"
+            },
+            {
+              "id": "ding",
+              "name": "完成提示 ding",
+              "category": "ui",
+              "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
+              "trigger": "屏幕跳出“确认已完成”时",
+              "atSec": 175.368,
+              "atFrame": 5261,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "最后一笔转向母亲名字时收束",
+              "atSec": 176.368,
+              "atFrame": 5291,
+              "offsetSec": 1.6,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "layer": "outro",
+      "startSec": 181.824,
+      "endSec": 196.752,
+      "narration": "这套逻辑能识破任何不出本钱、不找客户、只借你名字的活。记住：只缺真实买家、还按过账金额分你高点的，多半不是生意。只借你名字和手艺的活，先停三秒。清单放最后，记得收藏。",
+      "shots": [
+        {
+          "id": "s-o1-1",
+          "layer": "outro",
+          "startSec": 181.824,
+          "endSec": 186.672,
+          "narration": "这套逻辑能识破任何不出本钱、不找客户、只借你名字的活。",
+          "kicker": "防骗自查",
+          "headline": "三句话识破同类活",
+          "variant": "biglist",
+          "points": [
+            "不出本钱",
+            "不找客户",
+            "只借名字和手艺"
+          ],
+          "code": "案卷·S031",
+          "itemTimingsSec": [
+            1.05,
+            1.85,
+            2.65
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（info-board / biglist）：标题「同一套逻辑，识破同类套路」+ 顺序大编号列表；左下角圆形主角头像徽章，右上角标识「案卷·S082」，底部白色字幕无底条。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "trigger": "切页入场",
+              "atSec": 181.824,
+              "atFrame": 5455,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "trigger": "标题 / 卡片出现",
+              "atSec": 182.074,
+              "atFrame": 5462,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "trigger": "标题落定",
+              "atSec": 182.324,
+              "atFrame": 5470,
+              "offsetSec": 0.5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-o2",
+          "layer": "outro",
+          "startSec": 186.672,
+          "endSec": 192.312,
+          "narration": "记住：只缺真实买家、还按过账金额分你高点的，多半不是生意。",
+          "code": "案卷·S032",
+          "variant": "editorial",
+          "kicker": "记住一点",
+          "headline": "只缺真买家，还抽你高点数",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / editorial）：奶油米白纸底，主角动漫插画位于左侧大画框，右侧为标题卡；右上角标识「案卷·S085」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/o2.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 186.672,
+              "atFrame": 5600,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句标题落定",
+              "atSec": 187.372,
+              "atFrame": 5621,
+              "offsetSec": 0.7,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-o4",
+          "layer": "outro",
+          "startSec": 192.312,
+          "endSec": 196.752,
+          "narration": "只借你名字和手艺的活，先停三秒。清单放最后，记得收藏。",
+          "code": "案卷·S033",
+          "variant": "strip",
+          "kicker": "防骗自查",
+          "headline": "只借你名字和手艺的活，先停三秒",
+          "scene": "anime-panel",
+          "visual": "动漫演绎页（anime-panel / strip）：奶油米白纸底，主角动漫插画位于标题下方横幅画框；右上角标识「案卷·S089」，底部黑色圆角字幕条。",
+          "visualAsset": "assets/anime/o4.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 192.312,
+              "atFrame": 5769,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "记忆句标题落定",
+              "atSec": 192.812,
+              "atFrame": 5784,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "ding",
+              "name": "完成提示 ding",
+              "category": "ui",
+              "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
+              "trigger": "CTA 按钮组装完成",
+              "atSec": 193.512,
+              "atFrame": 5805,
+              "offsetSec": 1.2,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "收尾记忆句落定",
+              "atSec": 193.012,
+              "atFrame": 5790,
+              "offsetSec": 0.7,
+              "status": "pending"
+            },
+            {
+              "id": "ding",
+              "name": "完成提示 ding",
+              "category": "ui",
+              "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
+              "trigger": "CTA 按钮组装完成时",
+              "atSec": 193.812,
+              "atFrame": 5814,
+              "offsetSec": 1.5,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "startSec": 0,
+      "endSec": 2.3,
+      "text": "跨境副业别只想到代购"
+    },
+    {
+      "startSec": 2.3,
+      "endSec": 6.432,
+      "text": "今天拆一条更隐蔽的链子借名空壳卖货链"
+    },
+    {
+      "startSec": 6.43,
+      "endSec": 8.064,
+      "text": "他们备齐的工具就两样"
+    },
+    {
+      "startSec": 8.06,
+      "endSec": 10,
+      "text": "一沓境外公司注册书"
+    },
+    {
+      "startSec": 10,
+      "endSec": 11.52,
+      "text": "和一份借名合同"
+    },
+    {
+      "startSec": 11.52,
+      "endSec": 13.29,
+      "text": "38 块收的旧表壳",
+      "emphasis": [
+        "38 块"
+      ]
+    },
+    {
+      "startSec": 13.29,
+      "endSec": 16.59,
+      "text": "挂到境外卖 2900 美金不用露脸",
+      "emphasis": [
+        "2900 美金"
+      ]
+    },
+    {
+      "startSec": 16.59,
+      "endSec": 18.36,
+      "text": "不找客户不投广告"
+    },
+    {
+      "startSec": 18.36,
+      "endSec": 21.6,
+      "text": "31 岁男人替人搭了六个卖怀表的页面",
+      "emphasis": [
+        "31 岁"
+      ]
+    },
+    {
+      "startSec": 21.6,
+      "endSec": 23.7,
+      "text": "44 小时到账 78 万欧元",
+      "emphasis": [
+        "44 小时",
+        "78 万"
+      ]
+    },
+    {
+      "startSec": 23.7,
+      "endSec": 25.416,
+      "text": "转头 1600 万被扣",
+      "emphasis": [
+        "1600 万"
+      ]
+    },
+    {
+      "startSec": 25.42,
+      "endSec": 28.31,
+      "text": "在这之前他窝在 47 平办公室"
+    },
+    {
+      "startSec": 28.31,
+      "endSec": 30.32,
+      "text": "十个月流水 430 万",
+      "emphasis": [
+        "430 万"
+      ]
+    },
+    {
+      "startSec": 30.32,
+      "endSec": 33.432,
+      "text": "扣完只剩 28 万还欠 82 万尾款",
+      "emphasis": [
+        "28 万",
+        "82 万"
+      ]
+    },
+    {
+      "startSec": 33.43,
+      "endSec": 36.73,
+      "text": "不用找真实客户不用货源只要你会搭页面"
+    },
+    {
+      "startSec": 36.73,
+      "endSec": 37.464,
+      "text": "肯借名字"
+    },
+    {
+      "startSec": 37.46,
+      "endSec": 42.59,
+      "text": "整条链分四步造壳挂价扩盘借名换壳转嫁"
+    },
+    {
+      "startSec": 42.59,
+      "endSec": 43.728,
+      "text": "封口清算"
+    },
+    {
+      "startSec": 43.73,
+      "endSec": 47.08,
+      "text": "420 亿过一趟抽六个点",
+      "emphasis": [
+        "420 亿"
+      ]
+    },
+    {
+      "startSec": 47.08,
+      "endSec": 48.6,
+      "text": "就是 25 亿",
+      "emphasis": [
+        "25 亿"
+      ]
+    },
+    {
+      "startSec": 48.6,
+      "endSec": 52.64,
+      "text": "第一步造壳深夜十一点佛山南海"
+    },
+    {
+      "startSec": 52.64,
+      "endSec": 56.4,
+      "text": "他对着电脑发愁流水 430 万",
+      "emphasis": [
+        "430 万"
+      ]
+    },
+    {
+      "startSec": 56.4,
+      "endSec": 57.84,
+      "text": "净剩 28 万",
+      "emphasis": [
+        "28 万"
+      ]
+    },
+    {
+      "startSec": 57.84,
+      "endSec": 61.65,
+      "text": "资金大姐约他见面在餐巾纸上写下一个数"
+    },
+    {
+      "startSec": 61.65,
+      "endSec": 62.496,
+      "text": "420 亿",
+      "emphasis": [
+        "420 亿"
+      ]
+    },
+    {
+      "startSec": 62.5,
+      "endSec": 66.29,
+      "text": "只要页面手艺不用找客户广告费也不掏"
+    },
+    {
+      "startSec": 66.29,
+      "endSec": 68.736,
+      "text": "可白掉的饼底下压着牢门"
+    },
+    {
+      "startSec": 68.74,
+      "endSec": 72.62,
+      "text": "最容易踩的坑货真报关真税也交足"
+    },
+    {
+      "startSec": 72.62,
+      "endSec": 75.984,
+      "text": "可被买走的不是货是你这个人"
+    },
+    {
+      "startSec": 75.98,
+      "endSec": 78.82,
+      "text": "八份注册文件搭出三个钟表站"
+    },
+    {
+      "startSec": 78.82,
+      "endSec": 81.67,
+      "text": "38 块的表壳挂 2900 美金",
+      "emphasis": [
+        "38 块",
+        "2900 美金"
+      ]
+    },
+    {
+      "startSec": 81.67,
+      "endSec": 83.856,
+      "text": "三地订单半夜响个不停"
+    },
+    {
+      "startSec": 83.86,
+      "endSec": 86.86,
+      "text": "36 小时 400 万到账结清尾款",
+      "emphasis": [
+        "36 小时",
+        "400 万"
+      ]
+    },
+    {
+      "startSec": 86.86,
+      "endSec": 90.288,
+      "text": "他给自己划了条线到 900 万就停手",
+      "emphasis": [
+        "900 万"
+      ]
+    },
+    {
+      "startSec": 90.29,
+      "endSec": 93.24,
+      "text": "第二步扩盘他租下老厂房整层"
+    },
+    {
+      "startSec": 93.24,
+      "endSec": 95.29,
+      "text": "招 18 个新人分三组",
+      "emphasis": [
+        "18 个"
+      ]
+    },
+    {
+      "startSec": 95.29,
+      "endSec": 97.104,
+      "text": "手里 320 张执照",
+      "emphasis": [
+        "320 张"
+      ]
+    },
+    {
+      "startSec": 97.1,
+      "endSec": 100.04,
+      "text": "流水蹿到亿级头月 23 亿",
+      "emphasis": [
+        "23 亿"
+      ]
+    },
+    {
+      "startSec": 100.04,
+      "endSec": 103.776,
+      "text": "次月 68 亿私人账户 6400 万",
+      "emphasis": [
+        "68 亿",
+        "6400 万"
+      ]
+    },
+    {
+      "startSec": 103.78,
+      "endSec": 108.024,
+      "text": "第四个月马耳他弹来红字冻结 27 亿",
+      "emphasis": [
+        "27 亿"
+      ]
+    },
+    {
+      "startSec": 108.02,
+      "endSec": 110.91,
+      "text": "老崔翻脸六个点不是技术费"
+    },
+    {
+      "startSec": 110.91,
+      "endSec": 113.088,
+      "text": "是买你伸手接这一笔"
+    },
+    {
+      "startSec": 113.09,
+      "endSec": 115.39,
+      "text": "避坑点你以为只是借个名"
+    },
+    {
+      "startSec": 115.39,
+      "endSec": 118.32,
+      "text": "其实你是链上唯一被灯照着的人"
+    },
+    {
+      "startSec": 118.32,
+      "endSec": 120.82,
+      "text": "第三步换壳他飞吉隆坡"
+    },
+    {
+      "startSec": 120.82,
+      "endSec": 124.82,
+      "text": "42 万雇七人技术组注册六家离岸行",
+      "emphasis": [
+        "42 万"
+      ]
+    },
+    {
+      "startSec": 124.82,
+      "endSec": 126.576,
+      "text": "法人全是陌生人"
+    },
+    {
+      "startSec": 126.58,
+      "endSec": 129.17,
+      "text": "每批旧木家具都配齐装箱单"
+    },
+    {
+      "startSec": 129.17,
+      "endSec": 132.84,
+      "text": "提单和完税凭证一条完整出口链就成了"
+    },
+    {
+      "startSec": 132.84,
+      "endSec": 133.96,
+      "text": "他绕过秦叔"
+    },
+    {
+      "startSec": 133.96,
+      "endSec": 136.88,
+      "text": "在苏州老宅推过去 40 页方案",
+      "emphasis": [
+        "40 页"
+      ]
+    },
+    {
+      "startSec": 136.88,
+      "endSec": 140.472,
+      "text": "答应一年 140 亿条件是踢秦叔出局",
+      "emphasis": [
+        "140 亿"
+      ]
+    },
+    {
+      "startSec": 140.47,
+      "endSec": 141.44,
+      "text": "11 个月后",
+      "emphasis": [
+        "11 个"
+      ]
+    },
+    {
+      "startSec": 141.44,
+      "endSec": 144.37,
+      "text": "他管着 1700 家借名行买下独栋",
+      "emphasis": [
+        "1700 家"
+      ]
+    },
+    {
+      "startSec": 144.37,
+      "endSec": 146.904,
+      "text": "却还住月租 3200 的老小区"
+    },
+    {
+      "startSec": 146.9,
+      "endSec": 151.05,
+      "text": "最反常识的坑转手出去的风险不会消失"
+    },
+    {
+      "startSec": 151.05,
+      "endSec": 153.744,
+      "text": "只会沿签字线原路找回来"
+    },
+    {
+      "startSec": 153.74,
+      "endSec": 155.376,
+      "text": "第四步清算"
+    },
+    {
+      "startSec": 155.38,
+      "endSec": 159.48,
+      "text": "十八天后阿坤被带走审讯室里摆出回执"
+    },
+    {
+      "startSec": 159.48,
+      "endSec": 161.64,
+      "text": "仓库钥匙报关扫码枪"
+    },
+    {
+      "startSec": 161.64,
+      "endSec": 164.86,
+      "text": "同一天三条收款通路亮红灯"
+    },
+    {
+      "startSec": 164.86,
+      "endSec": 167.28,
+      "text": "24 亿垫款冻在闸口",
+      "emphasis": [
+        "24 亿"
+      ]
+    },
+    {
+      "startSec": 167.28,
+      "endSec": 170.736,
+      "text": "霍老板只回七个字别乱动等我说"
+    },
+    {
+      "startSec": 170.74,
+      "endSec": 173.71,
+      "text": "41 个国家的资金同时亮起红点",
+      "emphasis": [
+        "41 个"
+      ]
+    },
+    {
+      "startSec": 173.71,
+      "endSec": 174.768,
+      "text": "连成一张网"
+    },
+    {
+      "startSec": 174.77,
+      "endSec": 178.03,
+      "text": "最后一笔 38 亿只有你能签",
+      "emphasis": [
+        "38 亿"
+      ]
+    },
+    {
+      "startSec": 178.03,
+      "endSec": 181.824,
+      "text": "倒计时归零钱转向了母亲的名字"
+    },
+    {
+      "startSec": 181.82,
+      "endSec": 185.25,
+      "text": "这套逻辑能识破任何不出本钱不找客户"
+    },
+    {
+      "startSec": 185.25,
+      "endSec": 186.672,
+      "text": "只借你名字的活"
+    },
+    {
+      "startSec": 186.67,
+      "endSec": 188.47,
+      "text": "记住只缺真实买家"
+    },
+    {
+      "startSec": 188.47,
+      "endSec": 192.312,
+      "text": "还按过账金额分你高点的多半不是生意"
+    },
+    {
+      "startSec": 192.31,
+      "endSec": 195.01,
+      "text": "只借你名字和手艺的活先停三秒"
+    },
+    {
+      "startSec": 195.01,
+      "endSec": 196.752,
+      "text": "清单放最后记得收藏"
+    }
+  ],
+  "bgm": {
+    "needed": true,
+    "status": "ready",
+    "path": "assets/bgm.mp3",
+    "trackTitle": "暗流 · 案卷纪实",
+    "mood": "冷峻、悬疑、克制的纪实电子底色，不抢口播",
+    "style": "minimal dark ambient / documentary underscore：低频 synth pad 铺底 + 稀疏脉冲 + 轻金属质感打击点缀",
+    "tempoBpm": 84,
+    "durationSec": 522.1,
+    "loop": true,
+    "volume": {
+      "bgmUnderVoice": "0.10–0.14（约 -22dB 至 -17dB，压在人声之下）",
+      "ducking": "口播时压低；镜头间留白 / 抓人停顿可抬到约 0.18 再回落",
+      "fadeInSec": 2,
+      "fadeOutSec": 3
+    },
+    "instrumentation": [
+      "低频 synth pad",
+      "脉冲合成器",
+      "稀疏鼓点 / 心跳底噪",
+      "金属敲击点缀"
+    ],
+    "avoid": [
+      "欢快旋律",
+      "人声歌词 / 哼唱",
+      "强节奏电子舞曲",
+      "高频刺耳音色盖过口播"
+    ],
+    "sections": [
+      {
+        "pageId": "hook",
+        "intensity": "中低 → 中",
+        "note": "悬疑铺底；到“1600 万被扣”处轻微抬升一下再回落。"
+      },
+      {
+        "pageId": "setup",
+        "intensity": "低 → 中低",
+        "note": "解释性段落，保持平稳脉冲，给数字与清单留空间。"
+      },
+      {
+        "pageId": "step-1",
+        "intensity": "中低",
+        "note": "案卷推进感；办公室与订单段落可加一层轻微电子脉冲。"
+      },
+      {
+        "pageId": "step-2",
+        "intensity": "中 → 中高",
+        "note": "“六个点不是技术费”摊牌处推高一层。"
+      },
+      {
+        "pageId": "step-3",
+        "intensity": "中",
+        "note": "冷静克制，茶室与远洋段落减少打击，保留 pad。"
+      },
+      {
+        "pageId": "step-4",
+        "intensity": "中高 → 高潮",
+        "note": "清算倒计时逐步抬升；确认键与“转向母亲名字”处达到全片最高，随后骤停留白。"
+      },
+      {
+        "pageId": "outro",
+        "intensity": "低 → 收束",
+        "note": "回落到克制的 pad 铺底，结尾淡出 3 秒。"
+      }
+    ],
+    "generationPrompt": "生成一段约 8 分 42 秒的暗黑纪实 / 悬疑氛围纯音乐背景，冷峻克制，低频 synth pad 铺底，稀疏脉冲与轻金属打击点缀，速度约 84 BPM，无人声、无歌词、无强旋律高潮，适合中文口播旁白长时间铺底，结尾可自然淡出。",
+    "note": "本次不调用任何 API；bgm 状态 pending，确认页面脚本后再生成或选取，并写入 manifest.assets.bgm = \"assets/bgm.mp3\"。现有渲染器仅在 assets.bgm 存在时以 0.12 音量循环播放，分段强弱与 ducking 需后续支持。",
+    "generatedBy": "local ffmpeg synthesis (ChatCut music generation unavailable on current plan)",
+    "generatedNote": "按原 BGM 描述在本地合成：82~110Hz 低频 pad + 84 BPM（0.714s）稀疏脉冲 + 轻金属泛音点缀，淡入 2s / 淡出 3s；无配音时渲染音量 0.6，有配音时 0.12。"
+  },
+  "assumptions": [
+    "精华版：按用户要求浓缩到 3–5 分钟，仅保留原口播的核心事实与四步骨架（33 个镜头，约 900 字）。",
+    "素材复用：沿用现有 24 张动漫演绎插画、场景静图、地图与 BGM，不重新生成图片素材。",
+    "配音：将使用账号固定 TTS 云健（edge / zh-CN-YunjianNeural，speed 1.0）逐镜头生成并重算时间轴。",
+    "BGM 为本地合成；逐镜头音效仍为设计清单，渲染层未播放。",
+    "配音：使用账号固定 TTS 云健（微软云在线语音）（zh-CN-YunjianNeural，speed 1）逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 229.46s。",
+    "配音：使用账号固定 TTS 云健（微软云在线语音）（zh-CN-YunjianNeural，speed 1）逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 229.58s。",
+    "配音：使用账号固定 TTS 云健（微软云在线语音）（zh-CN-YunjianNeural，speed 1）逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 229.68s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 201.24s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 196.75s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 196.75s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 196.75s。"
+  ]
+}

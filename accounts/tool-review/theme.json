@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "slug": "tool-review",
+  "name": "工具测评 / 效率复盘",
+  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "palette": {
+    "background": "#F7F7F5",
+    "surface": "#FFFFFF",
+    "text": "#16181D",
+    "muted": "#6B7280",
+    "accent": "#0F766E",
+    "warning": "#D97706",
+    "danger": "#DC2626"
+  },
+  "typography": {
+    "titleFont": "Noto Sans SC",
+    "bodyFont": "Noto Sans SC",
+    "titleWeight": 800,
+    "bodyWeight": 500,
+    "titleSizePx": 84,
+    "bodySizePx": 50,
+    "lineHeight": 1.35
+  },
+  "captions": {
+    "position": "bottom",
+    "safeBottomPx": 240,
+    "maxLines": 2,
+    "maxCharsPerLine": 15,
+    "color": "#16181D",
+    "highlightColor": "#0F766E",
+    "background": "rgba(255, 255, 255, 0.9)",
+    "emphasisUnit": "keyword",
+    "style": "浅底圆角卡片 + 深色字，关键词用青色强调"
+  },
+  "components": {
+    "preferred": [
+      { "role": "hook", "kind": "结论先行的评分卡 / 耗时对比数字" },
+      { "role": "setup", "kind": "测试条件卡（任务 / 样本量 / 口径）" },
+      { "role": "body", "kind": "对比表 / 评分条 / 实测记录表 / 成本折算卡" },
+      { "role": "outro", "kind": "决策清单（适合谁 / 不适合谁）+ 固定免责声明" }
+    ],
+    "avoid": ["娱乐化表情包", "未标条件的夸张对比条", "贬低式红叉贴图"]
+  },
+  "fixedAssets": {
+    "character": { "id": "", "name": "", "kind": "", "source": "", "sheet": "", "status": "unset" },
+    "tts": { "provider": "", "voiceId": "", "name": "", "speed": 1.0, "status": "unset" }
+  },
+  "motion": {
+    "pace": "克制有序：硬切 + 表格逐行出现，少弹跳",
+    "defaultTransition": "cut",
+    "maxTransitionFrames": 8
+  }
+}

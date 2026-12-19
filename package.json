@@ -1,0 +1,53 @@
+{
+  "name": "vibe-coding-matrix-repo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-manifests.mjs",
+    "dev": "node scripts/sync-manifests.mjs && remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render": "node scripts/render-episode.mjs",
+    "image": "node scripts/generate-image.mjs",
+    "visual": "node scripts/generate-visual.mjs",
+    "pose": "node scripts/generate-character-pose.mjs",
+    "char-gif": "node scripts/generate-character-gif.mjs",
+    "anime": "node scripts/generate-anime-scene.mjs",
+    "compile-visual": "node scripts/compile-visual-script.mjs",
+    "build": "node scripts/sync-manifests.mjs && remotion bundle src/index.ts",
+    "ui:doctor": "remotion-ui doctor --json",
+    "ui:search": "remotion-ui search",
+    "ui:add": "remotion-ui add",
+    "voice:doubao": "node scripts/generate-voiceover-doubao.mjs",
+    "cover": "python scripts/generate-cover.py",
+    "build:episode": "node scripts/build-episode.mjs",
+    "sfx": "node scripts/generate-sfx.mjs",
+    "bgm": "node scripts/generate-bgm.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/gif": "4.0.550",
+    "@remotion/google-fonts": "^4.0.550",
+    "@remotion/paths": "^4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/three": "^4.0.550",
+    "@turf/turf": "^7.5.1",
+    "@volcengine/ark-runtime": "^1.0.13",
+    "maplibre-gl": "^6.23.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "^4.0.550",
+    "three": "^0.187.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}

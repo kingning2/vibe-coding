@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "files": {
+    "src/remotion/lib/caption-utils.ts": {
+      "component": "caption-utils",
+      "sha256": "fb6a4223f5d5b8edfeeccdccf6ff423d125d446ff8e976546f24ceac9f0edc8a"
+    },
+    "src/remotion/lib/chart-utils.ts": {
+      "component": "chart-utils",
+      "sha256": "8fac98981aeb6f27570acd15b627f90e0b2f2fbe69086d0339b553353b306e1f"
+    },
+    "src/remotion/lib/code-syntax.tsx": {
+      "component": "code-syntax",
+      "sha256": "78b8e973d606d0c147d13ac432c66fddb73720c029f101eab6210923c2c52ca8"
+    },
+    "src/remotion/lib/gpu.ts": {
+      "component": "gpu",
+      "sha256": "f91f234e540953d33daaabeee3196ec805c44362bfae99ea45200ac33a79eb9d"
+    },
+    "src/remotion/lib/layout.ts": {
+      "component": "layout",
+      "sha256": "344c03c20506938f69d914e76e177e439066f73c6342c35d0b844c5b4406baae"
+    },
+    "src/remotion/lib/map-utils.ts": {
+      "component": "map-utils",
+      "sha256": "7cec40e6e668e5af21db7263067eb897e85ed2635dd2f9c3ce78dd7c15a2daa5"
+    },
+    "src/remotion/lib/motion-tokens.ts": {
+      "component": "motion-tokens",
+      "sha256": "3d7f6f57a50006183aebdb62b923f5e4411a2327a60dcc653eb6c0f1047cb6af"
+    },
+    "src/remotion/lib/path-utils.ts": {
+      "component": "path-utils",
+      "sha256": "1b55a04cca8244d7307b4afba73f5da923ecd5bfa23bf90eed9ea141a569d773"
+    },
+    "src/remotion/lib/text-emphasis.ts": {
+      "component": "text-emphasis",
+      "sha256": "25bb162e85d1af969b6180b44086b27d7d9b9ada065a97ea364305fae364e633"
+    },
+    "src/remotion/lib/text-fit-utils.ts": {
+      "component": "text-fit-utils",
+      "sha256": "6a3a94566ed28278e3a099d128bc6415c1e7355db326c34ecfde72527cf75a43"
+    },
+    "src/remotion/lib/timing.ts": {
+      "component": "timing",
+      "sha256": "54b974faf4eafe45cd9195e362e602c81044286791815e0554b50bf15f2c6ae2"
+    },
+    "src/remotion/primitives/animated-noise-grain.tsx": {
+      "component": "animated-noise-grain",
+      "sha256": "5bfb822f80d5cca88047a4972067ebf8a617c1d5b7e5da0cbe2d48db23f18dee"
+    },
+    "src/remotion/primitives/caption-emoji-beat.tsx": {
+      "component": "caption-emoji-beat",
+      "sha256": "a515015e43c1b7055cf7213d56ce7c1cee5add1f8e38cb0b6dd1dd55b8005c26"
+    },
+    "src/remotion/primitives/caption-highlight.tsx": {
+      "component": "caption-highlight",
+      "sha256": "550165cd2e1143e89730a9402adc213a072a14fe0d1aded332d81e6b9374ea20"
+    },
+    "src/remotion/primitives/dynamic-grid.tsx": {
+      "component": "dynamic-grid",
+      "sha256": "acaf382a1d76090d82be0ce702e32cccefcde80501004ef501e778cbe88702af"
+    },
+    "src/remotion/primitives/karaoke-captions.tsx": {
+      "component": "karaoke-captions",
+      "sha256": "8ab465f81c007dad8e5eaf6fdc19cfe8b16cd522c55fb0e5b52281668550af06"
+    },
+    "src/remotion/primitives/light-rays.tsx": {
+      "component": "light-rays",
+      "sha256": "d09878264cc0dc63a519b38d02edce54d575f5fe024e9649fb2a75a93b3e3444"
+    },
+    "src/remotion/primitives/line-chart-draw.tsx": {
+      "component": "line-chart-draw",
+      "sha256": "038ec7e797309ac40bb22bf4d11762071db80fb5a0156f6c2588463a269af945"
+    },
+    "src/remotion/primitives/map-markers.tsx": {
+      "component": "map-markers",
+      "sha256": "e7e2df7c5bf85b41b6682263b1c7c354202308eed34000f3b23ce75e4a68cd6b"
+    },
+    "src/remotion/primitives/map-route.tsx": {
+      "component": "map-route",
+      "sha256": "1002b8a8e843255fcd2a626c98bea6bdef16a373499d73a06fd76663e675cc8a"
+    },
+    "src/remotion/scenes/animated-bar-chart/index.tsx": {
+      "component": "animated-bar-chart",
+      "sha256": "029426a384d1b11032c15bb5c52dac13ce0bdb4f1e712478b503583a86ee9ebc"
+    },
+    "src/remotion/scenes/auto-fit-title/index.tsx": {
+      "component": "auto-fit-title",
+      "sha256": "a7da36683042156836a77ebc2255eaff01fe3f56d2cb31cf6a3f8e50080aac77"
+    },
+    "src/remotion/scenes/caption-scene/index.tsx": {
+      "component": "caption-scene",
+      "sha256": "bba288fdee840d784000634a0f005844aa50ca967ece45a290a51aacfcd740fd"
+    },
+    "src/remotion/scenes/countdown-timer/index.tsx": {
+      "component": "countdown-timer",
+      "sha256": "fd506abe5e636e023868acb92ea2fa23a1b9f395defa1d0c24606e22fb39cab2"
+    },
+    "src/remotion/scenes/device-mockup-3d/index.tsx": {
+      "component": "device-mockup-3d",
+      "sha256": "31b2d66e0c46ae21a8e7ac3ed271b2dc28b31ed0fc8cc001e4f60fefd3dd0696"
+    },
+    "src/remotion/scenes/end-card/index.tsx": {
+      "component": "end-card",
+      "sha256": "24bc403ac4b019d3267fbe5a7135e247200d112dc9779ecd0cbd41b1467dfd55"
+    },
+    "src/remotion/scenes/feature-list/index.tsx": {
+      "component": "feature-list",
+      "sha256": "2e7f2284013893a70225988d8c57b0afae19695c2b61015e80bca1010ed2d518"
+    },
+    "src/remotion/scenes/hook-card/index.tsx": {
+      "component": "hook-card",
+      "sha256": "0b92d8485b2d02d44e11b22ac8ae2bf6d9a02dd2e8f855682c5e72e96652249b"
+    },
+    "src/remotion/scenes/map-flight/index.tsx": {
+      "component": "map-flight",
+      "sha256": "c7fb9b4f78ab33dd0210186428dfd6c902a0d6cb86306e2f0ccb005748c1cfa4"
+    },
+    "src/remotion/scenes/metric-ticker/index.tsx": {
+      "component": "metric-ticker",
+      "sha256": "02052714a6f706edeba06e54d00b7ffcbd5ff8cd6d7a8635fa830309d5d871b1"
+    },
+    "src/remotion/scenes/stat-card/index.tsx": {
+      "component": "stat-card",
+      "sha256": "9a94ede9a1ca6feddea8bb28060ebfb558b2074553c05b7fa30e913e78757f30"
+    },
+    "src/remotion/scenes/timeline-steps/index.tsx": {
+      "component": "timeline-steps",
+      "sha256": "89f8e25e264f071fe621f1a3709452a565e7e1cda372765e65374888f17a7342"
+    }
+  }
+}

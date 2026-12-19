@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "slug": "anti-fraud",
+  "name": "反诈 / 黑灰产揭露",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "palette": {
+    "background": "#0B0F14",
+    "surface": "#131A22",
+    "text": "#F2F4F7",
+    "muted": "#94A3B8",
+    "accent": "#F5A524",
+    "danger": "#E5484D",
+    "success": "#2F9E6E",
+    "paper": "#F3F1E8",
+    "paperInk": "#2B2A26"
+  },
+  "typography": {
+    "titleFont": "Noto Sans SC",
+    "bodyFont": "Noto Sans SC",
+    "titleWeight": 900,
+    "bodyWeight": 500,
+    "titleSizePx": 64,
+    "bodySizePx": 26,
+    "lineHeight": 1.3
+  },
+  "captions": {
+    "position": "bottom",
+    "safeBottomPx": 40,
+    "maxLines": 2,
+    "maxCharsPerLine": 18,
+    "color": "#FFFFFF",
+    "highlightColor": "#F5A524",
+    "background": "rgba(0, 0, 0, 0.86)",
+    "emphasisUnit": "keyword",
+    "style": "底部居中字幕：浅色动漫画面用黑色圆角底条+白字；深色信息屏用无底白字+阴影；关键词强调色高亮"
+  },
+  "components": {
+    "preferred": [
+      {
+        "role": "story",
+        "kind": "奶油底大画框的日系动漫主角演绎画面（anime-panel）"
+      },
+      {
+        "role": "info",
+        "kind": "深色网格信息屏：章节号 / 步骤卡 / 数据 / 窗口（info-board）"
+      },
+      {
+        "role": "hook",
+        "kind": "案卷编号式大标题 + 事实锚点数字"
+      },
+      {
+        "role": "outro",
+        "kind": "自查清单结尾图 + 固定免责声明"
+      }
+    ],
+    "avoid": [
+      "高饱和卡通贴纸",
+      "夸张彩带 / 礼花",
+      "娱乐化表情包",
+      "强迫式转发贴片",
+      "写实摄影风素材"
+    ]
+  },
+  "fixedAssets": {
+    "character": {
+      "id": "hero",
+      "name": "hero（白圆头连帽卫衣主角·动漫版）",
+      "kind": "image",
+      "source": "D:/Desktop/vibe-coding/accounts/anti-fraud/fixed-assets/hero-anime.png",
+      "sheet": "D:/Desktop/vibe-coding/accounts/anti-fraud/fixed-assets/hero-anime-sheet.png",
+      "status": "set"
+    },
+    "tts": {
+      "provider": "doubao",
+      "model": "doubao-seed-tts-2.0",
+      "voiceId": "zh_male_liufei_uranus_bigtts",
+      "name": "刘飞 2.0（豆包语音合成 2.0）",
+      "speed": 1.0,
+      "status": "set"
+    }
+  },
+  "motion": {
+    "pace": "交叉溶解为主（旧画面淡出残影、新画面淡入）+ 轻微缩放/位移；动漫画面缓慢推镜；电视屏质感叠加",
+    "defaultTransition": "mixed",
+    "maxTransitionFrames": 14
+  }
+}
