@@ -131,6 +131,15 @@ export const InfoBoard: React.FC<InfoBoardProps> = ({
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const u = width / 1920;
+  const deviceUiOpacity =
+    variant === "device" && durationFrames
+      ? interpolate(
+          frame,
+          [Math.floor(durationFrames * 0.55), Math.floor(durationFrames * 0.86)],
+          [1, 0],
+          CLAMP,
+        )
+      : 1;
 
   const isChapter =
     variant === "chapter" ||
@@ -217,7 +226,7 @@ export const InfoBoard: React.FC<InfoBoardProps> = ({
         fontSize: Math.round(21 * u),
         letterSpacing: "0.18em",
         color: mutedColor,
-        opacity: 0.75,
+        opacity: 0.75 * (variant === "device" ? deviceUiOpacity : 1),
       }}
     >
       {code}
@@ -349,7 +358,7 @@ export const InfoBoard: React.FC<InfoBoardProps> = ({
     return (
       <div style={{ width, height, position: "relative", overflow: "hidden", background: backgroundColor, fontFamily: FONT }}>
         <DeviceMockup3D src={mediaSrc} durationFrames={durationFrames} screenAspect={16 / 9} />
-        <div style={{ position: "absolute", left: Math.round(72 * u), top: Math.round(46 * u), maxWidth: Math.round(1100 * u), pointerEvents: "none", zIndex: 5 }}>
+        <div style={{ position: "absolute", left: Math.round(72 * u), top: Math.round(46 * u), maxWidth: Math.round(1100 * u), pointerEvents: "none", zIndex: 5, opacity: deviceUiOpacity }}>
           {kicker ? (
             <div style={{ color: accentColor, fontFamily: MONO, fontSize: Math.round(24 * u), letterSpacing: "0.16em", fontWeight: 700, marginBottom: Math.round(10 * u) }}>
               {kicker}

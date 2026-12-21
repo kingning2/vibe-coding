@@ -9,9 +9,6 @@
     "typecheck": "tsc --noEmit",
     "render": "node scripts/render-episode.mjs",
     "image": "node scripts/generate-image.mjs",
-    "visual": "node scripts/generate-visual.mjs",
-    "pose": "node scripts/generate-character-pose.mjs",
-    "char-gif": "node scripts/generate-character-gif.mjs",
     "anime": "node scripts/generate-anime-scene.mjs",
     "compile-visual": "node scripts/compile-visual-script.mjs",
     "build": "node scripts/sync-manifests.mjs && remotion bundle src/index.ts",
@@ -22,7 +19,10 @@
     "cover": "python scripts/generate-cover.py",
     "build:episode": "node scripts/build-episode.mjs",
     "sfx": "node scripts/generate-sfx.mjs",
-    "bgm": "node scripts/generate-bgm.mjs"
+    "bgm": "node scripts/generate-bgm.mjs",
+    "admin:dev": "npm --prefix admin run dev",
+    "admin:build": "npm --prefix admin run build",
+    "admin:preview": "npm --prefix admin run preview"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

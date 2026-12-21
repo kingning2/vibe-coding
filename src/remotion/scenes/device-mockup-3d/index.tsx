@@ -384,36 +384,83 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const SET_DOWN = Easing.bezier(0.16, 1, 0.3, 1);
 const IN_OUT = Easing.inOut(Easing.sin);
 
+const FOV = 34;
+
+/**
+ * Camera pose where the open screen fills the whole viewport (perpendicular
+ * to the lid, pushed slightly past the edges so the bezel/rounded corners sit
+ * outside the frame). The next shot shows the same image, so the cut reads as
+ * one continuous push-in.
+ */
+function screenFillPose(aspect: number, canvasAspect: number): { position: Vec3; target: Vec3 } {
+  const screenH = SCREEN_W / aspect;
+  const lidH = screenH + BEZEL_TOP + BEZEL_CHIN;
+  const baseD = lidH * 0.98;
+  const yPivot = BASE_T + LID_T / 2 + KEY_CLEARANCE;
+  const zPivot = -baseD / 2 + LID_T / 2;
+  const py = lidH / 2 + (BEZEL_CHIN - BEZEL_TOP) / 2;
+  const pz = LID_T / 2 + 0.002;
+  const a = LID_OPEN;
+  const cy = yPivot + py * Math.cos(a) - pz * Math.sin(a);
+  const cz = zPivot + py * Math.sin(a) + pz * Math.cos(a);
+  const ny = -Math.sin(a);
+  const nz = Math.cos(a);
+  const halfFov = Math.tan((FOV / 2) * (Math.PI / 180));
+  const dist =
+    Math.max((screenH / 2) / halfFov, (SCREEN_W / 2) / (halfFov * canvasAspect)) * 0.96;
+  return {
+    position: [0, cy + ny * dist, cz + nz * dist],
+    target: [0, cy, cz],
+  };
+}
+
+const mix3 = (a: Vec3, b: Vec3, t: number): Vec3 => [
+  a[0] + (b[0] - a[0]) * t,
+  a[1] + (b[1] - a[1]) * t,
+  a[2] + (b[2] - a[2]) * t,
+];
+
 /**
  * Every value is a pure function of the frame. Beat 1 sets the laptop down and
- * opens the lid; beat 2 turns it and pushes in. A small linear drift runs under
- * both so the last frame still moves — an ease-out over the whole clip parks
- * the shot by the midpoint.
+ * opens the lid; beat 2 turns it; beat 3 eases the camera straight into the
+ * screen until the screen image fills the whole frame at the last frame.
  */
-const useShot = (durationInFrames: number) => {
+const useShot = (durationInFrames: number, aspect: number, canvasAspect: number) => {
   const frame = useCurrentFrame();
   const last = Math.max(2, durationInFrames - 1);
-  const turnStart = Math.min(40, Math.floor(last * 0.3));
+  const turnStart = Math.min(20, Math.floor(last * 0.22));
   const drift = interpolate(frame, [0, last], [0, 1], clamp);
   const turn = interpolate(frame, [turnStart, last], [0, 1], { ...clamp, easing: IN_OUT });
   const settle = interpolate(frame, [0, Math.min(44, last)], [0, 1], { ...clamp, easing: SET_DOWN });
-  const lid = interpolate(frame, [Math.min(6, last - 1), Math.min(56, last)], [0, 1], {
+  const lid = interpolate(frame, [Math.min(5, last - 1), Math.min(56, last)], [0, 1], {
     ...clamp,
     easing: Easing.inOut(Easing.cubic),
   });
-
+  const immerseStart = Math.floor(last * 0.42);
+  const immerse = interpolate(frame, [immerseStart, last], [0, 1], {
+    ...clamp,
+    easing: Easing.inOut(Easing.cubic),
+  });
+  const fill = screenFillPose(aspect, canvasAspect);
+  const baseCam: Vec3 = [
+    0,
+    interpolate(settle, [0, 1], [2.5, 1.7]) - turn * 0.2,
+    6.2 - turn * 1.1 - drift * 0.2,
+  ];
+  const baseTarget: Vec3 = [
+    0,
+    interpolate(lid, [0, 1], [0.35, 0.95]) - turn * 0.05,
+    -0.2,
+  ];
   return {
-    lift: interpolate(settle, [0, 1], [0.45, 0]),
-    lidAngle: interpolate(lid, [0, 1], [LID_CLOSED, LID_OPEN]),
-    yaw: -0.55 + turn * 0.7 + drift * 0.12,
-    camera: [
-      0,
-      interpolate(settle, [0, 1], [2.5, 1.7]) - turn * 0.2,
-      6.2 - turn * 1.1 - drift * 0.2,
-    ] as Vec3,
-    // The target rises with the lid, so a closed laptop is not parked in the
-    // bottom third of the frame under empty space.
-    target: [0, interpolate(lid, [0, 1], [0.35, 0.95]) - turn * 0.05, -0.2] as Vec3,
+    lift: interpolate(settle, [0, 1], [0.45, 0]) * (1 - immerse),
+    lidAngle:
+      interpolate(lid, [0, 1], [LID_CLOSED, LID_OPEN]) * (1 - immerse) +
+      LID_OPEN * immerse,
+    yaw: (-0.55 + turn * 0.7 + drift * 0.12) * (1 - immerse),
+    camera: mix3(baseCam, fill.position, immerse),
+    target: mix3(baseTarget, fill.target, immerse),
+    immerse,
   };
 };
 
@@ -431,10 +478,14 @@ export const DeviceMockup3D: React.FC<DeviceMockup3DProps> = ({
 }) => {
   const { width, height, durationInFrames: compositionDuration } = useVideoConfig();
   const { texture, release } = useScreenTexture(src);
-  const shot = useShot(durationFrames ?? compositionDuration);
   const image = texture?.image as { width?: number; height?: number } | undefined;
   const imageAspect = image?.width && image?.height ? image.width / image.height : undefined;
   const aspect = screenAspect ?? imageAspect ?? DEFAULT_ASPECT;
+  const shot = useShot(
+    durationFrames ?? compositionDuration,
+    aspect,
+    width / height,
+  );
   // The screen geometry has its own aspect (16:9 here); crop the texture like
   // CSS `object-fit: cover` so a square illustration is not stretched.
   if (texture && imageAspect) {
@@ -451,7 +502,7 @@ export const DeviceMockup3D: React.FC<DeviceMockup3DProps> = ({
     <AbsoluteFill
       style={{ background: `radial-gradient(ellipse at 50% 40%, ${glowColor}, ${backgroundColor} 72%)` }}
     >
-      <ThreeCanvas width={width} height={height} camera={{ position: shot.camera, fov: 34 }}>
+      <ThreeCanvas width={width} height={height} camera={{ position: shot.camera, fov: FOV }}>
         <CameraRig position={shot.camera} target={shot.target} />
         <ScreenReady texture={texture} onReady={release} />
         {/* Lightformers build the env map locally; presets fetch HDRIs from a CDN. */}
@@ -475,7 +526,7 @@ export const DeviceMockup3D: React.FC<DeviceMockup3DProps> = ({
             texture={texture}
             aspect={aspect}
             bodyColor={bodyColor}
-            glare={safeGlare}
+            glare={safeGlare * (1 - shot.immerse)}
             lidAngle={shot.lidAngle}
           />
         </group>

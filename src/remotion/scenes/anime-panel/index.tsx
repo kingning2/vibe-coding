@@ -94,7 +94,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
     transform: `translate(${translateX}px, ${translateY}px) scale(${scale})`,
   };
 
-  const codeEl = (
+  const codeEl = code ? (
     <div
       style={{
         position: "absolute",
@@ -107,9 +107,9 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
         opacity: 0.62,
       }}
     >
-      {code ?? "案卷"}
+      {code}
     </div>
-  );
+  ) : null;
 
   const grainLayer = (
     <AnimatedNoiseGrain

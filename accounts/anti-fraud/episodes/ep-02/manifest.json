@@ -1,0 +1,4661 @@
+{
+  "schemaVersion": 1,
+  "episodeId": "ep-02",
+  "account": "anti-fraud",
+  "archetype": "anti-fraud",
+  "title": "《互助卡》灰产拆解：拿互助金圈钱的套路",
+  "code": "案卷 08 · 互助卡",
+  "fps": 30,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "totalDurationSec": 286.392,
+  "assets": {
+    "voiceover": "assets/voiceover.mp3",
+    "bgm": "assets/bgm.mp3",
+    "cover": "assets/cover.png"
+  },
+  "useCharacter": true,
+  "sections": [
+    {
+      "id": "hook",
+      "layer": "hook",
+      "startSec": 0,
+      "endSec": 20.232,
+      "narration": "假合同骗两千四百人。卷走两千一百万。他哭着求退四万二。你只抬了抬眼皮。催款通知红字六十三万。十平米隔断房，泡面味，你上了限高名单。今天拆解《互助卡》：拿互助金圈钱的灰产。先停一手，这是整条骗局最关键的破口。",
+      "shots": [
+        {
+          "id": "s-h1",
+          "layer": "hook",
+          "startSec": 0,
+          "endSec": 2.04,
+          "narration": "假合同骗两千四百人。",
+          "variant": "editorial",
+          "kicker": "案卷 08 · 反诈拆解",
+          "headline": "《互助卡》灰产",
+          "subtitle": "假合同骗两千四百人，卷走两千一百万",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角坐在办公桌后冷漠地抬了抬眼皮；桌前手机亮着红色催款通知，桌角堆着假合同与泡面桶。",
+          "visualAsset": "assets/anime/h1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 0,
+              "atFrame": 0,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "标题出现",
+              "atSec": 0.25,
+              "atFrame": 8,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "两千四百人落定",
+              "atSec": 1.1,
+              "atFrame": 33,
+              "offsetSec": 1.1,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h2",
+          "layer": "hook",
+          "startSec": 2.04,
+          "endSec": 4.872,
+          "narration": "卷走两千一百万。他哭着求退四万二。",
+          "variant": "device",
+          "kicker": "案卷 08 · 互助卡",
+          "headline": "假合同卷走两千一百万",
+          "subtitle": "他哭着求退四万二",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "3D 笔记本转场（device）：开场第 3 秒推入 3D 笔记本，屏幕展示「狭小隔断房 + 假合同 + 红色催款手机」宽屏动漫画面（与下一镜全屏同一张图 opening-wide.png）；左下角主角徽章。",
+          "visualAsset": "assets/opening-wide.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "3D 笔记本转场",
+              "atSec": 2.04,
+              "atFrame": 61,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "两千一百万落定",
+              "atSec": 2.29,
+              "atFrame": 69,
+              "offsetSec": 0.25,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "求退款来电",
+              "atSec": 4.14,
+              "atFrame": 124,
+              "offsetSec": 2.1,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h3",
+          "layer": "hook",
+          "startSec": 4.872,
+          "endSec": 9.288,
+          "narration": "你只抬了抬眼皮。催款通知红字六十三万。",
+          "variant": "full",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（full）：全屏大圆角画框展示与开场 3D 笔记本屏幕同一张图——主角蜷坐在狭小隔断房，桌上堆着假合同与泡面桶，手机亮着红色催款通知。",
+          "visualAsset": "assets/opening-wide.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "转场衔接",
+              "atSec": 4.872,
+              "atFrame": 146,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "你只抬了抬眼皮",
+              "atSec": 5.472,
+              "atFrame": 164,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "红字六十三万",
+              "atSec": 7.272,
+              "atFrame": 218,
+              "offsetSec": 2.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h4",
+          "layer": "hook",
+          "startSec": 9.288,
+          "endSec": 13.152,
+          "narration": "十平米隔断房，泡面味，你上了限高名单。",
+          "variant": "stat",
+          "kicker": "案发前",
+          "headline": "红字催款：-63 万",
+          "stat": {
+            "value": 63,
+            "prefix": "-",
+            "suffix": " 万",
+            "label": "催款通知",
+            "caption": "十平米隔断房 · 限高名单"
+          },
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（stat）：超大数字 -63 万滚动落定，下方标注十平米隔断房与限高名单；左下角圆形主角徽章。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 9.288,
+              "atFrame": 279,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "数字滚动",
+              "atSec": 9.588,
+              "atFrame": 288,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "限高名单",
+              "atSec": 11.488,
+              "atFrame": 345,
+              "offsetSec": 2.2,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "落定",
+              "atSec": 12.488,
+              "atFrame": 375,
+              "offsetSec": 3.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h5",
+          "layer": "hook",
+          "startSec": 13.152,
+          "endSec": 16.776,
+          "narration": "今天拆解《互助卡》：拿互助金圈钱的灰产。",
+          "variant": "strip",
+          "kicker": "案卷 08 · 反诈拆解",
+          "headline": "《互助卡》：拿互助金圈钱",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角举起一张印着互助图案的卡片对着光端详，卡片泛着金光，主角眼神警觉。",
+          "visualAsset": "assets/anime/h3.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 13.152,
+              "atFrame": 395,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "标题出现",
+              "atSec": 13.552,
+              "atFrame": 407,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "灰产定性落定",
+              "atSec": 15.352,
+              "atFrame": 461,
+              "offsetSec": 2.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-h6",
+          "layer": "hook",
+          "startSec": 16.776,
+          "endSec": 20.232,
+          "narration": "先停一手，这是整条骗局最关键的破口。",
+          "variant": "biglist",
+          "kicker": "先停一手",
+          "headline": "整条骗局最关键的破口",
+          "points": [
+            "假合同卷走两千一百万",
+            "押金不进公司账",
+            "合同写：会员互助不是保险"
+          ],
+          "itemTimingsSec": [
+            0.4,
+            1.2,
+            2
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（biglist）：超大编号 01/02/03 三条要点依次点亮，右侧水印大数字；左下角主角徽章。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 16.776,
+              "atFrame": 503,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "三条要点依次出现",
+              "atSec": 17.176,
+              "atFrame": 515,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "破口落定",
+              "atSec": 18.976,
+              "atFrame": 569,
+              "offsetSec": 2.2,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "layer": "setup",
+      "startSec": 20.232,
+      "endSec": 46.344,
+      "narration": "老孟来电，背景全是喊单声：提成五成，当天现金。你推开冷库铁门。二楼三十八人戴耳麦喊单，墙上只有一张手写入账榜。老孟给你两百人名单和话术稿，印着三家大公司标志，排版歪得反常。名单专挑急着上船的人，少打听，按稿念。这条链分四步：识局、拆链、留证、设防。",
+      "shots": [
+        {
+          "id": "s-s1-1",
+          "layer": "setup",
+          "startSec": 20.232,
+          "endSec": 26.88,
+          "narration": "老孟来电，背景全是喊单声：提成五成，当天现金。你推开冷库铁门。",
+          "variant": "editorial",
+          "kicker": "筹备 · 入局",
+          "headline": "提成五成，当天现金",
+          "subtitle": "推开冷库铁门",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角站在冷库铁门前用力推开大门，门缝透出二楼灯光与密密麻麻的喊单声浪，主角神情决绝。",
+          "visualAsset": "assets/anime/s1-1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 20.232,
+              "atFrame": 607,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "老孟来电",
+              "atSec": 20.632,
+              "atFrame": 619,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "当天现金",
+              "atSec": 22.832,
+              "atFrame": 685,
+              "offsetSec": 2.6,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "推开冷库铁门",
+              "atSec": 25.032,
+              "atFrame": 751,
+              "offsetSec": 4.8,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s1-2",
+          "layer": "setup",
+          "startSec": 26.88,
+          "endSec": 31.944,
+          "narration": "二楼三十八人戴耳麦喊单，墙上只有一张手写入账榜。",
+          "variant": "strip",
+          "kicker": "冷库二楼",
+          "headline": "38 个人戴耳麦喊单",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角站在二楼入口俯视，三十八个戴耳麦的销售挤在电脑前举着电话喊单，墙上贴着一张手写入账榜。",
+          "visualAsset": "assets/anime/s1-2.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 26.88,
+              "atFrame": 806,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "标题出现",
+              "atSec": 27.18,
+              "atFrame": 815,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "墙上的入账榜",
+              "atSec": 29.08,
+              "atFrame": 872,
+              "offsetSec": 2.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s1-3",
+          "layer": "setup",
+          "startSec": 31.944,
+          "endSec": 37.392,
+          "narration": "老孟给你两百人名单和话术稿，印着三家大公司标志，排版歪得反常。",
+          "variant": "window",
+          "kicker": "筹备 · 两样道具",
+          "headline": "200 人名单 + 话术稿",
+          "points": [
+            "200 人名单",
+            "三家大公司标志",
+            "排版歪得反常"
+          ],
+          "itemTimingsSec": [
+            0.8,
+            2.4,
+            4
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（window）：左侧圆角窗口展示一叠名单和话术稿，纸上印着三个大公司标志与歪斜的排版块；右侧说明卡依次点亮。",
+          "visualAsset": "assets/prop-list-script.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 31.944,
+              "atFrame": 958,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "名单和话术稿",
+              "atSec": 32.444,
+              "atFrame": 973,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "要点依次出现",
+              "atSec": 32.944,
+              "atFrame": 988,
+              "offsetSec": 1,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "排版歪得反常",
+              "atSec": 36.144,
+              "atFrame": 1084,
+              "offsetSec": 4.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s1-4",
+          "layer": "setup",
+          "startSec": 37.392,
+          "endSec": 41.256,
+          "narration": "名单专挑急着上船的人，少打听，按稿念。",
+          "variant": "editorial",
+          "kicker": "筹备 · 话术稿",
+          "headline": "急着上船的人，按稿念",
+          "subtitle": "名单 + 话术稿",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角戴着耳麦坐在冷库二楼桌前，一手拿话术稿照着念，手边摊着两百人名单，背景是格子间。",
+          "visualAsset": "assets/script-sheet-wide.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 37.392,
+              "atFrame": 1122,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "标题出现",
+              "atSec": 37.692,
+              "atFrame": 1131,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "话术稿翻动",
+              "atSec": 38.292,
+              "atFrame": 1149,
+              "offsetSec": 0.9,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "戴上耳麦",
+              "atSec": 39.192,
+              "atFrame": 1176,
+              "offsetSec": 1.8,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-s1-6",
+          "layer": "setup",
+          "startSec": 41.256,
+          "endSec": 46.344,
+          "narration": "这条链分四步：识局、拆链、留证、设防。",
+          "variant": "flow",
+          "kicker": "拆解路径",
+          "headline": "四步拆完这条链",
+          "steps": [
+            {
+              "title": "识局",
+              "description": "话术与角色"
+            },
+            {
+              "title": "拆链",
+              "description": "押金与分账"
+            },
+            {
+              "title": "留证",
+              "description": "截图与报案"
+            },
+            {
+              "title": "设防",
+              "description": "收网与自查"
+            }
+          ],
+          "itemTimingsSec": [
+            0.5,
+            1.2,
+            1.9,
+            2.6
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（flow）：四个圆形步骤节点横向排开、连线依次点亮：识局 / 拆链 / 留证 / 设防。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 41.256,
+              "atFrame": 1238,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "节点依次出现",
+              "atSec": 41.656,
+              "atFrame": 1250,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "流程连线",
+              "atSec": 42.456,
+              "atFrame": 1274,
+              "offsetSec": 1.2,
+              "status": "pending"
+            },
+            {
+              "id": "ding",
+              "name": "完成提示 ding",
+              "category": "ui",
+              "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
+              "trigger": "四步落定",
+              "atSec": 44.056,
+              "atFrame": 1322,
+              "offsetSec": 2.8,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-1",
+      "layer": "body",
+      "stepTerm": "识局",
+      "startSec": 46.344,
+      "endSec": 104.28,
+      "narration": "你戴耳麦，声音沉稳：远洋集团直营招募，押金少一千八。你补一句：一万二全包，三天后上船。对方沉默三秒。三天拨出四百通电话，签下四单，提成两万四。第四天中午，客户发来截图：为什么分两笔付？你急翻话术本，第三页标红那行。你压低声线：备案分账，体检费走直营，押金进互助专户。八分钟后客户转来一万二，半小时后上线转来六千。你盯着多出的六千，食指发抖。这不是招聘，是互助保证金。它原是航运内部应急互助金，套上直营外壳，印成传单招人。话术拆成三步：先喊家长，再报年龄，最后提保障卡。后台显示：名单重复，话术太硬，成交十二单掉到三单。退单截图摔到老秦桌上：再这么打，家长群迟早拉黑你。",
+      "shots": [
+        {
+          "id": "s-b1-1",
+          "layer": "body",
+          "startSec": 46.344,
+          "endSec": 51.96,
+          "narration": "你戴耳麦，声音沉稳：远洋集团直营招募，押金少一千八。",
+          "variant": "editorial",
+          "kicker": "第一步 · 识局",
+          "headline": "话术开场：直营招募",
+          "subtitle": "押金少一千八，一万二全包",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角戴着耳麦坐在电脑前，神情沉稳地照着话术稿打电话；桌上摊着话术稿，背后是冷库二楼格子间。",
+          "visualAsset": "assets/anime/b1-1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 46.344,
+              "atFrame": 1390,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "戴上耳麦",
+              "atSec": 46.744,
+              "atFrame": 1402,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "话术开场",
+              "atSec": 47.344,
+              "atFrame": 1420,
+              "offsetSec": 1,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "电话接通",
+              "atSec": 49.944,
+              "atFrame": 1498,
+              "offsetSec": 3.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-2",
+          "layer": "body",
+          "startSec": 51.96,
+          "endSec": 56.616,
+          "narration": "你补一句：一万二全包，三天后上船。对方沉默三秒。",
+          "variant": "quote",
+          "kicker": "话术钩子",
+          "headline": "一万二全包，三天后上船",
+          "subtitle": "对方沉默三秒",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（quote）：超大金句居中——「一万二全包，三天后上船」，下方小字「对方沉默三秒」。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 51.96,
+              "atFrame": 1559,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "金句出现",
+              "atSec": 52.36,
+              "atFrame": 1571,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "对方沉默三秒",
+              "atSec": 55.96,
+              "atFrame": 1679,
+              "offsetSec": 4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-3",
+          "layer": "body",
+          "startSec": 56.616,
+          "endSec": 61.032,
+          "narration": "三天拨出四百通电话，签下四单，提成两万四。",
+          "variant": "metrics",
+          "kicker": "第一步 · 识局",
+          "headline": "三天：400 通电话 → 4 单",
+          "metrics": [
+            {
+              "label": "拨出电话",
+              "value": 400,
+              "suffix": " 通"
+            },
+            {
+              "label": "签下订单",
+              "value": 4,
+              "suffix": " 单"
+            },
+            {
+              "label": "拿到提成",
+              "value": 2.4,
+              "suffix": " 万"
+            }
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（metrics）：三张指标翻牌卡依次滚动落定——拨出电话 400 通、签下订单 4 单、拿到提成 2.4 万。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 56.616,
+              "atFrame": 1698,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "指标滚动",
+              "atSec": 57.216,
+              "atFrame": 1716,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "提成落定",
+              "atSec": 59.216,
+              "atFrame": 1776,
+              "offsetSec": 2.6,
+              "status": "pending"
+            },
+            {
+              "id": "ding",
+              "name": "完成提示 ding",
+              "category": "ui",
+              "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
+              "trigger": "数据定格",
+              "atSec": 60.016,
+              "atFrame": 1800,
+              "offsetSec": 3.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-4",
+          "layer": "body",
+          "startSec": 61.032,
+          "endSec": 65.064,
+          "narration": "第四天中午，客户发来截图：为什么分两笔付？",
+          "variant": "editorial",
+          "kicker": "第一步 · 识局",
+          "headline": "客户截图：为什么分两笔？",
+          "subtitle": "第四天中午，破口出现",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角盯着手机屏幕上的客户截图，表情一下僵住，背景是午休时分的格子间。",
+          "visualAsset": "assets/anime/b1-4.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 61.032,
+              "atFrame": 1831,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "客户发来截图",
+              "atSec": 61.432,
+              "atFrame": 1843,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "破口出现",
+              "atSec": 63.432,
+              "atFrame": 1903,
+              "offsetSec": 2.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-5",
+          "layer": "body",
+          "startSec": 65.064,
+          "endSec": 68.52,
+          "narration": "你急翻话术本，第三页标红那行。",
+          "variant": "strip",
+          "kicker": "话术本",
+          "headline": "第三页，标红那一行",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角手指急促翻动话术本，第三页一行红字被红笔圈出，主角额头冒汗。",
+          "visualAsset": "assets/anime/b1-5.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 65.064,
+              "atFrame": 1952,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "急促翻页",
+              "atSec": 65.364,
+              "atFrame": 1961,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "标红那行",
+              "atSec": 66.264,
+              "atFrame": 1988,
+              "offsetSec": 1.2,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "破口落定",
+              "atSec": 67.464,
+              "atFrame": 2024,
+              "offsetSec": 2.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-6",
+          "layer": "body",
+          "startSec": 68.52,
+          "endSec": 74.376,
+          "narration": "你压低声线：备案分账，体检费走直营，押金进互助专户。",
+          "variant": "quote",
+          "kicker": "标红那行 · 标准答案",
+          "headline": "备案分账",
+          "subtitle": "体检费走直营账户 · 押金进互助专户",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（quote）：超大金句「备案分账」居中，下方两行小字：体检费走直营账户、押金进互助专户。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 68.52,
+              "atFrame": 2056,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "金句出现",
+              "atSec": 68.92,
+              "atFrame": 2068,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "话术落定",
+              "atSec": 72.92,
+              "atFrame": 2188,
+              "offsetSec": 4.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-7",
+          "layer": "body",
+          "startSec": 74.376,
+          "endSec": 81.432,
+          "narration": "八分钟后客户转来一万二，半小时后上线转来六千。你盯着多出的六千，食指发抖。",
+          "variant": "editorial",
+          "kicker": "第一步 · 识局",
+          "headline": "多出的 6000，哪来的？",
+          "subtitle": "到账 1.2 万，上线转来 6000",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角盯着手机上的两笔转账记录，食指悬在屏幕上发抖，表情从欣喜变成不安。",
+          "visualAsset": "assets/anime/b1-7.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 74.376,
+              "atFrame": 2231,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "客户转来一万二",
+              "atSec": 75.576,
+              "atFrame": 2267,
+              "offsetSec": 1.2,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "上线转来六千",
+              "atSec": 77.376,
+              "atFrame": 2321,
+              "offsetSec": 3,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "食指发抖",
+              "atSec": 79.376,
+              "atFrame": 2381,
+              "offsetSec": 5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-8",
+          "layer": "body",
+          "startSec": 81.432,
+          "endSec": 84.096,
+          "narration": "这不是招聘，是互助保证金。",
+          "variant": "quote",
+          "kicker": "第一步 · 识局",
+          "headline": "这不是招聘，是互助保证金",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（quote）：超大金句居中——「这不是招聘，是互助保证金」。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 81.432,
+              "atFrame": 2443,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句重击",
+              "atSec": 82.032,
+              "atFrame": 2461,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "定性落定",
+              "atSec": 83.232,
+              "atFrame": 2497,
+              "offsetSec": 1.8,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-9",
+          "layer": "body",
+          "startSec": 84.096,
+          "endSec": 89.16,
+          "narration": "它原是航运内部应急互助金，套上直营外壳，印成传单招人。",
+          "variant": "window",
+          "kicker": "第一步 · 识局",
+          "headline": "应急互助金 → 直营外壳",
+          "points": [
+            "航运内部应急互助金",
+            "套上直营外壳",
+            "印成传单公开招人"
+          ],
+          "itemTimingsSec": [
+            0.8,
+            2.4,
+            4.4
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（window）：左侧窗口展示一张仿印的招募传单与航运徽章图形；右侧要点卡依次点亮：内部互助金、直营外壳、公开招人。",
+          "visualAsset": "assets/prop-flyer.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 84.096,
+              "atFrame": 2523,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "传单翻动",
+              "atSec": 84.496,
+              "atFrame": 2535,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "要点点亮",
+              "atSec": 85.096,
+              "atFrame": 2553,
+              "offsetSec": 1,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "套壳定性",
+              "atSec": 89.096,
+              "atFrame": 2673,
+              "offsetSec": 5,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-10",
+          "layer": "body",
+          "startSec": 89.16,
+          "endSec": 94.608,
+          "narration": "话术拆成三步：先喊家长，再报年龄，最后提保障卡。",
+          "variant": "flow",
+          "kicker": "第一步 · 识局",
+          "headline": "三步话术，专攻家长",
+          "steps": [
+            {
+              "title": "喊家长",
+              "description": "开场先叫住家长"
+            },
+            {
+              "title": "报年龄",
+              "description": "再报孩子年龄"
+            },
+            {
+              "title": "提保障卡",
+              "description": "最后抛出保障卡"
+            }
+          ],
+          "itemTimingsSec": [
+            0.6,
+            1.9,
+            3.2
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（flow）：三个圆形步骤节点依次点亮——喊家长 / 报孩子年龄 / 提保障卡。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 89.16,
+              "atFrame": 2675,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "步骤出现",
+              "atSec": 89.56,
+              "atFrame": 2687,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "节点连线",
+              "atSec": 90.66,
+              "atFrame": 2720,
+              "offsetSec": 1.5,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "三步话术",
+              "atSec": 92.96,
+              "atFrame": 2789,
+              "offsetSec": 3.8,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-11",
+          "layer": "body",
+          "startSec": 94.608,
+          "endSec": 100.248,
+          "narration": "后台显示：名单重复，话术太硬，成交十二单掉到三单。",
+          "variant": "bars",
+          "kicker": "第一步 · 识局",
+          "headline": "话术太硬，成交 12 → 3",
+          "barChart": {
+            "data": [
+              {
+                "label": "调整前",
+                "value": 12
+              },
+              {
+                "label": "调整后",
+                "value": 3
+              }
+            ],
+            "title": "成交单数",
+            "subtitle": "名单重复 + 话术太硬",
+            "highlightLabel": "调整后",
+            "suffix": " 单"
+          },
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（bars）：柱状图从 12 单跌到 3 单，下降的柱子用强调色高亮。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 94.608,
+              "atFrame": 2838,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "柱状图滚动",
+              "atSec": 95.108,
+              "atFrame": 2853,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "成交下滑",
+              "atSec": 96.608,
+              "atFrame": 2898,
+              "offsetSec": 2,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "落定",
+              "atSec": 98.008,
+              "atFrame": 2940,
+              "offsetSec": 3.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b1-12",
+          "layer": "body",
+          "startSec": 100.248,
+          "endSec": 104.28,
+          "narration": "退单截图摔到老秦桌上：再这么打，家长群迟早拉黑你。",
+          "variant": "editorial",
+          "kicker": "第一步 · 识局",
+          "headline": "再这么打，家长群拉黑你",
+          "subtitle": "退单截图摔到老秦桌上",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角把一沓退单截图摔在老秦办公桌上，老秦坐在桌后抬眼看他，气氛紧绷。",
+          "visualAsset": "assets/anime/b1-12.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 100.248,
+              "atFrame": 3007,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "截图摔桌",
+              "atSec": 100.548,
+              "atFrame": 3016,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "重拍桌面",
+              "atSec": 101.248,
+              "atFrame": 3037,
+              "offsetSec": 1,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "拉黑警告",
+              "atSec": 103.848,
+              "atFrame": 3115,
+              "offsetSec": 3.6,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "layer": "body",
+      "stepTerm": "拆链",
+      "startSec": 104.28,
+      "endSec": 209.232,
+      "narration": "押金没进公司账，直接进了上线银行卡，尾号七七四九。一半当提成当场分掉，一半留总账是纯利。原以为会愧疚，连开十单一天到手一万七，刺痛很快没了。八家影子公司全叫某某健康咨询，法人是村里老人挂名。花六万找境外团队做精仿公众号小程序，客服头像都照搬。系统跳出风险提醒，你拿测试页盖掉。合同第九页最底，六号字印着一行小字：本卡为会员互助，不是保险。老秦把后台权限交给你，你只盯大盘：哪条线不动，就砍哪条话术。境外贩子按条卖幼儿园家长名单，八毛一条；话术露破绽，当天走人。池子从八十万冲到一千二百万，九十五万债一笔勾销。数字越大，越清楚关不住。头几笔几百块住院费照付，很快客服红灯连片，每天几百条催兑付。周大姐哭着说丈夫要交十二万手术费，小唐按着免提不敢接。你按掉通话，把她拖进黑名单，手机扣在桌上。你改规矩：超过三千，要交原始住院票据、医生签字和病房录像。你让小唐先耗着，催急了换号，账上的钱一分不许往外走。小唐攥着工牌退到门边。五千多万，开口三天见底，谁心软谁一起沉。两年后，老秦赌球想挪三百万，你把空壳合同拍在他桌上。四万七千张互助卡，账上五千六百万，三百多座城市等着兑付。江边大平层，保时捷，三份正规百万医疗险；每晚惊醒七八回，往楼下瞅。",
+      "shots": [
+        {
+          "id": "s-b2-1",
+          "layer": "body",
+          "startSec": 104.28,
+          "endSec": 108.936,
+          "narration": "押金没进公司账，直接进了上线银行卡，尾号七七四九。",
+          "variant": "editorial",
+          "kicker": "第二步 · 拆链",
+          "headline": "押金进了上线银行卡",
+          "subtitle": "尾号 7749，不进任何公司账",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角坐在电脑前看银行流水，屏幕上一条箭头从「押金」直指一张私人银行卡，表情发冷。",
+          "visualAsset": "assets/anime/b2-1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 104.28,
+              "atFrame": 3128,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "查看流水",
+              "atSec": 104.68,
+              "atFrame": 3140,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "押金入账",
+              "atSec": 105.88,
+              "atFrame": 3176,
+              "offsetSec": 1.6,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "进了私人卡",
+              "atSec": 107.88,
+              "atFrame": 3236,
+              "offsetSec": 3.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-2",
+          "layer": "body",
+          "startSec": 108.936,
+          "endSec": 112.56,
+          "narration": "一半当提成当场分掉，一半留总账是纯利。",
+          "variant": "flow",
+          "kicker": "第二步 · 拆链",
+          "headline": "押金怎么分",
+          "steps": [
+            {
+              "title": "押金进账",
+              "description": "上线私人卡"
+            },
+            {
+              "title": "一半提成",
+              "description": "当场分掉"
+            },
+            {
+              "title": "一半留账",
+              "description": "总账纯利"
+            }
+          ],
+          "itemTimingsSec": [
+            0.4,
+            1.6,
+            2.8
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（flow）：三个节点依次点亮——押金进账 / 一半当场提成 / 一半留总账纯利。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 108.936,
+              "atFrame": 3268,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "分账",
+              "atSec": 109.536,
+              "atFrame": 3286,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "节点出现",
+              "atSec": 110.536,
+              "atFrame": 3316,
+              "offsetSec": 1.6,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "纯利落定",
+              "atSec": 111.536,
+              "atFrame": 3346,
+              "offsetSec": 2.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-3",
+          "layer": "body",
+          "startSec": 112.56,
+          "endSec": 118.008,
+          "narration": "原以为会愧疚，连开十单一天到手一万七，刺痛很快没了。",
+          "variant": "strip",
+          "kicker": "第二步 · 拆链",
+          "headline": "一天到手一万七，麻木了",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角坐在堆满现金和到账提示的桌前数钱，脸上带着麻木的笑。",
+          "visualAsset": "assets/anime/b2-3.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 112.56,
+              "atFrame": 3377,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "一天到手一万七",
+              "atSec": 113.16,
+              "atFrame": 3395,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "数钱",
+              "atSec": 114.56,
+              "atFrame": 3437,
+              "offsetSec": 2,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "麻木",
+              "atSec": 116.16,
+              "atFrame": 3485,
+              "offsetSec": 3.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-4",
+          "layer": "body",
+          "startSec": 118.008,
+          "endSec": 123.096,
+          "narration": "八家影子公司全叫某某健康咨询，法人是村里老人挂名。",
+          "variant": "stat",
+          "kicker": "第二步 · 拆链",
+          "headline": "8 家影子公司",
+          "stat": {
+            "value": 8,
+            "suffix": " 家",
+            "label": "某某健康咨询",
+            "caption": "法人：村里老人挂名"
+          },
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（stat）：超大数字 8 家滚动落定，下方标注「某某健康咨询」「法人：村里老人挂名」。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 118.008,
+              "atFrame": 3540,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "公司数量滚动",
+              "atSec": 118.508,
+              "atFrame": 3555,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "影子公司落定",
+              "atSec": 120.408,
+              "atFrame": 3612,
+              "offsetSec": 2.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-5",
+          "layer": "body",
+          "startSec": 123.096,
+          "endSec": 128.328,
+          "narration": "花六万找境外团队做精仿公众号小程序，客服头像都照搬。",
+          "variant": "editorial",
+          "kicker": "第二步 · 拆链",
+          "headline": "6 万，做一套假门面",
+          "subtitle": "精仿公众号 + 小程序 + 客服头像",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角与境外团队视频连线，屏幕上铺开仿冒的公众号和小程序页面草图、一排客服头像。",
+          "visualAsset": "assets/anime/b2-5.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 123.096,
+              "atFrame": 3693,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "视频连线",
+              "atSec": 123.496,
+              "atFrame": 3705,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "页面搭建",
+              "atSec": 124.896,
+              "atFrame": 3747,
+              "offsetSec": 1.8,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "六万花出去",
+              "atSec": 126.496,
+              "atFrame": 3795,
+              "offsetSec": 3.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-6",
+          "layer": "body",
+          "startSec": 128.328,
+          "endSec": 131.4,
+          "narration": "系统跳出风险提醒，你拿测试页盖掉。",
+          "variant": "window",
+          "kicker": "第二步 · 拆链",
+          "headline": "风险提醒？拿测试页盖掉",
+          "points": [
+            "系统弹窗：风险提醒",
+            "打开测试页覆盖",
+            "上线装作没看见"
+          ],
+          "itemTimingsSec": [
+            0.4,
+            1.6,
+            2.6
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（window）：左侧窗口是一块电脑屏幕——红色风险提醒弹窗被一个测试页窗口盖住；右侧三条要点依次出现。",
+          "visualAsset": "assets/prop-risk-page.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 128.328,
+              "atFrame": 3850,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "风险提醒弹窗",
+              "atSec": 128.628,
+              "atFrame": 3859,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "测试页覆盖",
+              "atSec": 129.728,
+              "atFrame": 3892,
+              "offsetSec": 1.4,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "要点出现",
+              "atSec": 130.528,
+              "atFrame": 3916,
+              "offsetSec": 2.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-7",
+          "layer": "body",
+          "startSec": 131.4,
+          "endSec": 135.432,
+          "narration": "合同第九页最底，六号字印着一行小字：",
+          "variant": "strip",
+          "kicker": "第二步 · 拆链",
+          "headline": "合同第 9 页，6 号字",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角把合同翻到第九页，镜头特写页面最底下一行蚂蚁大小的印刷小字，手指点在上面。",
+          "visualAsset": "assets/anime/b2-7.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 131.4,
+              "atFrame": 3942,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "翻到第九页",
+              "atSec": 131.7,
+              "atFrame": 3951,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "一行小字",
+              "atSec": 133,
+              "atFrame": 3990,
+              "offsetSec": 1.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-8",
+          "layer": "body",
+          "startSec": 135.432,
+          "endSec": 138.264,
+          "narration": "本卡为会员互助，不是保险。",
+          "variant": "quote",
+          "kicker": "合同第 9 页 · 6 号字",
+          "headline": "本卡为会员互助，不是保险",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（quote）：超大金句居中——「本卡为会员互助，不是保险」，上方小字「合同第 9 页 · 6 号字」。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 135.432,
+              "atFrame": 4063,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "小字定论",
+              "atSec": 136.032,
+              "atFrame": 4081,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "不是保险",
+              "atSec": 136.832,
+              "atFrame": 4105,
+              "offsetSec": 1.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-9",
+          "layer": "body",
+          "startSec": 138.264,
+          "endSec": 144.144,
+          "narration": "老秦把后台权限交给你，你只盯大盘：哪条线不动，就砍哪条话术。",
+          "variant": "editorial",
+          "kicker": "第二步 · 拆链",
+          "headline": "只看大盘，不动就砍线",
+          "subtitle": "老秦交出后台权限",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角坐在一整面数据大盘前，挥手推开桌上的电话，眼神冷硬地盯着走势线。",
+          "visualAsset": "assets/anime/b2-9.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 138.264,
+              "atFrame": 4148,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "权限交接",
+              "atSec": 138.664,
+              "atFrame": 4160,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "数据大盘",
+              "atSec": 139.664,
+              "atFrame": 4190,
+              "offsetSec": 1.4,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "砍掉话术线",
+              "atSec": 142.464,
+              "atFrame": 4274,
+              "offsetSec": 4.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-10",
+          "layer": "body",
+          "startSec": 144.144,
+          "endSec": 150.984,
+          "narration": "境外贩子按条卖幼儿园家长名单，八毛一条；话术露破绽，当天走人。",
+          "variant": "biglist",
+          "kicker": "第二步 · 拆链",
+          "headline": "名单按条买，8 毛一条",
+          "points": [
+            "幼儿园家长名单",
+            "8 毛一条按条计价",
+            "话术露破绽当天走人"
+          ],
+          "itemTimingsSec": [
+            0.6,
+            2.2,
+            4
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（biglist）：三条要点依次点亮——幼儿园家长名单 / 8 毛一条 / 话术露破绽当天走人。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 144.144,
+              "atFrame": 4324,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "按条计价",
+              "atSec": 144.644,
+              "atFrame": 4339,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "要点出现",
+              "atSec": 146.144,
+              "atFrame": 4384,
+              "offsetSec": 2,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "当天走人",
+              "atSec": 148.744,
+              "atFrame": 4462,
+              "offsetSec": 4.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-11",
+          "layer": "body",
+          "startSec": 150.984,
+          "endSec": 157.824,
+          "narration": "池子从八十万冲到一千二百万，九十五万债一笔勾销。数字越大，越清楚关不住。",
+          "variant": "bars",
+          "kicker": "第二步 · 拆链",
+          "headline": "资金池：80 万 → 1200 万",
+          "barChart": {
+            "data": [
+              {
+                "label": "起步",
+                "value": 80
+              },
+              {
+                "label": "滚大",
+                "value": 1200
+              }
+            ],
+            "title": "资金池",
+            "subtitle": "95 万债一笔勾销 · 越清楚关不住",
+            "highlightLabel": "滚大",
+            "suffix": " 万"
+          },
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（bars）：柱状图从 80 万猛冲到 1200 万，高柱用强调色点亮。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 150.984,
+              "atFrame": 4530,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "riser",
+              "name": "蓄力上升 riser",
+              "category": "transition",
+              "description": "约 0.8s 上升音效，用于转折或高潮前。",
+              "trigger": "资金池猛涨",
+              "atSec": 151.284,
+              "atFrame": 4539,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "数字滚动",
+              "atSec": 151.784,
+              "atFrame": 4554,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "冲到一千二百万",
+              "atSec": 154.184,
+              "atFrame": 4626,
+              "offsetSec": 3.2,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "关不住",
+              "atSec": 156.184,
+              "atFrame": 4686,
+              "offsetSec": 5.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-12",
+          "layer": "body",
+          "startSec": 157.824,
+          "endSec": 163.464,
+          "narration": "头几笔几百块住院费照付，很快客服红灯连片，每天几百条催兑付。",
+          "variant": "editorial",
+          "kicker": "第二步 · 拆链",
+          "headline": "前几笔照付，随后红灯连片",
+          "subtitle": "每天几百条催兑付",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角站在客服系统大屏前，满屏红灯连成一片，桌上堆着厚厚的催兑付工单，主角表情紧绷。",
+          "visualAsset": "assets/anime/b2-12.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 157.824,
+              "atFrame": 4735,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "头几笔照付",
+              "atSec": 158.224,
+              "atFrame": 4747,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "红灯连片",
+              "atSec": 160.424,
+              "atFrame": 4813,
+              "offsetSec": 2.6,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "催兑付",
+              "atSec": 162.224,
+              "atFrame": 4867,
+              "offsetSec": 4.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-13",
+          "layer": "body",
+          "startSec": 163.464,
+          "endSec": 168.912,
+          "narration": "周大姐哭着说丈夫要交十二万手术费，小唐按着免提不敢接。",
+          "variant": "window",
+          "kicker": "徐州来电",
+          "headline": "12 万手术费，接不接？",
+          "points": [
+            "徐州周大姐来电",
+            "丈夫手术费 12 万",
+            "小唐按着免提不敢接"
+          ],
+          "itemTimingsSec": [
+            0.5,
+            2.2,
+            4.4
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（window）：左侧窗口是一台亮着来电界面的免提电话和一张缴费单；右侧三条要点依次出现。",
+          "visualAsset": "assets/prop-phone-call.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 163.464,
+              "atFrame": 4904,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "免提来电",
+              "atSec": 163.764,
+              "atFrame": 4913,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "手术费催缴",
+              "atSec": 166.064,
+              "atFrame": 4982,
+              "offsetSec": 2.6,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "不敢接",
+              "atSec": 168.064,
+              "atFrame": 5042,
+              "offsetSec": 4.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-14",
+          "layer": "body",
+          "startSec": 168.912,
+          "endSec": 172.776,
+          "narration": "你按掉通话，把她拖进黑名单，手机扣在桌上。",
+          "variant": "editorial",
+          "kicker": "第二步 · 拆链",
+          "headline": "按掉，拖黑，扣桌上",
+          "subtitle": "周大姐的号码被拉黑",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角面无表情地按掉通话，把手机屏幕朝下扣在桌面上，手指刚拖完黑名单。",
+          "visualAsset": "assets/anime/b2-14.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 168.912,
+              "atFrame": 5067,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "按掉通话",
+              "atSec": 169.312,
+              "atFrame": 5079,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "手机扣在桌上",
+              "atSec": 170.712,
+              "atFrame": 5121,
+              "offsetSec": 1.8,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "拖进黑名单",
+              "atSec": 171.312,
+              "atFrame": 5139,
+              "offsetSec": 2.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-15",
+          "layer": "body",
+          "startSec": 172.776,
+          "endSec": 178.224,
+          "narration": "你改规矩：超过三千，要交原始住院票据、医生签字和病房录像。",
+          "variant": "biglist",
+          "kicker": "第二步 · 拆链",
+          "headline": "新规矩：超过 3000 元",
+          "points": [
+            "原始住院票据",
+            "医生签字",
+            "病房录像"
+          ],
+          "itemTimingsSec": [
+            0.6,
+            1.8,
+            3
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（biglist）：三条新规矩依次点亮——原始住院票据 / 医生签字 / 病房录像。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 172.776,
+              "atFrame": 5183,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "规矩出现",
+              "atSec": 173.176,
+              "atFrame": 5195,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "新规矩落定",
+              "atSec": 176.576,
+              "atFrame": 5297,
+              "offsetSec": 3.8,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-16",
+          "layer": "body",
+          "startSec": 178.224,
+          "endSec": 182.664,
+          "narration": "你让小唐先耗着，催急了换号，账上的钱一分不许往外走。",
+          "variant": "strip",
+          "kicker": "第二步 · 拆链",
+          "headline": "先耗着，催急就换号",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角背着手对小唐交代，小唐攥着工牌站在一旁低头听，表情为难。",
+          "visualAsset": "assets/anime/b2-16.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 178.224,
+              "atFrame": 5347,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "交代任务",
+              "atSec": 178.624,
+              "atFrame": 5359,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "一分不许往外走",
+              "atSec": 180.224,
+              "atFrame": 5407,
+              "offsetSec": 2,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "话术落定",
+              "atSec": 182.024,
+              "atFrame": 5461,
+              "offsetSec": 3.8,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-17",
+          "layer": "body",
+          "startSec": 182.664,
+          "endSec": 190.296,
+          "narration": "小唐攥着工牌退到门边。五千多万，开口三天见底，谁心软谁一起沉。",
+          "variant": "editorial",
+          "kicker": "第二步 · 拆链",
+          "headline": "账上 5000 多万，开口三天见底",
+          "subtitle": "谁心软，谁一起沉",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：小唐攥着工牌退到办公室门边回头张望，主角背对坐在数据大屏前。",
+          "visualAsset": "assets/anime/b2-17.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 182.664,
+              "atFrame": 5480,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "五千多万",
+              "atSec": 184.464,
+              "atFrame": 5534,
+              "offsetSec": 1.8,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "三天见底",
+              "atSec": 185.864,
+              "atFrame": 5576,
+              "offsetSec": 3.2,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "一起沉",
+              "atSec": 187.264,
+              "atFrame": 5618,
+              "offsetSec": 4.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-18",
+          "layer": "body",
+          "startSec": 190.296,
+          "endSec": 195.528,
+          "narration": "两年后，老秦赌球想挪三百万，你把空壳合同拍在他桌上。",
+          "variant": "editorial",
+          "kicker": "两年后",
+          "headline": "想挪 300 万？合同拍桌上",
+          "subtitle": "老秦签字的空壳合同",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角把一叠空壳合同拍在老秦办公桌上，老秦坐在桌后面色难看。",
+          "visualAsset": "assets/anime/b2-18.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 190.296,
+              "atFrame": 5709,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "拍合同",
+              "atSec": 191.096,
+              "atFrame": 5733,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "空壳合同",
+              "atSec": 191.496,
+              "atFrame": 5745,
+              "offsetSec": 1.2,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "反制",
+              "atSec": 193.296,
+              "atFrame": 5799,
+              "offsetSec": 3,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-19",
+          "layer": "body",
+          "startSec": 195.528,
+          "endSec": 201.384,
+          "narration": "四万七千张互助卡，账上五千六百万，三百多座城市等着兑付。",
+          "variant": "metrics",
+          "kicker": "第二步 · 拆链",
+          "headline": "4.7 万张卡，5600 万待兑付",
+          "metrics": [
+            {
+              "label": "流通互助卡",
+              "value": 47000,
+              "suffix": " 张"
+            },
+            {
+              "label": "账上资金",
+              "value": 5600,
+              "suffix": " 万"
+            },
+            {
+              "label": "待兑付城市",
+              "value": 300,
+              "suffix": "+"
+            }
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（metrics）：三张指标翻牌卡依次滚动——流通互助卡 4.7 万张、账上资金 5600 万、待兑付城市 300+。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 195.528,
+              "atFrame": 5866,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "指标滚动",
+              "atSec": 196.028,
+              "atFrame": 5881,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "待兑付落定",
+              "atSec": 198.528,
+              "atFrame": 5956,
+              "offsetSec": 3,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b2-20",
+          "layer": "body",
+          "startSec": 201.384,
+          "endSec": 209.232,
+          "narration": "江边大平层，保时捷，三份正规百万医疗险；每晚惊醒七八回，往楼下瞅。",
+          "variant": "strip",
+          "kicker": "表面风光",
+          "headline": "三份正规百万医疗险，买给自己的退路",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角站在江边大平层落地窗前，手里拿着三份保单，楼下停着一辆跑车；窗户玻璃映出他不安的脸。",
+          "visualAsset": "assets/anime/b2-20.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 201.384,
+              "atFrame": 6042,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "江边大平层与跑车",
+              "atSec": 202.184,
+              "atFrame": 6066,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "每晚惊醒",
+              "atSec": 204.784,
+              "atFrame": 6144,
+              "offsetSec": 3.4,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "往楼下瞅",
+              "atSec": 205.584,
+              "atFrame": 6168,
+              "offsetSec": 4.2,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "layer": "body",
+      "stepTerm": "留证",
+      "startSec": 209.232,
+      "endSec": 241.992,
+      "narration": "你换境外号码，钱过三道贸易公司转回来；五个知情人全被辞退。报警电话一个接一个，一晚上写满两本接警簿。家属拿卡找上门，公司连电脑都搬了。翻翻爸妈抽屉，别等一笔不会来的报销。各地报案记录，并成覆盖十九个省的线网。风声一变，你拔掉服务器硬盘，当天遣散二十六个销售。那本记着转账口令的硬壳笔记，你在浴缸边点着了火。九个挂名法人全谈好价，只等有人点头认下，你立刻带钱出境。",
+      "shots": [
+        {
+          "id": "s-b3-1",
+          "layer": "body",
+          "startSec": 209.232,
+          "endSec": 214.296,
+          "narration": "你换境外号码，钱过三道贸易公司转回来；五个知情人全被辞退。",
+          "variant": "biglist",
+          "kicker": "第三步 · 留证",
+          "headline": "换号、过账、清知情的人",
+          "points": [
+            "换境外号码",
+            "钱过三道贸易公司再转回",
+            "五个知情人全辞退"
+          ],
+          "itemTimingsSec": [
+            0.5,
+            1.6,
+            3.6
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（biglist）：三条要点依次点亮——换境外号码 / 钱过三道贸易公司再转回 / 五个知情人全辞退。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 209.232,
+              "atFrame": 6277,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "换境外号码",
+              "atSec": 209.532,
+              "atFrame": 6286,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "过三道公司",
+              "atSec": 210.832,
+              "atFrame": 6325,
+              "offsetSec": 1.6,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "辞退知情人",
+              "atSec": 212.632,
+              "atFrame": 6379,
+              "offsetSec": 3.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-2",
+          "layer": "body",
+          "startSec": 214.296,
+          "endSec": 217.92,
+          "narration": "报警电话一个接一个，一晚上写满两本接警簿。",
+          "variant": "editorial",
+          "kicker": "第三步 · 留证",
+          "headline": "一晚上，写满两本接警簿",
+          "subtitle": "报警电话一个接一个",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：值班室里电话听筒搁在一旁，桌上摊开两本写满的接警簿，主角站在门口远远看着。",
+          "visualAsset": "assets/anime/b3-2.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 214.296,
+              "atFrame": 6429,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "报警电话",
+              "atSec": 214.596,
+              "atFrame": 6438,
+              "offsetSec": 0.3,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "记录",
+              "atSec": 215.496,
+              "atFrame": 6465,
+              "offsetSec": 1.2,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "两本接警簿",
+              "atSec": 216.296,
+              "atFrame": 6489,
+              "offsetSec": 2,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "写满",
+              "atSec": 217.696,
+              "atFrame": 6531,
+              "offsetSec": 3.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-3",
+          "layer": "body",
+          "startSec": 217.92,
+          "endSec": 220.752,
+          "narration": "家属拿卡找上门，公司连电脑都搬了。",
+          "variant": "editorial",
+          "kicker": "第三步 · 留证",
+          "headline": "家属拿卡上门，公司搬空了",
+          "subtitle": "连电脑都没留下",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：几位家属举着互助卡站在被搬空的办公室门口，地上只剩纸箱和散落的线缆，主角从楼梯拐角躲开。",
+          "visualAsset": "assets/anime/b3-3.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 217.92,
+              "atFrame": 6538,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "搬空",
+              "atSec": 218.42,
+              "atFrame": 6553,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "散落纸箱",
+              "atSec": 219.72,
+              "atFrame": 6592,
+              "offsetSec": 1.8,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "找上门",
+              "atSec": 220.702,
+              "atFrame": 6621,
+              "offsetSec": 2.782,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-4",
+          "layer": "body",
+          "startSec": 220.752,
+          "endSec": 223.992,
+          "narration": "翻翻爸妈抽屉，别等一笔不会来的报销。",
+          "variant": "quote",
+          "kicker": "第三步 · 留证",
+          "headline": "别等一笔不会来的报销",
+          "subtitle": "翻翻爸妈抽屉",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（quote）：超大金句居中——「别等一笔不会来的报销」，下方小字「翻翻爸妈抽屉」。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 220.752,
+              "atFrame": 6623,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "金句重击",
+              "atSec": 221.552,
+              "atFrame": 6647,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "提醒落定",
+              "atSec": 223.352,
+              "atFrame": 6701,
+              "offsetSec": 2.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-5",
+          "layer": "body",
+          "startSec": 223.992,
+          "endSec": 227.448,
+          "narration": "各地报案记录，并成覆盖十九个省的线网。",
+          "variant": "map-markers",
+          "kicker": "第三步 · 留证",
+          "headline": "十九个省，连成一张线网",
+          "mapFlight": {
+            "from": [
+              117.18,
+              34.26
+            ],
+            "fromLabel": "徐州",
+            "markers": [
+              [
+                116.4,
+                39.9
+              ],
+              [
+                123.43,
+                41.8
+              ],
+              [
+                114.51,
+                38.04
+              ],
+              [
+                112.55,
+                37.87
+              ],
+              [
+                108.94,
+                34.34
+              ],
+              [
+                103.83,
+                36.06
+              ],
+              [
+                113.62,
+                34.75
+              ],
+              [
+                117.18,
+                34.26
+              ],
+              [
+                117.27,
+                31.86
+              ],
+              [
+                118.8,
+                32.06
+              ],
+              [
+                120.15,
+                30.28
+              ],
+              [
+                114.31,
+                30.59
+              ],
+              [
+                112.94,
+                28.23
+              ],
+              [
+                115.86,
+                28.68
+              ],
+              [
+                119.3,
+                26.08
+              ],
+              [
+                113.26,
+                23.13
+              ],
+              [
+                108.37,
+                22.82
+              ],
+              [
+                104.07,
+                30.57
+              ],
+              [
+                106.55,
+                29.56
+              ]
+            ]
+          },
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（map-markers）：离线世界地图上，十九个中国城市坐标亮起红色报警节点，由细线连成一张覆盖多省的线网。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 223.992,
+              "atFrame": 6720,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "节点亮起",
+              "atSec": 224.592,
+              "atFrame": 6738,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "线网连接",
+              "atSec": 225.392,
+              "atFrame": 6762,
+              "offsetSec": 1.4,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "十九省线网",
+              "atSec": 227.398,
+              "atFrame": 6822,
+              "offsetSec": 3.406,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-6",
+          "layer": "body",
+          "startSec": 227.448,
+          "endSec": 232.104,
+          "narration": "风声一变，你拔掉服务器硬盘，当天遣散二十六个销售。",
+          "variant": "strip",
+          "kicker": "第三步 · 留证",
+          "headline": "拔掉硬盘，遣散 26 个销售",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角从服务器机柜里一把拔下硬盘塞进包里，身后二十六个销售抱着纸箱排队离开。",
+          "visualAsset": "assets/anime/b3-6.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 227.448,
+              "atFrame": 6823,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "click",
+              "name": "确认键 click",
+              "category": "foley",
+              "description": "机械键盘确认键 click（约 0.1s）。",
+              "trigger": "拔掉硬盘",
+              "atSec": 227.948,
+              "atFrame": 6838,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "机柜断电",
+              "atSec": 229.048,
+              "atFrame": 6871,
+              "offsetSec": 1.6,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "遣散销售",
+              "atSec": 230.848,
+              "atFrame": 6925,
+              "offsetSec": 3.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-7",
+          "layer": "body",
+          "startSec": 232.104,
+          "endSec": 236.136,
+          "narration": "那本记着转账口令的硬壳笔记，你在浴缸边点着了火。",
+          "variant": "editorial",
+          "kicker": "第三步 · 留证",
+          "headline": "硬壳笔记，在浴缸边烧了",
+          "subtitle": "记着转账口令",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角蹲在浴缸边，用打火机点燃一本硬壳笔记本，火光照亮他紧绷的脸。",
+          "visualAsset": "assets/anime/b3-7.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 232.104,
+              "atFrame": 6963,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "paper",
+              "name": "纸张翻动 paper",
+              "category": "foley",
+              "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
+              "trigger": "翻开笔记",
+              "atSec": 232.504,
+              "atFrame": 6975,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "riser",
+              "name": "蓄力上升 riser",
+              "category": "transition",
+              "description": "约 0.8s 上升音效，用于转折或高潮前。",
+              "trigger": "点火",
+              "atSec": 233.704,
+              "atFrame": 7011,
+              "offsetSec": 1.6,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "烧毁",
+              "atSec": 235.104,
+              "atFrame": 7053,
+              "offsetSec": 3,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b3-8",
+          "layer": "body",
+          "startSec": 236.136,
+          "endSec": 241.992,
+          "narration": "九个挂名法人全谈好价，只等有人点头认下，你立刻带钱出境。",
+          "variant": "biglist",
+          "kicker": "第三步 · 留证",
+          "headline": "9 个挂名法人，只等一个人点头",
+          "points": [
+            "9 个挂名法人全谈好价",
+            "只差有人点头认下",
+            "立刻带钱出境"
+          ],
+          "itemTimingsSec": [
+            0.5,
+            1.8,
+            3
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（biglist）：三条要点依次点亮——9 个挂名法人全谈好价 / 只差有人点头 / 立刻带钱出境。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 236.136,
+              "atFrame": 7084,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "谈好价",
+              "atSec": 236.636,
+              "atFrame": 7099,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "等一个点头",
+              "atSec": 237.936,
+              "atFrame": 7138,
+              "offsetSec": 1.8,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "带钱出境",
+              "atSec": 239.936,
+              "atFrame": 7198,
+              "offsetSec": 3.8,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "layer": "body",
+      "stepTerm": "设防",
+      "startSec": 241.992,
+      "endSec": 278.712,
+      "narration": "九月傍晚，候机楼贵宾区，你摩挲护照，登机牌写着二十三分钟后起飞。电视正播那间空办公室：涉案四千六百万，全链条收网。刚起身，那部只跟过账上线联系的备用机亮了陌生号码。名单里正有一位网安民警的母亲。抬头，三个人已在三步之内。那年你笑着收下第一笔两千九百八，今天它买走了你整个后半生。记住三个信号：先喊家长、再报年龄、提保障卡。押金不进公司账；合同写：会员互助不是保险。",
+      "shots": [
+        {
+          "id": "s-b4-1",
+          "layer": "body",
+          "startSec": 241.992,
+          "endSec": 249.048,
+          "narration": "九月傍晚，候机楼贵宾区，你摩挲护照，登机牌写着二十三分钟后起飞。",
+          "variant": "editorial",
+          "kicker": "第四步 · 设防",
+          "headline": "登机牌：23 分钟后起飞",
+          "subtitle": "九月傍晚，候机楼贵宾区",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：九月傍晚的机场候机楼贵宾区，主角坐在沙发里摩挲护照内页，登机牌放在手边，落地窗外是停机坪。",
+          "visualAsset": "assets/anime/b4-1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 241.992,
+              "atFrame": 7260,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "登机倒计时",
+              "atSec": 242.492,
+              "atFrame": 7275,
+              "offsetSec": 0.5,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "起飞前",
+              "atSec": 244.792,
+              "atFrame": 7344,
+              "offsetSec": 2.8,
+              "status": "pending"
+            },
+            {
+              "id": "riser",
+              "name": "蓄力上升 riser",
+              "category": "transition",
+              "description": "约 0.8s 上升音效，用于转折或高潮前。",
+              "trigger": "紧张升高",
+              "atSec": 246.592,
+              "atFrame": 7398,
+              "offsetSec": 4.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-2",
+          "layer": "body",
+          "startSec": 249.048,
+          "endSec": 254.112,
+          "narration": "电视正播那间空办公室：涉案四千六百万，全链条收网。",
+          "variant": "stat",
+          "kicker": "第四步 · 设防",
+          "headline": "电视字幕：全链条收网",
+          "stat": {
+            "value": 4600,
+            "suffix": " 万",
+            "label": "涉案金额",
+            "caption": "那间空办公室 · 全链条收网"
+          },
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（stat）：超大数字 4600 万滚动落定，下方字幕「那间空办公室 · 全链条收网」。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 249.048,
+              "atFrame": 7471,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "alarm",
+              "name": "红字警报 alarm",
+              "category": "warning",
+              "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
+              "trigger": "电视新闻",
+              "atSec": 249.448,
+              "atFrame": 7483,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "tick",
+              "name": "数字滚动 tick",
+              "category": "counter",
+              "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
+              "trigger": "数字滚动",
+              "atSec": 249.848,
+              "atFrame": 7495,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "全链条收网",
+              "atSec": 252.048,
+              "atFrame": 7561,
+              "offsetSec": 3,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-3",
+          "layer": "body",
+          "startSec": 254.112,
+          "endSec": 258.768,
+          "narration": "刚起身，那部只跟过账上线联系的备用机亮了陌生号码。",
+          "variant": "strip",
+          "kicker": "第四步 · 设防",
+          "headline": "备用机亮了：陌生号码",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（strip）：主角在贵宾区猛地起身，口袋里那部旧备用机亮起陌生来电，屏幕光映在他发紧的喉咙和脸上。",
+          "visualAsset": "assets/anime/b4-3.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 254.112,
+              "atFrame": 7623,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "notify",
+              "name": "消息提示 notify",
+              "category": "ui",
+              "description": "手机消息提示音 ding-dong，两声短音。",
+              "trigger": "备用机亮起",
+              "atSec": 254.712,
+              "atFrame": 7641,
+              "offsetSec": 0.6,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "陌生号码",
+              "atSec": 256.112,
+              "atFrame": 7683,
+              "offsetSec": 2,
+              "status": "pending"
+            },
+            {
+              "id": "riser",
+              "name": "蓄力上升 riser",
+              "category": "transition",
+              "description": "约 0.8s 上升音效，用于转折或高潮前。",
+              "trigger": "不安升高",
+              "atSec": 257.112,
+              "atFrame": 7713,
+              "offsetSec": 3,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-4",
+          "layer": "body",
+          "startSec": 258.768,
+          "endSec": 264.384,
+          "narration": "名单里正有一位网安民警的母亲。抬头，三个人已在三步之内。",
+          "variant": "quote",
+          "kicker": "第四步 · 设防",
+          "headline": "三个人，已在三步之内",
+          "subtitle": "名单里有网安民警的母亲",
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色信息屏（quote）：超大金句「三个人，已在三步之内」，下方小字「名单里有网安民警的母亲」。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 258.768,
+              "atFrame": 7763,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "impact",
+              "name": "金句/数字落定 impact",
+              "category": "emphasis",
+              "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
+              "trigger": "收网",
+              "atSec": 259.568,
+              "atFrame": 7787,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "heartbeat",
+              "name": "心跳加速 heartbeat",
+              "category": "tension",
+              "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
+              "trigger": "三步之内",
+              "atSec": 261.568,
+              "atFrame": 7847,
+              "offsetSec": 2.8,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "落网",
+              "atSec": 262.968,
+              "atFrame": 7889,
+              "offsetSec": 4.2,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-5",
+          "layer": "body",
+          "startSec": 264.384,
+          "endSec": 270.024,
+          "narration": "那年你笑着收下第一笔两千九百八，今天它买走了你整个后半生。",
+          "variant": "full",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（full）：全屏大画框——年轻的主角笑着收下第一叠钞票的画面，与候机楼里被按住肩膀的此刻叠化，冷暖对比强烈。",
+          "visualAsset": "assets/anime/b4-5.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 264.384,
+              "atFrame": 7932,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "cash",
+              "name": "到账/现金 cash",
+              "category": "foley",
+              "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
+              "trigger": "第一笔两千九百八",
+              "atSec": 265.184,
+              "atFrame": 7956,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "riser",
+              "name": "蓄力上升 riser",
+              "category": "transition",
+              "description": "约 0.8s 上升音效，用于转折或高潮前。",
+              "trigger": "命运反转",
+              "atSec": 268.384,
+              "atFrame": 8052,
+              "offsetSec": 4,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "买走后半生",
+              "atSec": 269.974,
+              "atFrame": 8099,
+              "offsetSec": 5.59,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-6",
+          "layer": "body",
+          "startSec": 270.024,
+          "endSec": 274.464,
+          "narration": "记住三个信号：先喊家长、再报年龄、提保障卡。",
+          "variant": "biglist",
+          "kicker": "第四步 · 设防",
+          "headline": "三个信号，识破同类话术",
+          "points": [
+            "先喊家长",
+            "再报年龄",
+            "最后提保障卡"
+          ],
+          "itemTimingsSec": [
+            0.4,
+            1.2,
+            2
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（biglist）：三条要点依次点亮——先喊家长 / 再报年龄 / 最后提保障卡。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 270.024,
+              "atFrame": 8101,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "信号出现",
+              "atSec": 270.424,
+              "atFrame": 8113,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "识破话术",
+              "atSec": 272.424,
+              "atFrame": 8173,
+              "offsetSec": 2.4,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-b4-7",
+          "layer": "body",
+          "startSec": 274.464,
+          "endSec": 278.712,
+          "narration": "押金不进公司账；合同写：会员互助不是保险。",
+          "variant": "compare",
+          "kicker": "第四步 · 设防",
+          "headline": "两条底线，别碰",
+          "points": [
+            {
+              "label": "押金不进公司账",
+              "detail": "钱进了私人卡，就不是公司行为"
+            },
+            {
+              "label": "会员互助不是保险",
+              "detail": "合同第 9 页 6 号字早写清楚了"
+            }
+          ],
+          "itemTimingsSec": [
+            0.4,
+            1.8
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（compare）：左右两张对比卡由箭头连接——押金不进公司账 / 会员互助不是保险。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 274.464,
+              "atFrame": 8234,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "左卡出现",
+              "atSec": 274.864,
+              "atFrame": 8246,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "右卡落定",
+              "atSec": 276.264,
+              "atFrame": 8288,
+              "offsetSec": 1.8,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "layer": "outro",
+      "startSec": 278.712,
+      "endSec": 286.392,
+      "narration": "先交押金、再拉家长、用小字撇清责任的，先停三秒。点赞收藏，转给家里最容易相信陌生来电的人。",
+      "shots": [
+        {
+          "id": "s-o1",
+          "layer": "outro",
+          "startSec": 278.712,
+          "endSec": 283.152,
+          "narration": "先交押金、再拉家长、用小字撇清责任的，先停三秒。",
+          "variant": "editorial",
+          "kicker": "收尾 · 防骗自查",
+          "headline": "先停三秒",
+          "subtitle": "先交押金 · 再拉家长 · 小字免责",
+          "scene": "anime-panel",
+          "visual": "奶油动漫页（editorial）：主角举起手掌做出「停」的手势，面前浮现押金、家长、合同小字三个警示符号。",
+          "visualAsset": "assets/anime/o1.png",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 278.712,
+              "atFrame": 8361,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "stamp",
+              "name": "定论落槌 stamp",
+              "category": "emphasis",
+              "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
+              "trigger": "先停三秒",
+              "atSec": 279.512,
+              "atFrame": 8385,
+              "offsetSec": 0.8,
+              "status": "pending"
+            },
+            {
+              "id": "ding",
+              "name": "完成提示 ding",
+              "category": "ui",
+              "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
+              "trigger": "提醒落定",
+              "atSec": 281.312,
+              "atFrame": 8439,
+              "offsetSec": 2.6,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "s-o2",
+          "layer": "outro",
+          "startSec": 283.152,
+          "endSec": 286.392,
+          "narration": "点赞收藏，转给家里最容易相信陌生来电的人。",
+          "variant": "biglist",
+          "kicker": "防骗自查清单",
+          "headline": "转给最容易相信来电的人",
+          "subtitle": "内容基于公开案例与机制拆解，旨在提升防骗识别能力，不构成法律意见；涉及具体案件以官方通报为准。",
+          "points": [
+            "先喊家长 · 再报年龄 · 提保障卡",
+            "押金不进公司账户",
+            "合同写：会员互助不是保险"
+          ],
+          "itemTimingsSec": [
+            0.5,
+            1.5,
+            2.5
+          ],
+          "scene": "info-board",
+          "characterPosition": "bottom-left",
+          "visual": "深色网格信息屏（biglist）：三条防骗自查清单依次点亮，底部固定免责声明小字；左下角主角徽章。",
+          "sfx": [
+            {
+              "id": "whoosh",
+              "name": "转场风声 whoosh",
+              "category": "transition",
+              "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
+              "trigger": "切页入场",
+              "atSec": 283.152,
+              "atFrame": 8495,
+              "offsetSec": 0,
+              "status": "pending"
+            },
+            {
+              "id": "pop",
+              "name": "要点/标签弹出 pop",
+              "category": "ui",
+              "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
+              "trigger": "清单点亮",
+              "atSec": 283.552,
+              "atFrame": 8507,
+              "offsetSec": 0.4,
+              "status": "pending"
+            },
+            {
+              "id": "ding",
+              "name": "完成提示 ding",
+              "category": "ui",
+              "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
+              "trigger": "收藏提示",
+              "atSec": 284.952,
+              "atFrame": 8549,
+              "offsetSec": 1.8,
+              "status": "pending"
+            },
+            {
+              "id": "thud",
+              "name": "收束低音 thud",
+              "category": "emphasis",
+              "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
+              "trigger": "收束",
+              "atSec": 286.152,
+              "atFrame": 8585,
+              "offsetSec": 3,
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "startSec": 0,
+      "endSec": 2.04,
+      "text": "假合同骗两千四百人"
+    },
+    {
+      "startSec": 2.04,
+      "endSec": 3.36,
+      "text": "卷走两千一百万"
+    },
+    {
+      "startSec": 3.36,
+      "endSec": 4.872,
+      "text": "他哭着求退四万二"
+    },
+    {
+      "startSec": 4.87,
+      "endSec": 6.69,
+      "text": "你只抬了抬眼皮"
+    },
+    {
+      "startSec": 6.69,
+      "endSec": 9.288,
+      "text": "催款通知红字六十三万"
+    },
+    {
+      "startSec": 9.29,
+      "endSec": 11.46,
+      "text": "十平米隔断房泡面味"
+    },
+    {
+      "startSec": 11.46,
+      "endSec": 13.152,
+      "text": "你上了限高名单"
+    },
+    {
+      "startSec": 13.15,
+      "endSec": 14.74,
+      "text": "今天拆解互助卡"
+    },
+    {
+      "startSec": 14.74,
+      "endSec": 16.776,
+      "text": "拿互助金圈钱的灰产"
+    },
+    {
+      "startSec": 16.78,
+      "endSec": 17.64,
+      "text": "先停一手"
+    },
+    {
+      "startSec": 17.64,
+      "endSec": 20.232,
+      "text": "这是整条骗局最关键的破口"
+    },
+    {
+      "startSec": 20.23,
+      "endSec": 23.04,
+      "text": "老孟来电背景全是喊单声"
+    },
+    {
+      "startSec": 23.04,
+      "endSec": 25.09,
+      "text": "提成五成当天现金"
+    },
+    {
+      "startSec": 25.09,
+      "endSec": 26.88,
+      "text": "你推开冷库铁门"
+    },
+    {
+      "startSec": 26.88,
+      "endSec": 29.41,
+      "text": "二楼三十八人戴耳麦喊单"
+    },
+    {
+      "startSec": 29.41,
+      "endSec": 31.944,
+      "text": "墙上只有一张手写入账榜"
+    },
+    {
+      "startSec": 31.94,
+      "endSec": 34.47,
+      "text": "老孟给你两百人名单和话术稿"
+    },
+    {
+      "startSec": 34.47,
+      "endSec": 36.22,
+      "text": "印着三家大公司标志"
+    },
+    {
+      "startSec": 36.22,
+      "endSec": 37.392,
+      "text": "排版歪得反常"
+    },
+    {
+      "startSec": 37.39,
+      "endSec": 39.81,
+      "text": "名单专挑急着上船的人"
+    },
+    {
+      "startSec": 39.81,
+      "endSec": 41.256,
+      "text": "少打听按稿念"
+    },
+    {
+      "startSec": 41.26,
+      "endSec": 43.44,
+      "text": "这条链分四步"
+    },
+    {
+      "startSec": 43.44,
+      "endSec": 46.344,
+      "text": "识局拆链留证设防"
+    },
+    {
+      "startSec": 46.34,
+      "endSec": 48.38,
+      "text": "你戴耳麦声音沉稳"
+    },
+    {
+      "startSec": 48.38,
+      "endSec": 50.42,
+      "text": "远洋集团直营招募"
+    },
+    {
+      "startSec": 50.42,
+      "endSec": 51.96,
+      "text": "押金少一千八"
+    },
+    {
+      "startSec": 51.96,
+      "endSec": 54.06,
+      "text": "你补一句一万二全包"
+    },
+    {
+      "startSec": 54.06,
+      "endSec": 55.22,
+      "text": "三天后上船"
+    },
+    {
+      "startSec": 55.22,
+      "endSec": 56.616,
+      "text": "对方沉默三秒"
+    },
+    {
+      "startSec": 56.62,
+      "endSec": 58.83,
+      "text": "三天拨出四百通电话"
+    },
+    {
+      "startSec": 58.83,
+      "endSec": 59.81,
+      "text": "签下四单"
+    },
+    {
+      "startSec": 59.81,
+      "endSec": 61.032,
+      "text": "提成两万四"
+    },
+    {
+      "startSec": 61.03,
+      "endSec": 63.49,
+      "text": "第四天中午客户发来截图"
+    },
+    {
+      "startSec": 63.49,
+      "endSec": 65.064,
+      "text": "为什么分两笔付"
+    },
+    {
+      "startSec": 65.06,
+      "endSec": 66.66,
+      "text": "你急翻话术本"
+    },
+    {
+      "startSec": 66.66,
+      "endSec": 68.52,
+      "text": "第三页标红那行"
+    },
+    {
+      "startSec": 68.52,
+      "endSec": 70.92,
+      "text": "你压低声线备案分账"
+    },
+    {
+      "startSec": 70.92,
+      "endSec": 72.51,
+      "text": "体检费走直营"
+    },
+    {
+      "startSec": 72.51,
+      "endSec": 74.376,
+      "text": "押金进互助专户"
+    },
+    {
+      "startSec": 74.38,
+      "endSec": 76.73,
+      "text": "八分钟后客户转来一万二"
+    },
+    {
+      "startSec": 76.73,
+      "endSec": 78.87,
+      "text": "半小时后上线转来六千"
+    },
+    {
+      "startSec": 78.87,
+      "endSec": 81.432,
+      "text": "你盯着多出的六千食指发抖"
+    },
+    {
+      "startSec": 81.43,
+      "endSec": 82.64,
+      "text": "这不是招聘"
+    },
+    {
+      "startSec": 82.64,
+      "endSec": 84.096,
+      "text": "是互助保证金"
+    },
+    {
+      "startSec": 84.1,
+      "endSec": 86.63,
+      "text": "它原是航运内部应急互助金"
+    },
+    {
+      "startSec": 86.63,
+      "endSec": 87.9,
+      "text": "套上直营外壳"
+    },
+    {
+      "startSec": 87.9,
+      "endSec": 89.16,
+      "text": "印成传单招人"
+    },
+    {
+      "startSec": 89.16,
+      "endSec": 90.79,
+      "text": "话术拆成三步"
+    },
+    {
+      "startSec": 90.79,
+      "endSec": 92.97,
+      "text": "先喊家长再报年龄"
+    },
+    {
+      "startSec": 92.97,
+      "endSec": 94.608,
+      "text": "最后提保障卡"
+    },
+    {
+      "startSec": 94.61,
+      "endSec": 97.83,
+      "text": "后台显示名单重复话术太硬"
+    },
+    {
+      "startSec": 97.83,
+      "endSec": 100.248,
+      "text": "成交十二单掉到三单"
+    },
+    {
+      "startSec": 100.25,
+      "endSec": 102.08,
+      "text": "退单截图摔到老秦桌上"
+    },
+    {
+      "startSec": 102.08,
+      "endSec": 102.82,
+      "text": "再这么打"
+    },
+    {
+      "startSec": 102.82,
+      "endSec": 104.28,
+      "text": "家长群迟早拉黑你"
+    },
+    {
+      "startSec": 104.28,
+      "endSec": 105.76,
+      "text": "押金没进公司账"
+    },
+    {
+      "startSec": 105.76,
+      "endSec": 107.67,
+      "text": "直接进了上线银行卡"
+    },
+    {
+      "startSec": 107.67,
+      "endSec": 108.936,
+      "text": "尾号7749"
+    },
+    {
+      "startSec": 108.94,
+      "endSec": 110.86,
+      "text": "一半当提成当场分掉"
+    },
+    {
+      "startSec": 110.86,
+      "endSec": 112.56,
+      "text": "一半留总账是纯利"
+    },
+    {
+      "startSec": 112.56,
+      "endSec": 113.98,
+      "text": "原以为会愧疚"
+    },
+    {
+      "startSec": 113.98,
+      "endSec": 116.59,
+      "text": "连开十单一天到手一万七"
+    },
+    {
+      "startSec": 116.59,
+      "endSec": 118.008,
+      "text": "刺痛很快没了"
+    },
+    {
+      "startSec": 118.01,
+      "endSec": 121.11,
+      "text": "八家影子公司全叫某某健康咨询"
+    },
+    {
+      "startSec": 121.11,
+      "endSec": 123.096,
+      "text": "法人是村里老人挂名"
+    },
+    {
+      "startSec": 123.1,
+      "endSec": 124.84,
+      "text": "花六万找境外团队"
+    },
+    {
+      "startSec": 124.84,
+      "endSec": 126.81,
+      "text": "做精仿公众号小程序"
+    },
+    {
+      "startSec": 126.81,
+      "endSec": 128.328,
+      "text": "客服头像都照搬"
+    },
+    {
+      "startSec": 128.33,
+      "endSec": 129.97,
+      "text": "系统跳出风险提醒"
+    },
+    {
+      "startSec": 129.97,
+      "endSec": 131.4,
+      "text": "你拿测试页盖掉"
+    },
+    {
+      "startSec": 131.4,
+      "endSec": 133.16,
+      "text": "合同第九页最底"
+    },
+    {
+      "startSec": 133.16,
+      "endSec": 135.432,
+      "text": "六号字印着一行小字"
+    },
+    {
+      "startSec": 135.43,
+      "endSec": 137.23,
+      "text": "本卡为会员互助"
+    },
+    {
+      "startSec": 137.23,
+      "endSec": 138.264,
+      "text": "不是保险"
+    },
+    {
+      "startSec": 138.26,
+      "endSec": 140.52,
+      "text": "老秦把后台权限交给你"
+    },
+    {
+      "startSec": 140.52,
+      "endSec": 141.65,
+      "text": "你只盯大盘"
+    },
+    {
+      "startSec": 141.65,
+      "endSec": 144.144,
+      "text": "哪条线不动就砍哪条话术"
+    },
+    {
+      "startSec": 144.14,
+      "endSec": 147.69,
+      "text": "境外贩子按条卖幼儿园家长名单"
+    },
+    {
+      "startSec": 147.69,
+      "endSec": 148.7,
+      "text": "八毛一条"
+    },
+    {
+      "startSec": 148.7,
+      "endSec": 150.984,
+      "text": "话术露破绽当天走人"
+    },
+    {
+      "startSec": 150.98,
+      "endSec": 153.76,
+      "text": "池子从八十万冲到一千二百万"
+    },
+    {
+      "startSec": 153.76,
+      "endSec": 155.68,
+      "text": "九十五万债一笔勾销"
+    },
+    {
+      "startSec": 155.68,
+      "endSec": 157.824,
+      "text": "数字越大越清楚关不住"
+    },
+    {
+      "startSec": 157.82,
+      "endSec": 160.12,
+      "text": "头几笔几百块住院费照付"
+    },
+    {
+      "startSec": 160.12,
+      "endSec": 161.79,
+      "text": "很快客服红灯连片"
+    },
+    {
+      "startSec": 161.79,
+      "endSec": 163.464,
+      "text": "每天几百条催兑付"
+    },
+    {
+      "startSec": 163.46,
+      "endSec": 166.95,
+      "text": "周大姐哭着说丈夫要交十二万手术费"
+    },
+    {
+      "startSec": 166.95,
+      "endSec": 168.912,
+      "text": "小唐按着免提不敢接"
+    },
+    {
+      "startSec": 168.91,
+      "endSec": 169.98,
+      "text": "你按掉通话"
+    },
+    {
+      "startSec": 169.98,
+      "endSec": 171.49,
+      "text": "把她拖进黑名单"
+    },
+    {
+      "startSec": 171.49,
+      "endSec": 172.776,
+      "text": "手机扣在桌上"
+    },
+    {
+      "startSec": 172.78,
+      "endSec": 174.52,
+      "text": "你改规矩超过三千"
+    },
+    {
+      "startSec": 174.52,
+      "endSec": 177.14,
+      "text": "要交原始住院票据医生签字"
+    },
+    {
+      "startSec": 177.14,
+      "endSec": 178.224,
+      "text": "和病房录像"
+    },
+    {
+      "startSec": 178.22,
+      "endSec": 179.57,
+      "text": "你让小唐先耗着"
+    },
+    {
+      "startSec": 179.57,
+      "endSec": 180.54,
+      "text": "催急了换号"
+    },
+    {
+      "startSec": 180.54,
+      "endSec": 182.664,
+      "text": "账上的钱一分不许往外走"
+    },
+    {
+      "startSec": 182.66,
+      "endSec": 185.49,
+      "text": "小唐攥着工牌退到门边"
+    },
+    {
+      "startSec": 185.49,
+      "endSec": 188.31,
+      "text": "五千多万开口三天见底"
+    },
+    {
+      "startSec": 188.31,
+      "endSec": 190.296,
+      "text": "谁心软谁一起沉"
+    },
+    {
+      "startSec": 190.3,
+      "endSec": 193.03,
+      "text": "两年后老秦赌球想挪三百万"
+    },
+    {
+      "startSec": 193.03,
+      "endSec": 195.528,
+      "text": "你把空壳合同拍在他桌上"
+    },
+    {
+      "startSec": 195.53,
+      "endSec": 197.4,
+      "text": "四万七千张互助卡"
+    },
+    {
+      "startSec": 197.4,
+      "endSec": 199.04,
+      "text": "账上五千六百万"
+    },
+    {
+      "startSec": 199.04,
+      "endSec": 201.384,
+      "text": "三百多座城市等着兑付"
+    },
+    {
+      "startSec": 201.38,
+      "endSec": 203.62,
+      "text": "江边大平层保时捷"
+    },
+    {
+      "startSec": 203.62,
+      "endSec": 206.14,
+      "text": "三份正规百万医疗险"
+    },
+    {
+      "startSec": 206.14,
+      "endSec": 209.232,
+      "text": "每晚惊醒七八回往楼下瞅"
+    },
+    {
+      "startSec": 209.23,
+      "endSec": 210.4,
+      "text": "你换境外号码"
+    },
+    {
+      "startSec": 210.4,
+      "endSec": 212.54,
+      "text": "钱过三道贸易公司转回来"
+    },
+    {
+      "startSec": 212.54,
+      "endSec": 214.296,
+      "text": "五个知情人全被辞退"
+    },
+    {
+      "startSec": 214.3,
+      "endSec": 216.02,
+      "text": "报警电话一个接一个"
+    },
+    {
+      "startSec": 216.02,
+      "endSec": 217.92,
+      "text": "一晚上写满两本接警簿"
+    },
+    {
+      "startSec": 217.92,
+      "endSec": 219.24,
+      "text": "家属拿卡找上门"
+    },
+    {
+      "startSec": 219.24,
+      "endSec": 220.752,
+      "text": "公司连电脑都搬了"
+    },
+    {
+      "startSec": 220.75,
+      "endSec": 221.97,
+      "text": "翻翻爸妈抽屉"
+    },
+    {
+      "startSec": 221.97,
+      "endSec": 223.992,
+      "text": "别等一笔不会来的报销"
+    },
+    {
+      "startSec": 223.99,
+      "endSec": 225.21,
+      "text": "各地报案记录"
+    },
+    {
+      "startSec": 225.21,
+      "endSec": 227.448,
+      "text": "并成覆盖十九个省的线网"
+    },
+    {
+      "startSec": 227.45,
+      "endSec": 228.3,
+      "text": "风声一变"
+    },
+    {
+      "startSec": 228.3,
+      "endSec": 229.99,
+      "text": "你拔掉服务器硬盘"
+    },
+    {
+      "startSec": 229.99,
+      "endSec": 232.104,
+      "text": "当天遣散二十六个销售"
+    },
+    {
+      "startSec": 232.1,
+      "endSec": 234.48,
+      "text": "那本记着转账口令的硬壳笔记"
+    },
+    {
+      "startSec": 234.48,
+      "endSec": 236.136,
+      "text": "你在浴缸边点着了火"
+    },
+    {
+      "startSec": 236.14,
+      "endSec": 238.48,
+      "text": "九个挂名法人全谈好价"
+    },
+    {
+      "startSec": 238.48,
+      "endSec": 240.36,
+      "text": "只等有人点头认下"
+    },
+    {
+      "startSec": 240.36,
+      "endSec": 241.992,
+      "text": "你立刻带钱出境"
+    },
+    {
+      "startSec": 241.99,
+      "endSec": 244.51,
+      "text": "九月傍晚候机楼贵宾区"
+    },
+    {
+      "startSec": 244.51,
+      "endSec": 245.77,
+      "text": "你摩挲护照"
+    },
+    {
+      "startSec": 245.77,
+      "endSec": 249.048,
+      "text": "登机牌写着二十三分钟后起飞"
+    },
+    {
+      "startSec": 249.05,
+      "endSec": 251.35,
+      "text": "电视正播那间空办公室"
+    },
+    {
+      "startSec": 251.35,
+      "endSec": 252.96,
+      "text": "涉案四千六百万"
+    },
+    {
+      "startSec": 252.96,
+      "endSec": 254.112,
+      "text": "全链条收网"
+    },
+    {
+      "startSec": 254.11,
+      "endSec": 254.72,
+      "text": "刚起身"
+    },
+    {
+      "startSec": 254.72,
+      "endSec": 257.55,
+      "text": "那部只跟过账上线联系的备用机"
+    },
+    {
+      "startSec": 257.55,
+      "endSec": 258.768,
+      "text": "亮了陌生号码"
+    },
+    {
+      "startSec": 258.77,
+      "endSec": 261.91,
+      "text": "名单里正有一位网安民警的母亲"
+    },
+    {
+      "startSec": 261.91,
+      "endSec": 264.384,
+      "text": "抬头三个人已在三步之内"
+    },
+    {
+      "startSec": 264.38,
+      "endSec": 267.51,
+      "text": "那年你笑着收下第一笔两千九百八"
+    },
+    {
+      "startSec": 267.51,
+      "endSec": 270.024,
+      "text": "今天它买走了你整个后半生"
+    },
+    {
+      "startSec": 270.02,
+      "endSec": 271.5,
+      "text": "记住三个信号"
+    },
+    {
+      "startSec": 271.5,
+      "endSec": 273.47,
+      "text": "先喊家长再报年龄"
+    },
+    {
+      "startSec": 273.47,
+      "endSec": 274.464,
+      "text": "提保障卡"
+    },
+    {
+      "startSec": 274.46,
+      "endSec": 276.11,
+      "text": "押金不进公司账"
+    },
+    {
+      "startSec": 276.11,
+      "endSec": 278.712,
+      "text": "合同写会员互助不是保险"
+    },
+    {
+      "startSec": 278.71,
+      "endSec": 280.49,
+      "text": "先交押金再拉家长"
+    },
+    {
+      "startSec": 280.49,
+      "endSec": 282.26,
+      "text": "用小字撇清责任的"
+    },
+    {
+      "startSec": 282.26,
+      "endSec": 283.152,
+      "text": "先停三秒"
+    },
+    {
+      "startSec": 283.15,
+      "endSec": 283.83,
+      "text": "点赞收藏"
+    },
+    {
+      "startSec": 283.83,
+      "endSec": 286.392,
+      "text": "转给家里最容易相信陌生来电的人"
+    }
+  ],
+  "bgm": {
+    "needed": true,
+    "status": "pending",
+    "path": "assets/bgm.mp3",
+    "trackTitle": "冷账 · 案卷纪实",
+    "mood": "冷峻、悬疑、克制的纪实电子底色，不抢口播",
+    "style": "minimal dark ambient / documentary underscore：低频 synth pad 铺底 + 稀疏脉冲 + 轻金属质感打击点缀",
+    "tempoBpm": 84,
+    "durationSec": 292.61,
+    "loop": true,
+    "volume": {
+      "bgmUnderVoice": "0.24（与配音同播，压在人声之下）",
+      "fadeInSec": 2,
+      "fadeOutSec": 3
+    },
+    "instrumentation": [
+      "低频 synth pad",
+      "脉冲合成器",
+      "稀疏鼓点 / 心跳底噪",
+      "金属敲击点缀"
+    ],
+    "avoid": [
+      "欢快旋律",
+      "人声歌词 / 哼唱",
+      "强节奏电子舞曲",
+      "高频刺耳音色盖过口播"
+    ],
+    "sections": [
+      {
+        "pageId": "hook",
+        "intensity": "中低 → 中",
+        "note": "悬疑铺底；假合同与限高名单处轻微脉冲。"
+      },
+      {
+        "pageId": "setup",
+        "intensity": "低 → 中低",
+        "note": "冷库与喊单现场保持克制脉冲，给名单与话术留空间。"
+      },
+      {
+        "pageId": "step-1",
+        "intensity": "中",
+        "note": "话术与到账段落加入轻微电子脉冲。"
+      },
+      {
+        "pageId": "step-2",
+        "intensity": "中 → 中高",
+        "note": "资金池、红灯连片与周大姐来电处推高一层。"
+      },
+      {
+        "pageId": "step-3",
+        "intensity": "中",
+        "note": "报警、清场与销毁账本，保持冷静克制。"
+      },
+      {
+        "pageId": "step-4",
+        "intensity": "中高 → 高潮",
+        "note": "登机倒计时与收网逐步抬升，第一笔两千九百八处达到全片最高，随后骤停留白。"
+      },
+      {
+        "pageId": "outro",
+        "intensity": "低 → 收束",
+        "note": "回落到克制的 pad 铺底，结尾淡出 3 秒。"
+      }
+    ],
+    "generatedBy": "local ffmpeg synthesis (scripts/generate-bgm.mjs)",
+    "generatedNote": "本地合成：84 BPM 暗色氛围铺底 + 稀疏脉冲/鼓点 + 金属点缀；时长按 visual-script 总时长生成。"
+  },
+  "assumptions": [
+    "本期根据用户提供的《互助卡》视频口播（55 段、0.0s–354.0s）重新拆解为 7 页四层、59 个镜头；按账号 3–5 分钟目标压缩冗余连接词，保留全部人物、金额、道具与时间节点，未新增事实与数字。",
+    "故事中的人物与机构名称（老孟、老秦、小唐、周大姐、远洋集团、某某健康咨询等）均来自原口播素材，属案例化叙事，不对应可识别真实个体或机构；涉及具体案件以官方通报为准。",
+    "原稿中“洗钱人”按账号合规模板改写为“过账上线”，其余事实表述不变；全片口播与字幕已按 accounts/anti-fraud/AGENTS.md 3.4 自检（BLOCK 0 项）。",
+    "原稿 0s–354s 时间轴仅作为拆解参考；成片时间轴以豆包 TTS 逐镜头实测音频时长重算。",
+    "配音：将使用账号固定 TTS 刘飞 2.0（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3。",
+    "素材：动漫演绎插画由账号固定主角 hero-anime.png 作参考图、scripts/generate-anime-scene.mjs 生成（1280×720）；道具/证据静态图由 scripts/generate-image.mjs 生成（1024×1024）；封面由 scripts/generate-cover.py 生成 1920×1080。",
+    "BGM 由 scripts/generate-bgm.mjs 本地合成；音效由 scripts/generate-sfx.mjs 本地合成，按 shots[].sfx 的 atSec 播放。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 287.57s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 287.57s。",
+    "开场重剪（v2，针对 5 秒播放率）：0–2s 动漫钩子「假合同骗两千四百人」→ 2–5s 3D 笔记本转场「卷走两千一百万。他哭着求退四万二。」（拉长至约 3 秒，屏幕图与下一镜全屏同图 assets/opening-wide.png）→ 5s 后全屏演绎「你只抬了抬眼皮…」；原 37s 的 device 转场改为 editorial 动漫页，保证前 5 秒内完成一次完整转场。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 287.04s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 286.22s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 286.22s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 286.39s。",
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 286.39s。",
+    "v4 调整（2026-12-21）：右上角标题改为全集全局设置 visual-script.json 顶层 code（编译进 manifest 顶层 code，所有页面统一显示，含 device 转场），不再按镜头编号。"
+  ]
+}

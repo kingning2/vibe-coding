@@ -72,6 +72,19 @@
 - **变更**：仅按用户明确要求改账号级 `theme.json`（并同步本节记录），对之后新期数生效；不得在单期 manifest 或 `.tsx` 中覆盖。
 - 细则见 `.agents/skills/matrix-voiceover-compiler/references/fixed-assets.md`。
 
+### 3.7 口播文案写法（v12 悬念互动版；与账号专属要求 / 所选风格文件冲突时取更严格者）
+
+- **唯一文案源**：`accounts/{{SLUG}}/episodes/<episode-id>/script.md`；`visual-script.json` 的 `shots[].narration` 拼接必须与 `script.md` 口播正文逐字一致（仅忽略空白）。改文案先改 `script.md` 并经用户确认，再同步 `visual-script.json`；`script.md` 的引用块批注（5 秒完播结构、转场触发点、修订要点）只供制作，不朗读、不上屏。
+- **结构与体量**：固定四层（钩子 → 筹备 → 干货四步 → 收尾）；目标约 6 分钟（5.5–6.5 分钟，有效口播约 1500–1700 字），四步篇幅均衡、单步不堆砌；保留事实锚点，不改事实、不编数字；过 3.4 禁词；固定免责声明原样保留。
+- **钩子层（前 5 秒完播）**：首句只放轻量钩子（不堆高潮数字、无具体人物与第三人称、无「正片开始」）→ 工具 / 成本反差 → 反问拉入 + 案例数字 + 一个「为什么」的悬念；钩子层不做转发引导。
+- **筹备层**：首句只给门槛，**不重复钩子已说过的卖点**；给四步地图 + 一个数字/反问；钩子层、筹备层不出现具体人物与第三人称；每层只给新信息。
+- **「正片开始」转场**：筹备层全部说完后，正文首镜（`info-board/device` 3D 笔记本转场）固定口播「跟着我的视角，我将带你们走进这个套路，正片开始。」，全片仅一次；屏幕图与下一镜 `anime-panel/full` 同图。
+- **干货层（悬念 + 互动）**：每步至少留一个悬念提问或选择题（先让观众猜、下一段揭晓）；善用「换作是你」「你猜」「这句话，你品出味道了吗？」；人物随出场交代身份，故事统一第三人称「他」，「你」只用于互动、反问和防骗提醒；保留避坑点、阶段盘点与清算。
+- **收尾层**：举一反三 + 极简记忆句 + 评论区提问 + 定向转发 + 收藏清单；附录自查清单不朗读、不进时间轴。
+- **平台发布文案（随 `script.md` 一并生成，不朗读）**：每次生成或修改 `script.md`，都在文末附 `## 附：平台发布文案（不朗读 · 不进入配音与时间轴）`，按本账号 `AGENTS.md` 平台清单逐平台输出（默认至少 抖音 / 小红书 / 视频号；平台表另有 YouTube Shorts 等也补齐），每个平台给「标题 / 正文 / 标签」三件套——标题带 1 个核心数字或反常识点、不标题党；正文 2–4 句（钩子/悬念 → 识别信号或提醒 → 评论区互动/转发/收藏），末尾原样附固定免责声明；标签 3–6 个 `#话题`（选题 + 垂类 + 防骗/受众）；另附 `### 首评（发布后置顶）`——可直接粘贴的首条评论（一句引入 + 4–6 条编号清单，可复用附录自查清单 + 一句互动提问 + 固定免责声明）。同样过 3.4 禁词与平台侧重，不写内部结构术语，不写入 `visual-script.json` / `manifest.json`。
+- **屏上文案**：只面向观众，短、通俗；**严禁内部结构术语上屏**（钩子 / 悬念 / 筹备 / 干货 / 收尾 / 转折 / 分镜等）；列表/卡片不复述字幕整句；`anime-panel/editorial` 标题约 ≤11 全角等效字符避免折行孤字；字幕无标点、每条 ≤20 字、`emphasis` 为字幕精确子串、cue 去标点拼合等于 `narration` 去标点。
+- **增量改稿与复用**：改 `script.md`（确认）→ 同步 `visual-script.json` 改动镜头的 `narration / subtitles / screenText` → `node scripts/generate-voiceover-doubao.mjs {{SLUG}} <episode-id>`（`cache/` 中未改动分段按文本 hash 自动复用，只重生成改动镜头并重算时间轴）→ 时长变化时重跑 `generate-bgm.mjs` → `compile` → `sync` → `tsc --noEmit` → `render-episode` → 复制 `out/cover.png` → QA；素材优先复用 `assets/` 已有插画/静图，确实没有再生成并登记 `assetSummary`。
+
 ## 4. 代码与数据生成硬约束
 
 1. **唯一数据源**：每期内容写入 `accounts/{{SLUG}}/episodes/<episode-id>/manifest.json`，经 Zod schema 校验后由 `src/Root.tsx` 按 `archetype` + `episodeId` 注册并注入 `<Composition>` props；字幕、配色、组件偏好默认读 `accounts/{{SLUG}}/theme.json`；禁止把口播文案、时间、字幕、素材路径、主题色值写死在 `.tsx` 中。
@@ -93,10 +106,12 @@ accounts/{{SLUG}}/
 ├── theme.json             # 本类型默认字幕 / 配色 / 组件偏好 + 固定资产（人物小人 / TTS）
 └── episodes/
     └── <episode-id>/      # 如 ep-01
-        ├── script.md      # 本期口播定稿（合规复核与对照）
-        ├── manifest.json  # 本期时间轴、文案、相对素材路径、assumptions
-        ├── assets/        # 本期音视频 / 图片，路径与 manifest 一一对应
-        └── out/final.mp4  # scripts/render-episode.mjs 渲染输出
+        ├── script.md          # 本期口播定稿（唯一文案源：口播 + 自查清单 + 平台发布文案）
+        ├── visual-script.json # 镜头页面脚本（唯一镜头内容源）
+        ├── manifest.json      # 编译产物：本期时间轴、文案、相对素材路径、assumptions
+        ├── cache/             # TTS 分段 hash 缓存（已 gitignore，长期保留、增量复用）
+        ├── assets/            # 本期音视频 / 图片，路径与 manifest 一一对应
+        └── out/final.mp4      # scripts/render-episode.mjs 渲染输出
 ```
 
 > 组件与出片位置：`src/compositions/`（`remotion-ui add` 引入）、`src/remotion/primitives/`、`src/remotion/scenes/`、`scripts/render-episode.mjs`、`remotion.config.ts`。

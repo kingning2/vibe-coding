@@ -21,3 +21,6 @@ Thumbs.db
 
 
 .codegraph/*
+
+# Hash-keyed TTS segment cache (see scripts/generate-voiceover-*.mjs).
+accounts/*/episodes/*/cache/

@@ -178,7 +178,7 @@ export const shotSchema = z
     visual: z.string().default(""),
     visualAsset: z.string().min(1).optional(),
     sfx: z.array(sfxCueSchema).optional(),
-    /** Top-right meta code shown by anime-panel / info-board, e.g. "案卷·S001". */
+    /** Legacy per-shot top-right code; new episodes set the global `manifest.code` instead. */
     code: z.string().min(1).optional(),
     /** Large chapter number for info-board chapter variants, e.g. "01". */
     chapterNo: z.string().min(1).optional(),
@@ -259,6 +259,8 @@ export const manifestSchema = z
     account: z.string().min(1),
     archetype: z.string().min(1),
     title: z.string().min(1).optional(),
+    /** Global top-right label rendered on every page of the episode, e.g. "案卷 07 · 借名空壳卖货链". */
+    code: z.string().min(1).optional(),
     description: z.string().optional(),
     fps: z.number().positive().optional(),
     canvas: canvasSchema,

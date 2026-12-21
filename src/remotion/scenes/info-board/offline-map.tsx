@@ -155,9 +155,21 @@ export const OfflineMap: React.FC<OfflineMapProps> = ({
   let camY: number;
 
   if (isMarkers) {
-    span = interpolate(p, [0, 1], [190, 150], CLAMP);
-    camX = interpolate(p, [0, 1], [MAP_W * 0.5, MAP_W * 0.48], CLAMP);
-    camY = MAP_H * 0.47;
+    const pts = [hubPt, ...markerPts];
+    const xs = pts.map((pt) => pt[0]);
+    const ys = pts.map((pt) => pt[1]);
+    const minX = Math.min(...xs);
+    const maxX = Math.max(...xs);
+    const minY = Math.min(...ys);
+    const maxY = Math.max(...ys);
+    const aspect = height / width;
+    const needW = (maxX - minX) / 10 + 28;
+    const needH = ((maxY - minY) / 10 + 22) / aspect;
+    const fitSpan = Math.min(360, Math.max(46, needW, needH));
+    const startSpan = Math.min(360, fitSpan * 1.38);
+    span = interpolate(p, [0, 1], [startSpan, fitSpan], CLAMP);
+    camX = (minX + maxX) / 2;
+    camY = (minY + maxY) / 2;
   } else {
     const a = project(from);
     const b = project(to ?? from);

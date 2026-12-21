@@ -7,7 +7,12 @@
  *      (shot start/end, subtitle cues, pages, totalDurationSec)
  *   3. write the updated `visual-script.json`
  *
- * Usage: node scripts/generate-voiceover.mjs <slug> <episode-id>
+ * Per-shot clips are cached by text hash under `<episodeDir>/cache/` (override
+ * with `MATRIX_TTS_CACHE_DIR`): unchanged shots are reused; only new/changed
+ * shots are sent to edge-tts. `--warm-cache` fills the cache without touching
+ * voiceover.mp3 / visual-script.json.
+ *
+ * Usage: node scripts/generate-voiceover.mjs <slug> <episode-id> [--warm-cache]
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -54,6 +59,13 @@ function probeDurationSec(file) {
 const spoken = (s) => (s.match(/[一-鿿A-Za-z0-9]/g) || []).length;
 const round = (n, p = 2) => Math.round(n * 10 ** p) / 10 ** p;
 
+const TEMP_PATHS = [];
+function cleanupTempPaths() {
+  for (const target of TEMP_PATHS.splice(0)) {
+    fs.rmSync(target, { recursive: true, force: true });
+  }
+}
+
 function allocate(total, weights) {
   const sum = weights.reduce((a, b) => a + b, 0) || 1;
   let acc = 0;
@@ -71,9 +83,11 @@ function allocate(total, weights) {
 }
 
 async function main() {
-  const [slug, episodeId] = process.argv.slice(2);
+  const argv = process.argv.slice(2);
+  const warmCache = argv.includes("--warm-cache");
+  const [slug, episodeId] = argv.filter((a) => !a.startsWith("--"));
   if (!slug || !episodeId) {
-    console.log("用法: node scripts/generate-voiceover.mjs <slug> <episode-id>");
+    console.log("用法: node scripts/generate-voiceover.mjs <slug> <episode-id> [--warm-cache]");
     process.exitCode = 1;
     return;
   }
@@ -95,7 +109,9 @@ async function main() {
   if (!Array.isArray(shots) || !shots.length) throw new Error("visual-script.json 没有 shots");
 
   const assetsDir = path.join(episodeDir, "assets");
-  const segDir = path.join(assetsDir, "voiceover-segments");
+  const segDir = process.env.MATRIX_TTS_CACHE_DIR
+    ? path.join(process.env.MATRIX_TTS_CACHE_DIR, slug, episodeId)
+    : path.join(episodeDir, "cache");
   fs.mkdirSync(segDir, { recursive: true });
 
   const ratePct = Math.round(((tts.speed ?? 1) - 1) * 100);
@@ -103,6 +119,8 @@ async function main() {
 
   const segFiles = [];
   const durations = [];
+  let reusedCount = 0;
+  let generatedCount = 0;
   for (let i = 0; i < shots.length; i += 1) {
     const shot = shots[i];
     const text = String(shot.narration ?? "").trim();
@@ -143,11 +161,44 @@ async function main() {
       }
       if (!ok) throw new Error(`TTS 失败 shot ${shot.id}: ${lastErr}`);
       fs.writeFileSync(metaFile, JSON.stringify({ hash, text }, null, 2));
+      generatedCount += 1;
       console.log(`[tts ${i + 1}/${shots.length}] ${shot.id} (${text.length} chars)`);
+    } else {
+      reusedCount += 1;
     }
     const dur = probeDurationSec(segFile);
     segFiles.push(segFile);
     durations.push(dur);
+  }
+
+  const pruneStaleSegments = () => {
+    const expectedFiles = new Set(
+      segFiles.flatMap((f) => [path.basename(f), path.basename(f).replace(/\.mp3$/i, ".json")]),
+    );
+    for (const name of fs.readdirSync(segDir)) {
+      if (!expectedFiles.has(name)) {
+        fs.rmSync(path.join(segDir, name), { recursive: true, force: true });
+      }
+    }
+  };
+
+  if (warmCache) {
+    pruneStaleSegments();
+    console.log(
+      JSON.stringify(
+        {
+          status: "PASS",
+          mode: "warm-cache",
+          segments: shots.length,
+          reusedSegments: reusedCount,
+          generatedSegments: generatedCount,
+          cacheDir: path.relative(ROOT_DIR, segDir),
+        },
+        null,
+        2,
+      ),
+    );
+    return;
   }
 
   // concat into one voiceover mp3
@@ -166,6 +217,12 @@ async function main() {
     voiceoverPath,
   ]);
   const totalVoiceDur = probeDurationSec(voiceoverPath);
+  fs.rmSync(listFile, { force: true });
+  pruneStaleSegments();
+  cleanupTempPaths();
+  console.log(
+    `[tts] 复用未改动分段 ${reusedCount} 段，新生成 ${generatedCount} 段；缓存位于 ${path.relative(ROOT_DIR, segDir)}（下次仅重生成改动镜头）`,
+  );
 
   // rebuild timeline from real durations
   const fps = visual.canvas?.fps ?? theme.canvas.fps ?? 30;
@@ -271,6 +328,9 @@ async function main() {
         status: "PASS",
         voiceover: path.relative(ROOT_DIR, voiceoverPath),
         segments: shots.length,
+        reusedSegments: reusedCount,
+        generatedSegments: generatedCount,
+        cacheDir: path.relative(ROOT_DIR, segDir),
         totalDurationSec,
         audioBytes: fs.statSync(voiceoverPath).size,
         voice: tts.voiceId,
@@ -283,6 +343,7 @@ async function main() {
 }
 
 main().catch((err) => {
+  cleanupTempPaths();
   console.error(`BLOCK generate-voiceover failed: ${err?.message || err}`);
   process.exitCode = 1;
 });

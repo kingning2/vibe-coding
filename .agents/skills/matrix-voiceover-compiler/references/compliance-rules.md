@@ -1,6 +1,6 @@
 # Compliance Rules（多账号口播合规与风控词库）
 
-本文件供 `matrix-voiceover-compiler` 的子 Agent 派生与 `scripts/lint_script.py` 扫描使用。
+本文件供 `matrix-voiceover-compiler` 的子 Agent 派生与口播 / 发布文案合规自检使用。
 按 **阻断级（BLOCK）**、**告警级（WARN）**、**改写映射**、**免责声明** 四类维护。
 
 ---

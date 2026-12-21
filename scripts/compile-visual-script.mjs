@@ -74,6 +74,18 @@ function main() {
     );
   }
 
+  const globalCode = typeof visual.code === "string" ? visual.code.trim() : "";
+  if (globalCode) {
+    const legacyCodeShots = (visual.shots ?? [])
+      .filter((shot) => shot.screenText && shot.screenText.code)
+      .map((shot) => shot.id);
+    if (legacyCodeShots.length) {
+      throw new Error(
+        `右上角标题已改为全集全局设置 visual-script.json → code（"${globalCode}"）；请移除 shot.screenText.code：${legacyCodeShots.slice(0, 6).join(", ")}${legacyCodeShots.length > 6 ? ` 等 ${legacyCodeShots.length} 个镜头` : ""}`,
+      );
+    }
+  }
+
   const missing = [];
   const seenAssetPaths = new Set();
   const requireAsset = (relativePath, label) => {
@@ -186,6 +198,7 @@ function main() {
     account: slug,
     archetype: slug,
     title: visual.title,
+    ...(globalCode ? { code: globalCode } : {}),
     fps: visual.canvas?.fps ?? theme.canvas.fps,
     canvas: {
       width: visual.canvas?.width ?? theme.canvas.width,

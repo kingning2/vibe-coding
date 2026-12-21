@@ -798,6 +798,35 @@ const SFX_GAIN: Record<string, number> = {
   thud: 0.4,
 };
 
+const EpisodeCodeBadge: React.FC<{
+  code: string;
+  onPaper: boolean;
+  inkColor: string;
+  mutedColor: string;
+}> = ({ code, onPaper, inkColor, mutedColor }) => {
+  const { width } = useVideoConfig();
+  const u = width / 1920;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", zIndex: 60 }}>
+      <div
+        style={{
+          position: "absolute",
+          top: Math.round(35 * u),
+          right: Math.round(68 * u),
+          fontFamily: 'Consolas, "Courier New", monospace',
+          fontSize: Math.round(21 * u),
+          letterSpacing: "0.18em",
+          color: onPaper ? inkColor : mutedColor,
+          opacity: onPaper ? 0.62 : 0.75,
+          whiteSpace: "nowrap",
+        }}
+      >
+        {code}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const Episode: React.FC<EpisodeProps> = ({
   manifest,
   theme,
@@ -881,7 +910,9 @@ export const Episode: React.FC<EpisodeProps> = ({
             durationInFrames={Math.max(1, endFrame - startFrame)}
           >
             <SectionEntrance
-              transition={theme.motion.defaultTransition}
+              transition={
+                segmentIndex === 0 ? "cut" : theme.motion.defaultTransition
+              }
               maxFrames={overlapFrames}
               variantIndex={segmentIndex}
             >
@@ -900,6 +931,15 @@ export const Episode: React.FC<EpisodeProps> = ({
 
       {activeScene === "info-board" ? (
         <TvScreenOverlay strength={0.042} vignette={0.42} glare={false} />
+      ) : null}
+
+      {manifest.code ? (
+        <EpisodeCodeBadge
+          code={manifest.code}
+          onPaper={activeScene === "anime-panel"}
+          inkColor={theme.palette.paperInk ?? "#2B2A26"}
+          mutedColor={theme.palette.muted ?? "#94A3B8"}
+        />
       ) : null}
 
       {manifest.useCharacter && resolved.characterSrc ? (
