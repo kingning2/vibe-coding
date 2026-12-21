@@ -111,7 +111,7 @@ matrix-repo/
 - **每镜必须显式写 `component`（`scene`）并带齐 `variant` 必填字段**；没有合适场景时标「待开发组件：…」并停下问用户，不得写 schema 之外的名字。
 - **角色规则**：`anime-panel` 角色在插画里（不叠角落角色）；`info-board` 自动叠加左下角圆形主角徽章 `CharacterBadge`（随说话伸缩的放射线）+ 底部无底白字字幕。
 - **字幕**：无标点、每条 ≤20 字；`narration` 保留原文标点（供 TTS）。
-- **音效 / 配音 / BGM / 封面**：每镜 `sfx[]`（whoosh/pop/impact/...）；配音用账号固定 `fixedAssets.tts`（豆包 `doubao-seed-tts-2.0` 刘飞 2.0）经 `generate-voiceover-doubao.mjs` 逐镜生成并重算时间轴——每镜按文本 hash 缓存在 `episodes/<episode-id>/cache/<序号>-<shotId>.mp3/.json`（`MATRIX_TTS_CACHE_DIR` 可覆盖），未改动镜头自动复用、**只对新增/改动镜头请求 TTS**，`--warm-cache` 只补齐缓存不改 `voiceover.mp3`/时间轴；BGM/SFX 本地脚本合成；**画面素材优先复用期目录已有插画/静图**（未改镜头沿用原图，能匹配就复用），确实没有匹配画面才新生成并登记 `assetSummary`，已生成素材不重画；封面写 `visual-script.cover`，`generate-cover.py` 生成 1920×1080 PNG 并在第 0 帧隐藏展示。
+- **音效 / 配音 / BGM / 封面**：每镜 `sfx[]`（whoosh/pop/impact/...）；配音用账号固定 `fixedAssets.tts`（豆包 `doubao-seed-tts-2.0` 云舟 2.0）经 `generate-voiceover-doubao.mjs` 逐镜生成并重算时间轴——每镜按文本 hash 缓存在 `episodes/<episode-id>/cache/<序号>-<shotId>.mp3/.json`（`MATRIX_TTS_CACHE_DIR` 可覆盖），未改动镜头自动复用、**只对新增/改动镜头请求 TTS**，`--warm-cache` 只补齐缓存不改 `voiceover.mp3`/时间轴；BGM/SFX 本地脚本合成；**画面素材优先复用期目录已有插画/静图**（未改镜头沿用原图，能匹配就复用），确实没有匹配画面才新生成并登记 `assetSummary`，已生成素材不重画；封面写 `visual-script.cover`，`generate-cover.py` 生成 1920×1080 PNG 并在第 0 帧隐藏展示。
 - 一键构建：`node scripts/build-episode.mjs <slug> <episode-id>`；输出 `out/final.mp4` 与 `out/cover.png`。
 
 ---

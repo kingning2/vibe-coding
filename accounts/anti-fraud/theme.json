@@ -77,8 +77,8 @@
     "tts": {
       "provider": "doubao",
       "model": "doubao-seed-tts-2.0",
-      "voiceId": "zh_male_liufei_uranus_bigtts",
-      "name": "刘飞 2.0（豆包语音合成 2.0）",
+      "voiceId": "zh_male_m191_uranus_bigtts",
+      "name": "云舟 2.0（豆包语音合成 2.0）",
       "speed": 1.0,
       "status": "set"
     }

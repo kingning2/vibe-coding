@@ -10,7 +10,7 @@
     "width": 1920,
     "height": 1080
   },
-  "totalDurationSec": 363.408,
+  "totalDurationSec": 383.4,
   "assets": {
     "voiceover": "assets/voiceover.mp3",
     "bgm": "assets/bgm.mp3",
@@ -22,14 +22,14 @@
       "id": "hook",
       "layer": "hook",
       "startSec": 0,
-      "endSec": 31.104,
+      "endSec": 30.696,
       "narration": "跨境副业，别只想到代购。今天拆一条更隐蔽的链子：借名空壳卖货链。这套链条备齐的工具就两样：一沓境外公司注册书，和一份借名合同。38 块收的旧表壳，挂到境外卖 2900 美金，不用露脸、不找客户、不投广告。听到这儿，你心动了吗？搭六个怀表页面，44 小时到账 78 万欧元，转头 1600 万被扣。钱来得快，去得更快，为什么？",
       "shots": [
         {
           "id": "s-h1",
           "layer": "hook",
           "startSec": 0,
-          "endSec": 7.056,
+          "endSec": 6.672,
           "narration": "跨境副业，别只想到代购。今天拆一条更隐蔽的链子：借名空壳卖货链。",
           "variant": "editorial",
           "kicker": "案卷 07",
@@ -66,8 +66,8 @@
         {
           "id": "s-h2",
           "layer": "hook",
-          "startSec": 7.056,
-          "endSec": 13.32,
+          "startSec": 6.672,
+          "endSec": 12.528,
           "narration": "这套链条备齐的工具就两样：一沓境外公司注册书，和一份借名合同。",
           "variant": "full",
           "scene": "anime-panel",
@@ -80,8 +80,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 7.056,
-              "atFrame": 212,
+              "atSec": 6.672,
+              "atFrame": 200,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -91,8 +91,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "画框出现",
-              "atSec": 7.406,
-              "atFrame": 222,
+              "atSec": 7.022,
+              "atFrame": 211,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -102,8 +102,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "文件与合同翻动",
-              "atSec": 8.656,
-              "atFrame": 260,
+              "atSec": 8.272,
+              "atFrame": 248,
               "offsetSec": 1.6,
               "status": "pending"
             }
@@ -112,8 +112,8 @@
         {
           "id": "s-h3",
           "layer": "hook",
-          "startSec": 13.32,
-          "endSec": 17.76,
+          "startSec": 12.528,
+          "endSec": 16.968,
           "narration": "38 块收的旧表壳，挂到境外卖 2900 美金，",
           "variant": "window",
           "kicker": "价差",
@@ -137,8 +137,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 13.32,
-              "atFrame": 400,
+              "atSec": 12.528,
+              "atFrame": 376,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -148,8 +148,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 13.57,
-              "atFrame": 407,
+              "atSec": 12.778,
+              "atFrame": 383,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -159,8 +159,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第二条要点出现",
-              "atSec": 15.62,
-              "atFrame": 469,
+              "atSec": 14.828,
+              "atFrame": 445,
               "offsetSec": 2.3,
               "status": "pending"
             }
@@ -169,8 +169,8 @@
         {
           "id": "s-h4",
           "layer": "hook",
-          "startSec": 17.76,
-          "endSec": 22.008,
+          "startSec": 16.968,
+          "endSec": 21.624,
           "narration": "不用露脸、不找客户、不投广告。听到这儿，你心动了吗？",
           "variant": "biglist",
           "kicker": "零门槛三不",
@@ -196,8 +196,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 17.76,
-              "atFrame": 533,
+              "atSec": 16.968,
+              "atFrame": 509,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -207,8 +207,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 第 1 条出现",
-              "atSec": 18.06,
-              "atFrame": 542,
+              "atSec": 17.268,
+              "atFrame": 518,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -218,8 +218,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 2 条出现",
-              "atSec": 18.96,
-              "atFrame": 569,
+              "atSec": 18.168,
+              "atFrame": 545,
               "offsetSec": 1.2,
               "status": "pending"
             },
@@ -229,8 +229,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 3 条出现",
-              "atSec": 19.86,
-              "atFrame": 596,
+              "atSec": 19.068,
+              "atFrame": 572,
               "offsetSec": 2.1,
               "status": "pending"
             },
@@ -240,8 +240,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "互动问句落定",
-              "atSec": 21.36,
-              "atFrame": 641,
+              "atSec": 20.568,
+              "atFrame": 617,
               "offsetSec": 3.6,
               "status": "pending"
             }
@@ -250,8 +250,8 @@
         {
           "id": "s-h5",
           "layer": "hook",
-          "startSec": 22.008,
-          "endSec": 28.848,
+          "startSec": 21.624,
+          "endSec": 28.272,
           "narration": "搭六个怀表页面，44 小时到账 78 万欧元，转头 1600 万被扣。",
           "variant": "editorial",
           "kicker": "真实案例",
@@ -275,8 +275,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 22.008,
-              "atFrame": 660,
+              "atSec": 21.624,
+              "atFrame": 649,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -286,8 +286,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 22.358,
-              "atFrame": 671,
+              "atSec": 21.974,
+              "atFrame": 659,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -297,8 +297,8 @@
               "category": "warning",
               "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
               "trigger": "“1600 万被扣”红字弹出时",
-              "atSec": 26.408,
-              "atFrame": 792,
+              "atSec": 26.024,
+              "atFrame": 781,
               "offsetSec": 4.4,
               "status": "pending"
             }
@@ -307,8 +307,8 @@
         {
           "id": "s-h6",
           "layer": "hook",
-          "startSec": 28.848,
-          "endSec": 31.104,
+          "startSec": 28.272,
+          "endSec": 30.696,
           "narration": "钱来得快，去得更快，为什么？",
           "variant": "quote",
           "kicker": "问题来了",
@@ -324,8 +324,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 28.848,
-              "atFrame": 865,
+              "atSec": 28.272,
+              "atFrame": 848,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -335,8 +335,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "金句落定",
-              "atSec": 29.348,
-              "atFrame": 880,
+              "atSec": 28.772,
+              "atFrame": 863,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -347,15 +347,15 @@
     {
       "id": "setup",
       "layer": "setup",
-      "startSec": 31.104,
-      "endSec": 49.896,
+      "startSec": 30.696,
+      "endSec": 50.616,
       "narration": "门槛只剩两条：会搭页面，肯借名字，别的都不要求。整条链分四步：造壳挂价、扩盘借名、换壳转嫁、封口清算。420 亿过一趟，抽六个点，就是 25 亿。先别急着羡慕：换作是你，这钱你敢接吗？",
       "shots": [
         {
           "id": "s-s1",
           "layer": "setup",
-          "startSec": 31.104,
-          "endSec": 35.952,
+          "startSec": 30.696,
+          "endSec": 35.52,
           "narration": "门槛只剩两条：会搭页面，肯借名字，别的都不要求。",
           "variant": "editorial",
           "kicker": "门槛",
@@ -371,8 +371,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 31.104,
-              "atFrame": 933,
+              "atSec": 30.696,
+              "atFrame": 921,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -382,8 +382,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "顶部标题上浮出现",
-              "atSec": 31.454,
-              "atFrame": 944,
+              "atSec": 31.046,
+              "atFrame": 931,
               "offsetSec": 0.35,
               "status": "pending"
             }
@@ -392,8 +392,8 @@
         {
           "id": "s-s2",
           "layer": "setup",
-          "startSec": 35.952,
-          "endSec": 42.216,
+          "startSec": 35.52,
+          "endSec": 42.336,
           "narration": "整条链分四步：造壳挂价、扩盘借名、换壳转嫁、封口清算。",
           "variant": "flow",
           "kicker": "拆解路径",
@@ -432,8 +432,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 35.952,
-              "atFrame": 1079,
+              "atSec": 35.52,
+              "atFrame": 1066,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -443,8 +443,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 节点出现",
-              "atSec": 36.202,
-              "atFrame": 1086,
+              "atSec": 35.77,
+              "atFrame": 1073,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -454,8 +454,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "步骤节点推进",
-              "atSec": 37.352,
-              "atFrame": 1121,
+              "atSec": 36.92,
+              "atFrame": 1108,
               "offsetSec": 1.4,
               "status": "pending"
             },
@@ -465,8 +465,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "步骤节点推进",
-              "atSec": 38.552,
-              "atFrame": 1157,
+              "atSec": 38.12,
+              "atFrame": 1144,
               "offsetSec": 2.6,
               "status": "pending"
             }
@@ -475,8 +475,8 @@
         {
           "id": "s-s3",
           "layer": "setup",
-          "startSec": 42.216,
-          "endSec": 46.656,
+          "startSec": 42.336,
+          "endSec": 46.584,
           "narration": "420 亿过一趟，抽六个点，就是 25 亿。",
           "variant": "stat",
           "kicker": "一个数",
@@ -497,8 +497,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 42.216,
-              "atFrame": 1266,
+              "atSec": 42.336,
+              "atFrame": 1270,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -508,8 +508,8 @@
               "category": "counter",
               "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
               "trigger": "数字滚动",
-              "atSec": 42.516,
-              "atFrame": 1275,
+              "atSec": 42.636,
+              "atFrame": 1279,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -519,8 +519,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "数字定格",
-              "atSec": 44.616,
-              "atFrame": 1338,
+              "atSec": 44.736,
+              "atFrame": 1342,
               "offsetSec": 2.4,
               "status": "pending"
             }
@@ -529,8 +529,8 @@
         {
           "id": "s-s4",
           "layer": "setup",
-          "startSec": 46.656,
-          "endSec": 49.896,
+          "startSec": 46.584,
+          "endSec": 50.616,
           "narration": "先别急着羡慕：换作是你，这钱你敢接吗？",
           "variant": "quote",
           "kicker": "换作是你",
@@ -547,8 +547,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 46.656,
-              "atFrame": 1400,
+              "atSec": 46.584,
+              "atFrame": 1398,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -558,8 +558,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "金句落定",
-              "atSec": 47.156,
-              "atFrame": 1415,
+              "atSec": 47.084,
+              "atFrame": 1413,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -571,16 +571,16 @@
       "id": "step-1",
       "layer": "body",
       "stepTerm": "识局",
-      "startSec": 49.896,
-      "endSec": 136.824,
+      "startSec": 50.616,
+      "endSec": 142.512,
       "narration": "跟着我的视角，我将带你们走进这个套路，正片开始。第一步，造壳。先看一个 31 岁男人：他原本卖挖掘机，后来在佛山南海租了间 47 平办公室做海外网店。深夜十一点，他盯着电脑发愁：十个月流水 430 万，扣完只剩 28 万。手机亮了，是跑资金生意的祁姐。她约他见面，在纸巾上写下：420 亿。钱散在 58 个国家，境外漂过三道手，缺一条不显眼的通道过账。活儿很简单：搭境外钟表站，墙那边的人照名单下单付款，过一趟账抽六个点。他问：有正规通道，为什么还分他六个点？老崔拍他肩：干满半年就收手，没人查得到。老崔是线上出面的人，背后老板是秦叔，人在境外。可白掉的饼底下压着牢门；账上只剩 8.3 万，他坐到天亮，回了四个字：走四百万。明知道有坑，他为什么还接？造壳，就是用八份注册文件搭出三个钟表站，把 38 块的旧表壳挂到境外，标价 2900 美金，暗单半夜响个不停。36 小时，400 万等值外币打进他的收款账户。他结清尾款，给自己划了条线：到 900 万就停手。货真、报关真、税也交足，你猜最后被买走的是什么？不是货，是你这个人。",
       "shots": [
         {
           "id": "s-b1-0",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 49.896,
-          "endSec": 54.168,
+          "startSec": 50.616,
+          "endSec": 55.056,
           "narration": "跟着我的视角，我将带你们走进这个套路，正片开始。",
           "variant": "device",
           "kicker": "跟着我的视角 · 正片开始",
@@ -596,8 +596,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 49.896,
-              "atFrame": 1497,
+              "atSec": 50.616,
+              "atFrame": 1518,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -607,8 +607,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 50.146,
-              "atFrame": 1504,
+              "atSec": 50.866,
+              "atFrame": 1526,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -618,8 +618,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“正片开始”落定",
-              "atSec": 50.396,
-              "atFrame": 1512,
+              "atSec": 51.116,
+              "atFrame": 1533,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -629,8 +629,8 @@
           "id": "s-b1-1",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 54.168,
-          "endSec": 58.2,
+          "startSec": 55.056,
+          "endSec": 59.088,
           "narration": "第一步，造壳。先看一个 31 岁男人：",
           "variant": "full",
           "scene": "anime-panel",
@@ -643,8 +643,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 54.168,
-              "atFrame": 1625,
+              "atSec": 55.056,
+              "atFrame": 1652,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -654,8 +654,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "图片画框弹性弹出",
-              "atSec": 54.468,
-              "atFrame": 1634,
+              "atSec": 55.356,
+              "atFrame": 1661,
               "offsetSec": 0.3,
               "status": "pending"
             }
@@ -665,8 +665,8 @@
           "id": "s-b1-2",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 58.2,
-          "endSec": 64.08,
+          "startSec": 59.088,
+          "endSec": 65.76,
           "narration": "他原本卖挖掘机，后来在佛山南海租了间 47 平办公室做海外网店。",
           "variant": "window",
           "kicker": "第一步 · 识局",
@@ -692,8 +692,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 58.2,
-              "atFrame": 1746,
+              "atSec": 59.088,
+              "atFrame": 1773,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -703,8 +703,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 58.45,
-              "atFrame": 1754,
+              "atSec": 59.338,
+              "atFrame": 1780,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -714,8 +714,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "卡片逐条出现",
-              "atSec": 60.4,
-              "atFrame": 1812,
+              "atSec": 61.288,
+              "atFrame": 1839,
               "offsetSec": 2.2,
               "status": "pending"
             },
@@ -725,8 +725,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "卡片逐条出现",
-              "atSec": 62.4,
-              "atFrame": 1872,
+              "atSec": 63.288,
+              "atFrame": 1899,
               "offsetSec": 4.2,
               "status": "pending"
             }
@@ -736,8 +736,8 @@
           "id": "s-b1-3",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 64.08,
-          "endSec": 70.128,
+          "startSec": 65.76,
+          "endSec": 73.008,
           "narration": "深夜十一点，他盯着电脑发愁：十个月流水 430 万，扣完只剩 28 万。",
           "variant": "full",
           "scene": "anime-panel",
@@ -750,8 +750,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 64.08,
-              "atFrame": 1922,
+              "atSec": 65.76,
+              "atFrame": 1973,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -761,8 +761,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "图片画框弹性弹出",
-              "atSec": 64.38,
-              "atFrame": 1931,
+              "atSec": 66.06,
+              "atFrame": 1982,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -772,8 +772,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "账单纸张翻动",
-              "atSec": 65.48,
-              "atFrame": 1964,
+              "atSec": 67.16,
+              "atFrame": 2015,
               "offsetSec": 1.4,
               "status": "pending"
             }
@@ -783,8 +783,8 @@
           "id": "s-b1-4",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 70.128,
-          "endSec": 76.968,
+          "startSec": 73.008,
+          "endSec": 79.848,
           "narration": "手机亮了，是跑资金生意的祁姐。她约他见面，在纸巾上写下：420 亿。",
           "variant": "editorial",
           "kicker": "第一步 · 识局",
@@ -808,8 +808,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 70.128,
-              "atFrame": 2104,
+              "atSec": 73.008,
+              "atFrame": 2190,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -819,8 +819,8 @@
               "category": "ui",
               "description": "手机消息提示音 ding-dong，两声短音。",
               "trigger": "手机消息亮起",
-              "atSec": 70.328,
-              "atFrame": 2110,
+              "atSec": 73.208,
+              "atFrame": 2196,
               "offsetSec": 0.2,
               "status": "pending"
             },
@@ -830,8 +830,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 70.478,
-              "atFrame": 2114,
+              "atSec": 73.358,
+              "atFrame": 2201,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -841,8 +841,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "纸巾上写下 420 亿时",
-              "atSec": 73.528,
-              "atFrame": 2206,
+              "atSec": 76.408,
+              "atFrame": 2292,
               "offsetSec": 3.4,
               "status": "pending"
             }
@@ -852,8 +852,8 @@
           "id": "s-b1-5",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 76.968,
-          "endSec": 81.624,
+          "startSec": 79.848,
+          "endSec": 85.32,
           "narration": "钱散在 58 个国家，境外漂过三道手，缺一条不显眼的通道过账。",
           "variant": "window",
           "kicker": "第一步 · 识局",
@@ -879,8 +879,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 76.968,
-              "atFrame": 2309,
+              "atSec": 79.848,
+              "atFrame": 2395,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -890,8 +890,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 77.218,
-              "atFrame": 2317,
+              "atSec": 80.098,
+              "atFrame": 2403,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -901,8 +901,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 79.168,
-              "atFrame": 2375,
+              "atSec": 82.048,
+              "atFrame": 2461,
               "offsetSec": 2.2,
               "status": "pending"
             },
@@ -912,8 +912,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 80.968,
-              "atFrame": 2429,
+              "atSec": 83.848,
+              "atFrame": 2515,
               "offsetSec": 4,
               "status": "pending"
             }
@@ -923,8 +923,8 @@
           "id": "s-b1-6",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 81.624,
-          "endSec": 88.656,
+          "startSec": 85.32,
+          "endSec": 92.376,
           "narration": "活儿很简单：搭境外钟表站，墙那边的人照名单下单付款，过一趟账抽六个点。",
           "variant": "flow",
           "kicker": "第一步 · 识局",
@@ -958,8 +958,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 81.624,
-              "atFrame": 2449,
+              "atSec": 85.32,
+              "atFrame": 2560,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -969,8 +969,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 节点出现",
-              "atSec": 81.874,
-              "atFrame": 2456,
+              "atSec": 85.57,
+              "atFrame": 2567,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -980,8 +980,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "步骤节点推进",
-              "atSec": 84.224,
-              "atFrame": 2527,
+              "atSec": 87.92,
+              "atFrame": 2638,
               "offsetSec": 2.6,
               "status": "pending"
             },
@@ -991,8 +991,8 @@
               "category": "foley",
               "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
               "trigger": "抽成到账",
-              "atSec": 86.424,
-              "atFrame": 2593,
+              "atSec": 90.12,
+              "atFrame": 2704,
               "offsetSec": 4.8,
               "status": "pending"
             }
@@ -1002,8 +1002,8 @@
           "id": "s-b1-7",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 88.656,
-          "endSec": 92.52,
+          "startSec": 92.376,
+          "endSec": 96.024,
           "narration": "他问：有正规通道，为什么还分他六个点？",
           "variant": "quote",
           "kicker": "第一步 · 识局",
@@ -1018,8 +1018,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 88.656,
-              "atFrame": 2660,
+              "atSec": 92.376,
+              "atFrame": 2771,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1029,8 +1029,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "问句落定",
-              "atSec": 89.156,
-              "atFrame": 2675,
+              "atSec": 92.876,
+              "atFrame": 2786,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -1040,8 +1040,8 @@
           "id": "s-b1-8",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 92.52,
-          "endSec": 102,
+          "startSec": 96.024,
+          "endSec": 104.712,
           "narration": "老崔拍他肩：干满半年就收手，没人查得到。老崔是线上出面的人，背后老板是秦叔，人在境外。",
           "variant": "editorial",
           "kicker": "第一步 · 识局",
@@ -1057,8 +1057,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 92.52,
-              "atFrame": 2776,
+              "atSec": 96.024,
+              "atFrame": 2881,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1068,8 +1068,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 92.82,
-              "atFrame": 2785,
+              "atSec": 96.324,
+              "atFrame": 2890,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -1079,8 +1079,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“干满半年就收手”落定",
-              "atSec": 94.02,
-              "atFrame": 2821,
+              "atSec": 97.524,
+              "atFrame": 2926,
               "offsetSec": 1.5,
               "status": "pending"
             }
@@ -1090,8 +1090,8 @@
           "id": "s-b1-9",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 102,
-          "endSec": 103.848,
+          "startSec": 104.712,
+          "endSec": 106.752,
           "narration": "可白掉的饼底下压着牢门；",
           "variant": "editorial",
           "kicker": "第一步 · 识局",
@@ -1115,8 +1115,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 102,
-              "atFrame": 3060,
+              "atSec": 104.712,
+              "atFrame": 3141,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1126,8 +1126,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "金句标题落定",
-              "atSec": 103.798,
-              "atFrame": 3114,
+              "atSec": 106.51,
+              "atFrame": 3195,
               "offsetSec": 1.798,
               "status": "pending"
             },
@@ -1137,8 +1137,8 @@
               "category": "emphasis",
               "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
               "trigger": "“底下压着牢门”落定",
-              "atSec": 103.798,
-              "atFrame": 3114,
+              "atSec": 106.51,
+              "atFrame": 3195,
               "offsetSec": 1.798,
               "status": "pending"
             }
@@ -1148,8 +1148,8 @@
           "id": "s-b1-10",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 103.848,
-          "endSec": 109.488,
+          "startSec": 106.752,
+          "endSec": 111.816,
           "narration": "账上只剩 8.3 万，他坐到天亮，回了四个字：走四百万。",
           "variant": "stat",
           "kicker": "第一步 · 识局",
@@ -1171,8 +1171,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 103.848,
-              "atFrame": 3115,
+              "atSec": 106.752,
+              "atFrame": 3203,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1182,8 +1182,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "数字 / 标题出现",
-              "atSec": 104.098,
-              "atFrame": 3123,
+              "atSec": 107.002,
+              "atFrame": 3210,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -1193,8 +1193,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“走四百万”落定",
-              "atSec": 107.248,
-              "atFrame": 3217,
+              "atSec": 110.152,
+              "atFrame": 3305,
               "offsetSec": 3.4,
               "status": "pending"
             }
@@ -1204,8 +1204,8 @@
           "id": "s-b1-11",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 109.488,
-          "endSec": 111.744,
+          "startSec": 111.816,
+          "endSec": 114.24,
           "narration": "明知道有坑，他为什么还接？",
           "variant": "quote",
           "kicker": "第一步 · 识局",
@@ -1221,8 +1221,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 109.488,
-              "atFrame": 3285,
+              "atSec": 111.816,
+              "atFrame": 3354,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1232,8 +1232,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "问句落定",
-              "atSec": 109.988,
-              "atFrame": 3300,
+              "atSec": 112.316,
+              "atFrame": 3369,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -1243,8 +1243,8 @@
           "id": "s-b1-12",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 111.744,
-          "endSec": 118.416,
+          "startSec": 114.24,
+          "endSec": 121.896,
           "narration": "造壳，就是用八份注册文件搭出三个钟表站，把 38 块的旧表壳挂到境外，",
           "variant": "window",
           "kicker": "第一步 · 识局",
@@ -1270,8 +1270,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 111.744,
-              "atFrame": 3352,
+              "atSec": 114.24,
+              "atFrame": 3427,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1281,8 +1281,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 111.994,
-              "atFrame": 3360,
+              "atSec": 114.49,
+              "atFrame": 3435,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -1292,8 +1292,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "注册文件翻动",
-              "atSec": 112.944,
-              "atFrame": 3388,
+              "atSec": 115.44,
+              "atFrame": 3463,
               "offsetSec": 1.2,
               "status": "pending"
             },
@@ -1303,8 +1303,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 113.944,
-              "atFrame": 3418,
+              "atSec": 116.44,
+              "atFrame": 3493,
               "offsetSec": 2.2,
               "status": "pending"
             }
@@ -1314,8 +1314,8 @@
           "id": "s-b1-13",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 118.416,
-          "endSec": 121.872,
+          "startSec": 121.896,
+          "endSec": 125.76,
           "narration": "标价 2900 美金，暗单半夜响个不停。",
           "variant": "window-right",
           "kicker": "第一步 · 识局",
@@ -1339,8 +1339,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 118.416,
-              "atFrame": 3552,
+              "atSec": 121.896,
+              "atFrame": 3657,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1350,8 +1350,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点卡出现",
-              "atSec": 118.666,
-              "atFrame": 3560,
+              "atSec": 122.146,
+              "atFrame": 3664,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -1361,8 +1361,8 @@
               "category": "ui",
               "description": "手机消息提示音 ding-dong，两声短音。",
               "trigger": "暗单提示音",
-              "atSec": 118.816,
-              "atFrame": 3564,
+              "atSec": 122.296,
+              "atFrame": 3669,
               "offsetSec": 0.4,
               "status": "pending"
             },
@@ -1372,8 +1372,8 @@
               "category": "foley",
               "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
               "trigger": "订单到账",
-              "atSec": 120.216,
-              "atFrame": 3606,
+              "atSec": 123.696,
+              "atFrame": 3711,
               "offsetSec": 1.8,
               "status": "pending"
             }
@@ -1383,8 +1383,8 @@
           "id": "s-b1-14",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 121.872,
-          "endSec": 125.904,
+          "startSec": 125.76,
+          "endSec": 130.008,
           "narration": "36 小时，400 万等值外币打进他的收款账户。",
           "variant": "stat",
           "kicker": "第一步 · 识局",
@@ -1405,8 +1405,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 121.872,
-              "atFrame": 3656,
+              "atSec": 125.76,
+              "atFrame": 3773,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1416,8 +1416,8 @@
               "category": "counter",
               "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
               "trigger": "数字滚动",
-              "atSec": 122.172,
-              "atFrame": 3665,
+              "atSec": 126.06,
+              "atFrame": 3782,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -1427,8 +1427,8 @@
               "category": "foley",
               "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
               "trigger": "到账提示",
-              "atSec": 123.772,
-              "atFrame": 3713,
+              "atSec": 127.66,
+              "atFrame": 3830,
               "offsetSec": 1.9,
               "status": "pending"
             },
@@ -1438,8 +1438,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "数字定格",
-              "atSec": 122.372,
-              "atFrame": 3671,
+              "atSec": 126.26,
+              "atFrame": 3788,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -1449,8 +1449,8 @@
           "id": "s-b1-15",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 125.904,
-          "endSec": 130.176,
+          "startSec": 130.008,
+          "endSec": 135.048,
           "narration": "他结清尾款，给自己划了条线：到 900 万就停手。",
           "variant": "editorial",
           "kicker": "第一步 · 识局",
@@ -1465,8 +1465,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 125.904,
-              "atFrame": 3777,
+              "atSec": 130.008,
+              "atFrame": 3900,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1476,8 +1476,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 126.254,
-              "atFrame": 3788,
+              "atSec": 130.358,
+              "atFrame": 3911,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -1487,8 +1487,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "结清尾款单据翻动",
-              "atSec": 126.304,
-              "atFrame": 3789,
+              "atSec": 130.408,
+              "atFrame": 3912,
               "offsetSec": 0.4,
               "status": "pending"
             }
@@ -1498,8 +1498,8 @@
           "id": "s-b1-16",
           "layer": "body",
           "stepTerm": "识局",
-          "startSec": 130.176,
-          "endSec": 136.824,
+          "startSec": 135.048,
+          "endSec": 142.512,
           "narration": "货真、报关真、税也交足，你猜最后被买走的是什么？不是货，是你这个人。",
           "variant": "editorial",
           "kicker": "第一步 · 识局",
@@ -1515,8 +1515,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 130.176,
-              "atFrame": 3905,
+              "atSec": 135.048,
+              "atFrame": 4051,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1526,8 +1526,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 130.526,
-              "atFrame": 3916,
+              "atSec": 135.398,
+              "atFrame": 4062,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -1537,8 +1537,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“是你这个人”落定",
-              "atSec": 134.776,
-              "atFrame": 4043,
+              "atSec": 139.648,
+              "atFrame": 4189,
               "offsetSec": 4.6,
               "status": "pending"
             }
@@ -1550,16 +1550,16 @@
       "id": "step-2",
       "layer": "body",
       "stepTerm": "拆链",
-      "startSec": 136.824,
-      "endSec": 200.328,
+      "startSec": 142.512,
+      "endSec": 212.592,
       "narration": "第二步，扩盘。900 万的停手线，他没守住。三个月后，他退掉小铺，租下老厂房整层，招 18 个新人分三组，老崔又送来 320 张执照。流水一下蹿到亿级：头月 2.3 亿，次月 6.8 亿，私人账户趴着 6400 万。第四个月，马耳他弹来红字：冻结 2.7 亿。他冲进会所，把手机甩到老崔面前。老崔掐灭烟，语气全变了：六个点不是技术费，是买你伸手接这一笔。这句话，你品出味道了吗？页面是谁搭的？公司挂在谁名下？收款账户又是谁的？老板躲在九个国家后面，灯一照，站在光里的只有他。避坑点：你以为只是借个名，其实从第一笔进账起，你就是链上唯一被灯照着的人。这壳他不想当了：3 月 12 号，他注销三个对公户，把借名合同转手给几个急缺钱的人，自己退到后面，不再替秦叔挡在前面。转手，真能把风险也转出去吗？",
       "shots": [
         {
           "id": "s-b2-1",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 136.824,
-          "endSec": 141.264,
+          "startSec": 142.512,
+          "endSec": 146.952,
           "narration": "第二步，扩盘。900 万的停手线，他没守住。",
           "variant": "chapter",
           "kicker": "STEP 02",
@@ -1576,8 +1576,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 136.824,
-              "atFrame": 4105,
+              "atSec": 142.512,
+              "atFrame": 4275,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1587,8 +1587,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "章节号 / 标题出现",
-              "atSec": 137.074,
-              "atFrame": 4112,
+              "atSec": 142.762,
+              "atFrame": 4283,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -1598,8 +1598,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "标题落定",
-              "atSec": 137.324,
-              "atFrame": 4120,
+              "atSec": 143.012,
+              "atFrame": 4290,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -1609,8 +1609,8 @@
           "id": "s-b2-2",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 141.264,
-          "endSec": 149.928,
+          "startSec": 146.952,
+          "endSec": 155.808,
           "narration": "三个月后，他退掉小铺，租下老厂房整层，招 18 个新人分三组，老崔又送来 320 张执照。",
           "variant": "window",
           "kicker": "第二步 · 拆链",
@@ -1636,8 +1636,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 141.264,
-              "atFrame": 4238,
+              "atSec": 146.952,
+              "atFrame": 4409,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1647,8 +1647,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 141.514,
-              "atFrame": 4245,
+              "atSec": 147.202,
+              "atFrame": 4416,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -1658,8 +1658,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 143.264,
-              "atFrame": 4298,
+              "atSec": 148.952,
+              "atFrame": 4469,
               "offsetSec": 2,
               "status": "pending"
             },
@@ -1669,8 +1669,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "执照文件送达",
-              "atSec": 146.264,
-              "atFrame": 4388,
+              "atSec": 151.952,
+              "atFrame": 4559,
               "offsetSec": 5,
               "status": "pending"
             }
@@ -1680,8 +1680,8 @@
           "id": "s-b2-3",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 149.928,
-          "endSec": 156.36,
+          "startSec": 155.808,
+          "endSec": 164.064,
           "narration": "流水一下蹿到亿级：头月 2.3 亿，次月 6.8 亿，私人账户趴着 6400 万。",
           "variant": "bars",
           "kicker": "第二步 · 拆链",
@@ -1716,8 +1716,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 149.928,
-              "atFrame": 4498,
+              "atSec": 155.808,
+              "atFrame": 4674,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1727,8 +1727,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题出现",
-              "atSec": 150.178,
-              "atFrame": 4505,
+              "atSec": 156.058,
+              "atFrame": 4682,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -1738,8 +1738,8 @@
               "category": "counter",
               "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
               "trigger": "柱状图生长",
-              "atSec": 150.328,
-              "atFrame": 4510,
+              "atSec": 156.208,
+              "atFrame": 4686,
               "offsetSec": 0.4,
               "status": "pending"
             },
@@ -1749,8 +1749,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“6.8 亿”定格",
-              "atSec": 150.628,
-              "atFrame": 4519,
+              "atSec": 156.508,
+              "atFrame": 4695,
               "offsetSec": 0.7,
               "status": "pending"
             }
@@ -1760,8 +1760,8 @@
           "id": "s-b2-4",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 156.36,
-          "endSec": 160.632,
+          "startSec": 164.064,
+          "endSec": 168.312,
           "narration": "第四个月，马耳他弹来红字：冻结 2.7 亿。",
           "variant": "editorial",
           "kicker": "第二步 · 拆链",
@@ -1776,8 +1776,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 156.36,
-              "atFrame": 4691,
+              "atSec": 164.064,
+              "atFrame": 4922,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1787,8 +1787,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 156.71,
-              "atFrame": 4701,
+              "atSec": 164.414,
+              "atFrame": 4932,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -1798,8 +1798,8 @@
               "category": "warning",
               "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
               "trigger": "马耳他红字弹出时",
-              "atSec": 158.76,
-              "atFrame": 4763,
+              "atSec": 166.464,
+              "atFrame": 4994,
               "offsetSec": 2.4,
               "status": "pending"
             },
@@ -1809,8 +1809,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“冻结 2.7 亿”落定",
-              "atSec": 158.96,
-              "atFrame": 4769,
+              "atSec": 166.664,
+              "atFrame": 5000,
               "offsetSec": 2.6,
               "status": "pending"
             }
@@ -1820,8 +1820,8 @@
           "id": "s-b2-5",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 160.632,
-          "endSec": 166.104,
+          "startSec": 168.312,
+          "endSec": 174.36,
           "narration": "他冲进会所，把手机甩到老崔面前。老崔掐灭烟，语气全变了：",
           "variant": "editorial",
           "kicker": "摊牌",
@@ -1836,8 +1836,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 160.632,
-              "atFrame": 4819,
+              "atSec": 168.312,
+              "atFrame": 5049,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1847,8 +1847,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 160.982,
-              "atFrame": 4829,
+              "atSec": 168.662,
+              "atFrame": 5060,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -1858,8 +1858,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“语气全变了”落定",
-              "atSec": 163.632,
-              "atFrame": 4909,
+              "atSec": 171.312,
+              "atFrame": 5139,
               "offsetSec": 3,
               "status": "pending"
             }
@@ -1869,8 +1869,8 @@
           "id": "s-b2-6",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 166.104,
-          "endSec": 169.728,
+          "startSec": 174.36,
+          "endSec": 177.984,
           "narration": "六个点不是技术费，是买你伸手接这一笔。",
           "variant": "quote",
           "kicker": "老崔摊牌",
@@ -1886,8 +1886,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 166.104,
-              "atFrame": 4983,
+              "atSec": 174.36,
+              "atFrame": 5231,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1897,8 +1897,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "金句落定",
-              "atSec": 166.604,
-              "atFrame": 4998,
+              "atSec": 174.86,
+              "atFrame": 5246,
               "offsetSec": 0.5,
               "status": "pending"
             },
@@ -1908,8 +1908,8 @@
               "category": "emphasis",
               "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
               "trigger": "“买你伸手接这一笔”落定",
-              "atSec": 168.104,
-              "atFrame": 5043,
+              "atSec": 176.36,
+              "atFrame": 5291,
               "offsetSec": 2,
               "status": "pending"
             }
@@ -1919,8 +1919,8 @@
           "id": "s-b2-7",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 169.728,
-          "endSec": 176.4,
+          "startSec": 177.984,
+          "endSec": 185.616,
           "narration": "这句话，你品出味道了吗？页面是谁搭的？公司挂在谁名下？收款账户又是谁的？",
           "variant": "biglist",
           "kicker": "第二步 · 拆链",
@@ -1945,8 +1945,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 169.728,
-              "atFrame": 5092,
+              "atSec": 177.984,
+              "atFrame": 5340,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -1956,8 +1956,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题出现",
-              "atSec": 170.028,
-              "atFrame": 5101,
+              "atSec": 178.284,
+              "atFrame": 5349,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -1967,8 +1967,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 1 问出现",
-              "atSec": 172.028,
-              "atFrame": 5161,
+              "atSec": 180.284,
+              "atFrame": 5409,
               "offsetSec": 2.3,
               "status": "pending"
             },
@@ -1978,8 +1978,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 2 问出现",
-              "atSec": 174.028,
-              "atFrame": 5221,
+              "atSec": 182.284,
+              "atFrame": 5469,
               "offsetSec": 4.3,
               "status": "pending"
             },
@@ -1989,8 +1989,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 3 问出现",
-              "atSec": 175.828,
-              "atFrame": 5275,
+              "atSec": 184.084,
+              "atFrame": 5523,
               "offsetSec": 6.1,
               "status": "pending"
             }
@@ -2000,8 +2000,8 @@
           "id": "s-b2-8",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 176.4,
-          "endSec": 181.224,
+          "startSec": 185.616,
+          "endSec": 190.44,
           "narration": "老板躲在九个国家后面，灯一照，站在光里的只有他。",
           "variant": "editorial",
           "kicker": "第二步 · 拆链",
@@ -2016,8 +2016,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 176.4,
-              "atFrame": 5292,
+              "atSec": 185.616,
+              "atFrame": 5568,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2027,8 +2027,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 176.75,
-              "atFrame": 5303,
+              "atSec": 185.966,
+              "atFrame": 5579,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -2038,8 +2038,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“只有他”落定",
-              "atSec": 179.4,
-              "atFrame": 5382,
+              "atSec": 188.616,
+              "atFrame": 5658,
               "offsetSec": 3,
               "status": "pending"
             }
@@ -2049,8 +2049,8 @@
           "id": "s-b2-9",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 181.224,
-          "endSec": 187.632,
+          "startSec": 190.44,
+          "endSec": 197.904,
           "narration": "避坑点：你以为只是借个名，其实从第一笔进账起，你就是链上唯一被灯照着的人。",
           "variant": "compare",
           "kicker": "第二步 · 拆链",
@@ -2079,8 +2079,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 181.224,
-              "atFrame": 5437,
+              "atSec": 190.44,
+              "atFrame": 5713,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2090,8 +2090,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "左卡出现",
-              "atSec": 181.474,
-              "atFrame": 5444,
+              "atSec": 190.69,
+              "atFrame": 5721,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -2101,8 +2101,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "右卡落定",
-              "atSec": 184.724,
-              "atFrame": 5542,
+              "atSec": 193.94,
+              "atFrame": 5818,
               "offsetSec": 3.5,
               "status": "pending"
             },
@@ -2112,8 +2112,8 @@
               "category": "emphasis",
               "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
               "trigger": "避坑点落槌",
-              "atSec": 184.824,
-              "atFrame": 5545,
+              "atSec": 194.04,
+              "atFrame": 5821,
               "offsetSec": 3.6,
               "status": "pending"
             }
@@ -2123,8 +2123,8 @@
           "id": "s-b2-10",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 187.632,
-          "endSec": 194.688,
+          "startSec": 197.904,
+          "endSec": 206.328,
           "narration": "这壳他不想当了：3 月 12 号，他注销三个对公户，把借名合同转手给几个急缺钱的人，",
           "variant": "cards",
           "kicker": "第二步 · 拆链",
@@ -2153,8 +2153,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 187.632,
-              "atFrame": 5629,
+              "atSec": 197.904,
+              "atFrame": 5937,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2164,8 +2164,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 187.882,
-              "atFrame": 5636,
+              "atSec": 198.154,
+              "atFrame": 5945,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -2175,8 +2175,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "合同转手",
-              "atSec": 191.432,
-              "atFrame": 5743,
+              "atSec": 201.704,
+              "atFrame": 6051,
               "offsetSec": 3.8,
               "status": "pending"
             }
@@ -2186,8 +2186,8 @@
           "id": "s-b2-11",
           "layer": "body",
           "stepTerm": "拆链",
-          "startSec": 194.688,
-          "endSec": 200.328,
+          "startSec": 206.328,
+          "endSec": 212.592,
           "narration": "自己退到后面，不再替秦叔挡在前面。转手，真能把风险也转出去吗？",
           "variant": "quote",
           "kicker": "第二步 · 拆链",
@@ -2203,8 +2203,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 194.688,
-              "atFrame": 5841,
+              "atSec": 206.328,
+              "atFrame": 6190,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2214,8 +2214,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "问句落定",
-              "atSec": 195.188,
-              "atFrame": 5856,
+              "atSec": 206.828,
+              "atFrame": 6205,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -2227,16 +2227,16 @@
       "id": "step-3",
       "layer": "body",
       "stepTerm": "留证",
-      "startSec": 200.328,
-      "endSec": 270.96,
+      "startSec": 212.592,
+      "endSec": 288.816,
       "narration": "第三步，换壳。他只是换了个更贵的壳。他飞到吉隆坡，花 42 万雇七人技术组，注册六家离岸贸易行，挂在木器、物流、咨询名下，法人全是花名册上的陌生人；每批旧木家具都配齐装箱单、提单和完税凭证，就是一条完整出口链。他绕过秦叔，在苏州老宅见到秦叔背后的东家岑先生，推过去 40 页方案：秦叔只靠 12 个中转户，一次风控就能拖垮整条链；他答应一年做到 140 亿，只求把秦叔踢出局，直接对岑先生负责。岑先生问了岁数，他答 31 岁，对方合上方案点了头。11 个月后，他管着 1700 家借名行，买下独栋，却还住月租 3200 的老小区——你猜，他在怕什么？替他跑腿管仓库的阿坤拿着三张退货单来问：旧木家具被送进废品站压碎了。他说客户要求销毁，转天给阿坤转 38 万，把人打发去后勤。阿坤走了，他的手一直在抖。风险真的转出去了吗？没有。它只会沿着签字那条线，原路找回来。",
       "shots": [
         {
           "id": "s-b3-1",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 200.328,
-          "endSec": 204.192,
+          "startSec": 212.592,
+          "endSec": 216.456,
           "narration": "第三步，换壳。他只是换了个更贵的壳。",
           "variant": "editorial",
           "kicker": "第三步 · 留证",
@@ -2251,8 +2251,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 200.328,
-              "atFrame": 6010,
+              "atSec": 212.592,
+              "atFrame": 6378,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2262,8 +2262,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 200.678,
-              "atFrame": 6020,
+              "atSec": 212.942,
+              "atFrame": 6388,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -2273,8 +2273,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“更贵的壳”落定",
-              "atSec": 201.928,
-              "atFrame": 6058,
+              "atSec": 214.192,
+              "atFrame": 6426,
               "offsetSec": 1.6,
               "status": "pending"
             }
@@ -2284,8 +2284,8 @@
           "id": "s-b3-2",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 204.192,
-          "endSec": 207.816,
+          "startSec": 216.456,
+          "endSec": 220.32,
           "narration": "他飞到吉隆坡，花 42 万雇七人技术组，",
           "variant": "map-flight",
           "kicker": "第三步 · 留证",
@@ -2312,8 +2312,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 204.192,
-              "atFrame": 6126,
+              "atSec": 216.456,
+              "atFrame": 6494,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2323,8 +2323,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 航线出现",
-              "atSec": 204.442,
-              "atFrame": 6133,
+              "atSec": 216.706,
+              "atFrame": 6501,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -2334,8 +2334,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“42 万”落定",
-              "atSec": 204.692,
-              "atFrame": 6141,
+              "atSec": 216.956,
+              "atFrame": 6509,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -2345,8 +2345,8 @@
           "id": "s-b3-3",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 207.816,
-          "endSec": 214.632,
+          "startSec": 220.32,
+          "endSec": 227.136,
           "narration": "注册六家离岸贸易行，挂在木器、物流、咨询名下，法人全是花名册上的陌生人；",
           "variant": "window",
           "kicker": "第三步 · 留证",
@@ -2372,8 +2372,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 207.816,
-              "atFrame": 6234,
+              "atSec": 220.32,
+              "atFrame": 6610,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2383,8 +2383,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 208.066,
-              "atFrame": 6242,
+              "atSec": 220.57,
+              "atFrame": 6617,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -2394,8 +2394,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 210.816,
-              "atFrame": 6324,
+              "atSec": 223.32,
+              "atFrame": 6700,
               "offsetSec": 3,
               "status": "pending"
             },
@@ -2405,8 +2405,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 213.016,
-              "atFrame": 6390,
+              "atSec": 225.52,
+              "atFrame": 6766,
               "offsetSec": 5.2,
               "status": "pending"
             }
@@ -2416,8 +2416,8 @@
           "id": "s-b3-4",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 214.632,
-          "endSec": 220.92,
+          "startSec": 227.136,
+          "endSec": 233.976,
           "narration": "每批旧木家具都配齐装箱单、提单和完税凭证，就是一条完整出口链。",
           "variant": "flow",
           "kicker": "第三步 · 留证",
@@ -2451,8 +2451,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 214.632,
-              "atFrame": 6439,
+              "atSec": 227.136,
+              "atFrame": 6814,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2462,8 +2462,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 节点出现",
-              "atSec": 214.882,
-              "atFrame": 6446,
+              "atSec": 227.386,
+              "atFrame": 6822,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -2473,8 +2473,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "单据翻动",
-              "atSec": 215.532,
-              "atFrame": 6466,
+              "atSec": 228.036,
+              "atFrame": 6841,
               "offsetSec": 0.9,
               "status": "pending"
             },
@@ -2484,8 +2484,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "节点推进",
-              "atSec": 217.032,
-              "atFrame": 6511,
+              "atSec": 229.536,
+              "atFrame": 6886,
               "offsetSec": 2.4,
               "status": "pending"
             }
@@ -2495,8 +2495,8 @@
           "id": "s-b3-5",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 220.92,
-          "endSec": 226.56,
+          "startSec": 233.976,
+          "endSec": 240.648,
           "narration": "他绕过秦叔，在苏州老宅见到秦叔背后的东家岑先生，推过去 40 页方案：",
           "variant": "editorial",
           "kicker": "第三步 · 留证",
@@ -2512,8 +2512,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 220.92,
-              "atFrame": 6628,
+              "atSec": 233.976,
+              "atFrame": 7019,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2523,8 +2523,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 221.27,
-              "atFrame": 6638,
+              "atSec": 234.326,
+              "atFrame": 7030,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -2534,8 +2534,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "40 页方案推过茶桌",
-              "atSec": 225.52,
-              "atFrame": 6766,
+              "atSec": 238.576,
+              "atFrame": 7157,
               "offsetSec": 4.6,
               "status": "pending"
             }
@@ -2545,8 +2545,8 @@
           "id": "s-b3-6",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 226.56,
-          "endSec": 231.624,
+          "startSec": 240.648,
+          "endSec": 245.304,
           "narration": "秦叔只靠 12 个中转户，一次风控就能拖垮整条链；",
           "variant": "compare",
           "kicker": "第三步 · 留证",
@@ -2575,8 +2575,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 226.56,
-              "atFrame": 6797,
+              "atSec": 240.648,
+              "atFrame": 7219,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2586,8 +2586,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "左卡出现",
-              "atSec": 226.81,
-              "atFrame": 6804,
+              "atSec": 240.898,
+              "atFrame": 7227,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -2597,8 +2597,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "右卡落定",
-              "atSec": 228.76,
-              "atFrame": 6863,
+              "atSec": 242.848,
+              "atFrame": 7285,
               "offsetSec": 2.2,
               "status": "pending"
             }
@@ -2608,8 +2608,8 @@
           "id": "s-b3-7",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 231.624,
-          "endSec": 237.096,
+          "startSec": 245.304,
+          "endSec": 251.16,
           "narration": "他答应一年做到 140 亿，只求把秦叔踢出局，直接对岑先生负责。",
           "variant": "stat",
           "kicker": "第三步 · 留证",
@@ -2630,8 +2630,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 231.624,
-              "atFrame": 6949,
+              "atSec": 245.304,
+              "atFrame": 7359,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2641,8 +2641,8 @@
               "category": "counter",
               "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
               "trigger": "数字滚动",
-              "atSec": 231.924,
-              "atFrame": 6958,
+              "atSec": 245.604,
+              "atFrame": 7368,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -2652,8 +2652,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "数字定格",
-              "atSec": 232.124,
-              "atFrame": 6964,
+              "atSec": 245.804,
+              "atFrame": 7374,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -2663,8 +2663,8 @@
           "id": "s-b3-8",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 237.096,
-          "endSec": 241.536,
+          "startSec": 251.16,
+          "endSec": 256.416,
           "narration": "岑先生问了岁数，他答 31 岁，对方合上方案点了头。",
           "variant": "editorial",
           "kicker": "第三步 · 留证",
@@ -2680,8 +2680,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 237.096,
-              "atFrame": 7113,
+              "atSec": 251.16,
+              "atFrame": 7535,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2691,8 +2691,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 237.446,
-              "atFrame": 7123,
+              "atSec": 251.51,
+              "atFrame": 7545,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -2702,8 +2702,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "方案合上",
-              "atSec": 240.896,
-              "atFrame": 7227,
+              "atSec": 254.96,
+              "atFrame": 7649,
               "offsetSec": 3.8,
               "status": "pending"
             }
@@ -2713,8 +2713,8 @@
           "id": "s-b3-9",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 241.536,
-          "endSec": 245.4,
+          "startSec": 256.416,
+          "endSec": 260.448,
           "narration": "11 个月后，他管着 1700 家借名行，",
           "variant": "stat",
           "kicker": "第三步 · 留证",
@@ -2735,8 +2735,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 241.536,
-              "atFrame": 7246,
+              "atSec": 256.416,
+              "atFrame": 7692,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2746,8 +2746,8 @@
               "category": "counter",
               "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
               "trigger": "数字滚动",
-              "atSec": 241.836,
-              "atFrame": 7255,
+              "atSec": 256.716,
+              "atFrame": 7701,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -2757,8 +2757,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "数字定格",
-              "atSec": 242.036,
-              "atFrame": 7261,
+              "atSec": 256.916,
+              "atFrame": 7707,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -2768,8 +2768,8 @@
           "id": "s-b3-10",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 245.4,
-          "endSec": 250.872,
+          "startSec": 260.448,
+          "endSec": 266.472,
           "narration": "买下独栋，却还住月租 3200 的老小区——你猜，他在怕什么？",
           "variant": "editorial",
           "kicker": "第三步 · 留证",
@@ -2785,8 +2785,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 245.4,
-              "atFrame": 7362,
+              "atSec": 260.448,
+              "atFrame": 7813,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2796,8 +2796,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 245.75,
-              "atFrame": 7373,
+              "atSec": 260.798,
+              "atFrame": 7824,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -2807,8 +2807,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "互动问句落定",
-              "atSec": 247.4,
-              "atFrame": 7422,
+              "atSec": 262.448,
+              "atFrame": 7873,
               "offsetSec": 2,
               "status": "pending"
             }
@@ -2818,8 +2818,8 @@
           "id": "s-b3-11",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 250.872,
-          "endSec": 256.896,
+          "startSec": 266.472,
+          "endSec": 274.296,
           "narration": "替他跑腿管仓库的阿坤拿着三张退货单来问：旧木家具被送进废品站压碎了。",
           "variant": "window",
           "kicker": "第三步 · 留证",
@@ -2845,8 +2845,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 250.872,
-              "atFrame": 7526,
+              "atSec": 266.472,
+              "atFrame": 7994,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2856,8 +2856,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 251.122,
-              "atFrame": 7534,
+              "atSec": 266.722,
+              "atFrame": 8002,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -2867,8 +2867,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "三张退货单",
-              "atSec": 253.272,
-              "atFrame": 7598,
+              "atSec": 268.872,
+              "atFrame": 8066,
               "offsetSec": 2.4,
               "status": "pending"
             },
@@ -2878,8 +2878,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“废品站压碎”落定",
-              "atSec": 255.672,
-              "atFrame": 7670,
+              "atSec": 271.272,
+              "atFrame": 8138,
               "offsetSec": 4.8,
               "status": "pending"
             }
@@ -2889,8 +2889,8 @@
           "id": "s-b3-12",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 256.896,
-          "endSec": 264.912,
+          "startSec": 274.296,
+          "endSec": 282.552,
           "narration": "他说客户要求销毁，转天给阿坤转 38 万，把人打发去后勤。阿坤走了，他的手一直在抖。",
           "variant": "editorial",
           "kicker": "第三步 · 留证",
@@ -2906,8 +2906,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 256.896,
-              "atFrame": 7707,
+              "atSec": 274.296,
+              "atFrame": 8229,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2917,8 +2917,8 @@
               "category": "foley",
               "description": "收银 / 到账的一串清脆金属音（约 0.5s）。",
               "trigger": "转出 38 万",
-              "atSec": 258.896,
-              "atFrame": 7767,
+              "atSec": 276.296,
+              "atFrame": 8289,
               "offsetSec": 2,
               "status": "pending"
             },
@@ -2928,8 +2928,8 @@
               "category": "tension",
               "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
               "trigger": "阿坤走后手在抖",
-              "atSec": 263.096,
-              "atFrame": 7893,
+              "atSec": 280.496,
+              "atFrame": 8415,
               "offsetSec": 6.2,
               "status": "pending"
             }
@@ -2939,8 +2939,8 @@
           "id": "s-b3-13",
           "layer": "body",
           "stepTerm": "留证",
-          "startSec": 264.912,
-          "endSec": 270.96,
+          "startSec": 282.552,
+          "endSec": 288.816,
           "narration": "风险真的转出去了吗？没有。它只会沿着签字那条线，原路找回来。",
           "variant": "strip",
           "kicker": "第三步 · 留证",
@@ -2964,8 +2964,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 264.912,
-              "atFrame": 7947,
+              "atSec": 282.552,
+              "atFrame": 8477,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -2975,8 +2975,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "金句标题落定",
-              "atSec": 267.712,
-              "atFrame": 8031,
+              "atSec": 285.352,
+              "atFrame": 8561,
               "offsetSec": 2.8,
               "status": "pending"
             },
@@ -2986,8 +2986,8 @@
               "category": "emphasis",
               "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
               "trigger": "“原路找回来”落定",
-              "atSec": 268.712,
-              "atFrame": 8061,
+              "atSec": 286.352,
+              "atFrame": 8591,
               "offsetSec": 3.8,
               "status": "pending"
             }
@@ -2999,16 +2999,16 @@
       "id": "step-4",
       "layer": "body",
       "stepTerm": "设防",
-      "startSec": 270.96,
-      "endSec": 335.472,
+      "startSec": 288.816,
+      "endSec": 353.688,
       "narration": "第四步，清算。十八天后，阿坤被带走，在审讯室把回执、仓库钥匙、报关扫码枪一件件摆上桌。同一天，三条收款通路亮红灯，2.4 亿垫款冻在闸口。加密手机震了 20 秒，霍老板只回七个字：别乱动，等我说。这七个字，是安慰还是警告？霍老板是这条链最上面管钱的人，从不露面。他翻着余额，7.8 亿；下一条消息只有两行：桂花巷 17 号，令堂。窗外警笛由远及近，阿坤发来消息：两个便衣，扛着报关单，问他新仓在哪。屏幕上，41 个国家的资金同时亮起红点，连成一张网。23 时 59 分，霍老板把开闸定在三点半，只剩 58 秒。最后一笔 3.8 亿，调拨单只有他能签。手指悬在确认键上，冰的——这一按下去，他还是当年那个卖挖掘机的人吗？倒计时归零，钱转向了他母亲的名字。",
       "shots": [
         {
           "id": "s-b4-1",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 270.96,
-          "endSec": 275.4,
+          "startSec": 288.816,
+          "endSec": 293.256,
           "narration": "第四步，清算。十八天后，阿坤被带走，",
           "variant": "chapter",
           "kicker": "STEP 04",
@@ -3025,8 +3025,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 270.96,
-              "atFrame": 8129,
+              "atSec": 288.816,
+              "atFrame": 8664,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3036,8 +3036,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "章节号 / 标题出现",
-              "atSec": 271.21,
-              "atFrame": 8136,
+              "atSec": 289.066,
+              "atFrame": 8672,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -3047,8 +3047,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "标题落定",
-              "atSec": 271.46,
-              "atFrame": 8144,
+              "atSec": 289.316,
+              "atFrame": 8679,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -3058,8 +3058,8 @@
           "id": "s-b4-2",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 275.4,
-          "endSec": 281.448,
+          "startSec": 293.256,
+          "endSec": 298.296,
           "narration": "在审讯室把回执、仓库钥匙、报关扫码枪一件件摆上桌。",
           "variant": "window",
           "kicker": "第四步 · 设防",
@@ -3085,8 +3085,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 275.4,
-              "atFrame": 8262,
+              "atSec": 293.256,
+              "atFrame": 8798,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3096,8 +3096,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 275.65,
-              "atFrame": 8270,
+              "atSec": 293.506,
+              "atFrame": 8805,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -3107,8 +3107,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "回执与单据",
-              "atSec": 276.6,
-              "atFrame": 8298,
+              "atSec": 294.456,
+              "atFrame": 8834,
               "offsetSec": 1.2,
               "status": "pending"
             },
@@ -3118,8 +3118,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 278.6,
-              "atFrame": 8358,
+              "atSec": 296.456,
+              "atFrame": 8894,
               "offsetSec": 3.2,
               "status": "pending"
             }
@@ -3129,8 +3129,8 @@
           "id": "s-b4-3",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 281.448,
-          "endSec": 287.304,
+          "startSec": 298.296,
+          "endSec": 303.744,
           "narration": "同一天，三条收款通路亮红灯，2.4 亿垫款冻在闸口。",
           "variant": "stat",
           "kicker": "第四步 · 设防",
@@ -3152,8 +3152,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 281.448,
-              "atFrame": 8443,
+              "atSec": 298.296,
+              "atFrame": 8949,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3163,8 +3163,8 @@
               "category": "warning",
               "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
               "trigger": "三条通路亮红灯",
-              "atSec": 281.948,
-              "atFrame": 8458,
+              "atSec": 298.796,
+              "atFrame": 8964,
               "offsetSec": 0.5,
               "status": "pending"
             },
@@ -3174,8 +3174,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "数字定格",
-              "atSec": 281.948,
-              "atFrame": 8458,
+              "atSec": 298.796,
+              "atFrame": 8964,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -3185,8 +3185,8 @@
           "id": "s-b4-4",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 287.304,
-          "endSec": 292.56,
+          "startSec": 303.744,
+          "endSec": 308.784,
           "narration": "加密手机震了 20 秒，霍老板只回七个字：别乱动，等我说。",
           "variant": "editorial",
           "kicker": "第四步 · 设防",
@@ -3202,8 +3202,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 287.304,
-              "atFrame": 8619,
+              "atSec": 303.744,
+              "atFrame": 9112,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3213,8 +3213,8 @@
               "category": "ui",
               "description": "手机消息提示音 ding-dong，两声短音。",
               "trigger": "加密手机震动",
-              "atSec": 287.704,
-              "atFrame": 8631,
+              "atSec": 304.144,
+              "atFrame": 9124,
               "offsetSec": 0.4,
               "status": "pending"
             },
@@ -3224,8 +3224,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 287.654,
-              "atFrame": 8630,
+              "atSec": 304.094,
+              "atFrame": 9123,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -3235,8 +3235,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“别乱动，等我说”落定",
-              "atSec": 289.304,
-              "atFrame": 8679,
+              "atSec": 305.744,
+              "atFrame": 9172,
               "offsetSec": 2,
               "status": "pending"
             }
@@ -3246,8 +3246,8 @@
           "id": "s-b4-5",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 292.56,
-          "endSec": 295.392,
+          "startSec": 308.784,
+          "endSec": 311.616,
           "narration": "这七个字，是安慰还是警告？",
           "variant": "quote",
           "kicker": "第四步 · 设防",
@@ -3263,8 +3263,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 292.56,
-              "atFrame": 8777,
+              "atSec": 308.784,
+              "atFrame": 9264,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3274,8 +3274,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "问句落定",
-              "atSec": 293.06,
-              "atFrame": 8792,
+              "atSec": 309.284,
+              "atFrame": 9279,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -3285,8 +3285,8 @@
           "id": "s-b4-6",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 295.392,
-          "endSec": 299.256,
+          "startSec": 311.616,
+          "endSec": 315.072,
           "narration": "霍老板是这条链最上面管钱的人，从不露面。",
           "variant": "cards",
           "kicker": "第四步 · 设防",
@@ -3315,8 +3315,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 295.392,
-              "atFrame": 8862,
+              "atSec": 311.616,
+              "atFrame": 9348,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3326,8 +3326,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 卡片出现",
-              "atSec": 295.642,
-              "atFrame": 8869,
+              "atSec": 311.866,
+              "atFrame": 9356,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -3337,8 +3337,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 2 张卡片出现",
-              "atSec": 297.192,
-              "atFrame": 8916,
+              "atSec": 313.416,
+              "atFrame": 9402,
               "offsetSec": 1.8,
               "status": "pending"
             }
@@ -3348,8 +3348,8 @@
           "id": "s-b4-7",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 299.256,
-          "endSec": 305.52,
+          "startSec": 315.072,
+          "endSec": 322.536,
           "narration": "他翻着余额，7.8 亿；下一条消息只有两行：桂花巷 17 号，令堂。",
           "variant": "editorial",
           "kicker": "第四步 · 设防",
@@ -3365,8 +3365,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 299.256,
-              "atFrame": 8978,
+              "atSec": 315.072,
+              "atFrame": 9452,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3376,8 +3376,8 @@
               "category": "ui",
               "description": "手机消息提示音 ding-dong，两声短音。",
               "trigger": "下一条消息弹入",
-              "atSec": 301.456,
-              "atFrame": 9044,
+              "atSec": 317.272,
+              "atFrame": 9518,
               "offsetSec": 2.2,
               "status": "pending"
             },
@@ -3387,8 +3387,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 299.606,
-              "atFrame": 8988,
+              "atSec": 315.422,
+              "atFrame": 9463,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -3398,8 +3398,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“令堂”落定",
-              "atSec": 304.056,
-              "atFrame": 9122,
+              "atSec": 319.872,
+              "atFrame": 9596,
               "offsetSec": 4.8,
               "status": "pending"
             },
@@ -3409,8 +3409,8 @@
               "category": "tension",
               "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
               "trigger": "威胁感压迫",
-              "atSec": 304.056,
-              "atFrame": 9122,
+              "atSec": 319.872,
+              "atFrame": 9596,
               "offsetSec": 4.8,
               "status": "pending"
             }
@@ -3420,8 +3420,8 @@
           "id": "s-b4-8",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 305.52,
-          "endSec": 312.192,
+          "startSec": 322.536,
+          "endSec": 329.592,
           "narration": "窗外警笛由远及近，阿坤发来消息：两个便衣，扛着报关单，问他新仓在哪。",
           "variant": "biglist",
           "kicker": "第四步 · 设防",
@@ -3450,8 +3450,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 305.52,
-              "atFrame": 9166,
+              "atSec": 322.536,
+              "atFrame": 9676,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3461,8 +3461,8 @@
               "category": "foley",
               "description": "远处警笛由远及近（约 2s，音量偏低）。",
               "trigger": "窗外警笛由远及近",
-              "atSec": 305.82,
-              "atFrame": 9175,
+              "atSec": 322.836,
+              "atFrame": 9685,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -3472,8 +3472,8 @@
               "category": "ui",
               "description": "手机消息提示音 ding-dong，两声短音。",
               "trigger": "阿坤消息",
-              "atSec": 307.72,
-              "atFrame": 9232,
+              "atSec": 324.736,
+              "atFrame": 9742,
               "offsetSec": 2.2,
               "status": "pending"
             },
@@ -3483,8 +3483,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "要点逐条出现",
-              "atSec": 308.92,
-              "atFrame": 9268,
+              "atSec": 325.936,
+              "atFrame": 9778,
               "offsetSec": 3.4,
               "status": "pending"
             }
@@ -3494,8 +3494,8 @@
           "id": "s-b4-9",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 312.192,
-          "endSec": 316.848,
+          "startSec": 329.592,
+          "endSec": 334.44,
           "narration": "屏幕上，41 个国家的资金同时亮起红点，连成一张网。",
           "variant": "map-markers",
           "kicker": "第四步 · 设防",
@@ -3682,8 +3682,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 312.192,
-              "atFrame": 9366,
+              "atSec": 329.592,
+              "atFrame": 9888,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3693,8 +3693,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 节点出现",
-              "atSec": 312.442,
-              "atFrame": 9373,
+              "atSec": 329.842,
+              "atFrame": 9895,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -3704,8 +3704,8 @@
               "category": "warning",
               "description": "低沉急促的两声电子警报（约 0.6s），用于冻结 / 风控 / 红灯。",
               "trigger": "红点连成网",
-              "atSec": 313.192,
-              "atFrame": 9396,
+              "atSec": 330.592,
+              "atFrame": 9918,
               "offsetSec": 1,
               "status": "pending"
             },
@@ -3715,8 +3715,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "“连成一张网”落定",
-              "atSec": 316.192,
-              "atFrame": 9486,
+              "atSec": 333.592,
+              "atFrame": 10008,
               "offsetSec": 4,
               "status": "pending"
             }
@@ -3726,8 +3726,8 @@
           "id": "s-b4-10",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 316.848,
-          "endSec": 322.488,
+          "startSec": 334.44,
+          "endSec": 340.296,
           "narration": "23 时 59 分，霍老板把开闸定在三点半，只剩 58 秒。",
           "variant": "stat",
           "kicker": "第四步 · 设防",
@@ -3748,8 +3748,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 316.848,
-              "atFrame": 9505,
+              "atSec": 334.44,
+              "atFrame": 10033,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3759,8 +3759,8 @@
               "category": "counter",
               "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
               "trigger": "计时数字滚动",
-              "atSec": 317.148,
-              "atFrame": 9514,
+              "atSec": 334.74,
+              "atFrame": 10042,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -3770,8 +3770,8 @@
               "category": "tension",
               "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
               "trigger": "倒计时压迫感",
-              "atSec": 317.448,
-              "atFrame": 9523,
+              "atSec": 335.04,
+              "atFrame": 10051,
               "offsetSec": 0.6,
               "status": "pending"
             },
@@ -3781,8 +3781,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "数字定格",
-              "atSec": 320.648,
-              "atFrame": 9619,
+              "atSec": 338.24,
+              "atFrame": 10147,
               "offsetSec": 3.8,
               "status": "pending"
             }
@@ -3792,8 +3792,8 @@
           "id": "s-b4-11",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 322.488,
-          "endSec": 326.352,
+          "startSec": 340.296,
+          "endSec": 343.944,
           "narration": "最后一笔 3.8 亿，调拨单只有他能签。",
           "variant": "stat",
           "kicker": "第四步 · 设防",
@@ -3815,8 +3815,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 322.488,
-              "atFrame": 9675,
+              "atSec": 340.296,
+              "atFrame": 10209,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3826,8 +3826,8 @@
               "category": "counter",
               "description": "细密连续的计数器滴答声，随数字滚动持续，定格时收住。",
               "trigger": "数字滚动",
-              "atSec": 322.788,
-              "atFrame": 9684,
+              "atSec": 340.596,
+              "atFrame": 10218,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -3837,8 +3837,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "数字定格",
-              "atSec": 322.988,
-              "atFrame": 9690,
+              "atSec": 340.796,
+              "atFrame": 10224,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -3848,8 +3848,8 @@
           "id": "s-b4-12",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 326.352,
-          "endSec": 328.776,
+          "startSec": 343.944,
+          "endSec": 346.608,
           "narration": "手指悬在确认键上，冰的——",
           "variant": "editorial",
           "kicker": "第四步 · 设防",
@@ -3864,8 +3864,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 326.352,
-              "atFrame": 9791,
+              "atSec": 343.944,
+              "atFrame": 10318,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3875,8 +3875,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 326.702,
-              "atFrame": 9801,
+              "atSec": 344.294,
+              "atFrame": 10329,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -3886,8 +3886,8 @@
               "category": "tension",
               "description": "低沉心跳两声（约 0.6s），用于倒计时 / 紧迫段落。",
               "trigger": "悬停的静止感",
-              "atSec": 326.852,
-              "atFrame": 9806,
+              "atSec": 344.444,
+              "atFrame": 10333,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -3897,8 +3897,8 @@
           "id": "s-b4-13",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 328.776,
-          "endSec": 332.016,
+          "startSec": 346.608,
+          "endSec": 350.232,
           "narration": "这一按下去，他还是当年那个卖挖掘机的人吗？",
           "variant": "quote",
           "kicker": "第四步 · 设防",
@@ -3914,8 +3914,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 328.776,
-              "atFrame": 9863,
+              "atSec": 346.608,
+              "atFrame": 10398,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3925,8 +3925,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "问句落定",
-              "atSec": 329.276,
-              "atFrame": 9878,
+              "atSec": 347.108,
+              "atFrame": 10413,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -3936,8 +3936,8 @@
           "id": "s-b4-14",
           "layer": "body",
           "stepTerm": "设防",
-          "startSec": 332.016,
-          "endSec": 335.472,
+          "startSec": 350.232,
+          "endSec": 353.688,
           "narration": "倒计时归零，钱转向了他母亲的名字。",
           "variant": "editorial",
           "kicker": "第四步 · 设防",
@@ -3953,8 +3953,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 332.016,
-              "atFrame": 9960,
+              "atSec": 350.232,
+              "atFrame": 10507,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -3964,8 +3964,8 @@
               "category": "ui",
               "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
               "trigger": "转账完成提示",
-              "atSec": 332.416,
-              "atFrame": 9972,
+              "atSec": 350.632,
+              "atFrame": 10519,
               "offsetSec": 0.4,
               "status": "pending"
             },
@@ -3975,8 +3975,8 @@
               "category": "emphasis",
               "description": "低沉收束音（约 0.6s），用于段落与全片收尾。",
               "trigger": "最后一笔落定收束",
-              "atSec": 333.816,
-              "atFrame": 10014,
+              "atSec": 352.032,
+              "atFrame": 10561,
               "offsetSec": 1.8,
               "status": "pending"
             }
@@ -3987,15 +3987,15 @@
     {
       "id": "outro",
       "layer": "outro",
-      "startSec": 335.472,
-      "endSec": 363.408,
+      "startSec": 353.688,
+      "endSec": 383.4,
       "narration": "这套逻辑能识破任何不出本钱、不找客户、只借你名字的活。记住：只缺真实买家、还按过账金额分你高点的，多半不是生意。只借你名字和手艺的活，先停三秒。当年他给自己划过一条线：到 900 万就停手；后来余额到了 7.8 亿，那条线再也没人提起。你身边有人接过这种活吗？评论区说说，也转给想找副业的朋友。清单放最后，记得收藏。",
       "shots": [
         {
           "id": "s-o1",
           "layer": "outro",
-          "startSec": 335.472,
-          "endSec": 340.32,
+          "startSec": 353.688,
+          "endSec": 358.92,
           "narration": "这套逻辑能识破任何不出本钱、不找客户、只借你名字的活。",
           "variant": "biglist",
           "kicker": "防骗自查",
@@ -4020,8 +4020,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 335.472,
-              "atFrame": 10064,
+              "atSec": 353.688,
+              "atFrame": 10611,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -4031,8 +4031,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题 / 第 1 条出现",
-              "atSec": 335.772,
-              "atFrame": 10073,
+              "atSec": 353.988,
+              "atFrame": 10620,
               "offsetSec": 0.3,
               "status": "pending"
             },
@@ -4042,8 +4042,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 2 条出现",
-              "atSec": 337.572,
-              "atFrame": 10127,
+              "atSec": 355.788,
+              "atFrame": 10674,
               "offsetSec": 2.1,
               "status": "pending"
             },
@@ -4053,8 +4053,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "第 3 条出现",
-              "atSec": 338.972,
-              "atFrame": 10169,
+              "atSec": 357.188,
+              "atFrame": 10716,
               "offsetSec": 3.5,
               "status": "pending"
             }
@@ -4063,8 +4063,8 @@
         {
           "id": "s-o2",
           "layer": "outro",
-          "startSec": 340.32,
-          "endSec": 346.176,
+          "startSec": 358.92,
+          "endSec": 365.76,
           "narration": "记住：只缺真实买家、还按过账金额分你高点的，多半不是生意。",
           "variant": "editorial",
           "kicker": "记住一点",
@@ -4080,8 +4080,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 340.32,
-              "atFrame": 10210,
+              "atSec": 358.92,
+              "atFrame": 10768,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -4091,8 +4091,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 340.67,
-              "atFrame": 10220,
+              "atSec": 359.27,
+              "atFrame": 10778,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -4102,8 +4102,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "金句标题落定",
-              "atSec": 343.32,
-              "atFrame": 10300,
+              "atSec": 361.92,
+              "atFrame": 10858,
               "offsetSec": 3,
               "status": "pending"
             }
@@ -4112,8 +4112,8 @@
         {
           "id": "s-o3",
           "layer": "outro",
-          "startSec": 346.176,
-          "endSec": 349.248,
+          "startSec": 365.76,
+          "endSec": 368.832,
           "narration": "只借你名字和手艺的活，先停三秒。",
           "variant": "quote",
           "kicker": "防骗自查",
@@ -4129,8 +4129,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 346.176,
-              "atFrame": 10385,
+              "atSec": 365.76,
+              "atFrame": 10973,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -4140,8 +4140,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "金句落定",
-              "atSec": 346.676,
-              "atFrame": 10400,
+              "atSec": 366.26,
+              "atFrame": 10988,
               "offsetSec": 0.5,
               "status": "pending"
             },
@@ -4151,8 +4151,8 @@
               "category": "emphasis",
               "description": "沉闷盖章 / 落槌声（约 0.3s），用于避坑点与结论。",
               "trigger": "“先停三秒”落定",
-              "atSec": 347.976,
-              "atFrame": 10439,
+              "atSec": 367.56,
+              "atFrame": 11027,
               "offsetSec": 1.8,
               "status": "pending"
             }
@@ -4161,8 +4161,8 @@
         {
           "id": "s-o4",
           "layer": "outro",
-          "startSec": 349.248,
-          "endSec": 353.28,
+          "startSec": 368.832,
+          "endSec": 372.696,
           "narration": "当年他给自己划过一条线：到 900 万就停手；",
           "variant": "editorial",
           "kicker": "回看那条线",
@@ -4178,8 +4178,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 349.248,
-              "atFrame": 10477,
+              "atSec": 368.832,
+              "atFrame": 11065,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -4189,8 +4189,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 349.598,
-              "atFrame": 10488,
+              "atSec": 369.182,
+              "atFrame": 11075,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -4200,8 +4200,8 @@
               "category": "foley",
               "description": "文件 / 钞票 / 纸巾的纸张摩擦翻动声（约 0.4s）。",
               "trigger": "红线划下",
-              "atSec": 349.748,
-              "atFrame": 10492,
+              "atSec": 369.332,
+              "atFrame": 11080,
               "offsetSec": 0.5,
               "status": "pending"
             }
@@ -4210,8 +4210,8 @@
         {
           "id": "s-o5",
           "layer": "outro",
-          "startSec": 353.28,
-          "endSec": 357.144,
+          "startSec": 372.696,
+          "endSec": 376.344,
           "narration": "后来余额到了 7.8 亿，那条线再也没人提起。",
           "variant": "compare",
           "kicker": "回看那条线",
@@ -4240,8 +4240,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 353.28,
-              "atFrame": 10598,
+              "atSec": 372.696,
+              "atFrame": 11181,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -4251,8 +4251,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "左卡出现",
-              "atSec": 353.53,
-              "atFrame": 10606,
+              "atSec": 372.946,
+              "atFrame": 11188,
               "offsetSec": 0.25,
               "status": "pending"
             },
@@ -4262,8 +4262,8 @@
               "category": "emphasis",
               "description": "低频重击 + 短余音（约 0.5s，-8dB），用于超大标题、大数字定格。",
               "trigger": "右卡落定",
-              "atSec": 355.08,
-              "atFrame": 10652,
+              "atSec": 374.496,
+              "atFrame": 11235,
               "offsetSec": 1.8,
               "status": "pending"
             }
@@ -4272,8 +4272,8 @@
         {
           "id": "s-o6",
           "layer": "outro",
-          "startSec": 357.144,
-          "endSec": 363.408,
+          "startSec": 376.344,
+          "endSec": 383.4,
           "narration": "你身边有人接过这种活吗？评论区说说，也转给想找副业的朋友。清单放最后，记得收藏。",
           "variant": "editorial",
           "kicker": "防骗自查清单",
@@ -4289,8 +4289,8 @@
               "category": "transition",
               "description": "短促轻柔的 swoosh 风声（约 0.25s，-18dB），用于切页与组件入场。",
               "trigger": "切页入场",
-              "atSec": 357.144,
-              "atFrame": 10714,
+              "atSec": 376.344,
+              "atFrame": 11290,
               "offsetSec": 0,
               "status": "pending"
             },
@@ -4300,8 +4300,8 @@
               "category": "ui",
               "description": "干净短促的 UI pop 气泡音（约 0.12s，-14dB），用于标题、标签、清单要点出现。",
               "trigger": "标题卡出现",
-              "atSec": 357.494,
-              "atFrame": 10725,
+              "atSec": 376.694,
+              "atFrame": 11301,
               "offsetSec": 0.35,
               "status": "pending"
             },
@@ -4311,8 +4311,8 @@
               "category": "ui",
               "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
               "trigger": "互动 CTA 提示",
-              "atSec": 359.944,
-              "atFrame": 10798,
+              "atSec": 379.144,
+              "atFrame": 11374,
               "offsetSec": 2.8,
               "status": "pending"
             },
@@ -4322,8 +4322,8 @@
               "category": "ui",
               "description": "清亮一声提示音（约 0.3s），用于“确认已完成”与 CTA 组装完成。",
               "trigger": "收藏提示",
-              "atSec": 361.744,
-              "atFrame": 10852,
+              "atSec": 380.944,
+              "atFrame": 11428,
               "offsetSec": 4.6,
               "status": "pending"
             }
@@ -4335,88 +4335,88 @@
   "captions": [
     {
       "startSec": 0,
-      "endSec": 2.52,
+      "endSec": 2.38,
       "text": "跨境副业别只想到代购"
     },
     {
-      "startSec": 2.52,
-      "endSec": 5.29,
+      "startSec": 2.38,
+      "endSec": 5,
       "text": "今天拆一条更隐蔽的链子",
       "emphasis": [
         "更隐蔽"
       ]
     },
     {
-      "startSec": 5.29,
-      "endSec": 7.056,
+      "startSec": 5,
+      "endSec": 6.672,
       "text": "借名空壳卖货链",
       "emphasis": [
         "借名空壳卖货链"
       ]
     },
     {
-      "startSec": 7.06,
-      "endSec": 9.74,
+      "startSec": 6.67,
+      "endSec": 9.18,
       "text": "这套链条备齐的工具就两样"
     },
     {
-      "startSec": 9.74,
-      "endSec": 11.76,
+      "startSec": 9.18,
+      "endSec": 11.06,
       "text": "一沓境外公司注册书",
       "emphasis": [
         "境外公司注册书"
       ]
     },
     {
-      "startSec": 11.76,
-      "endSec": 13.32,
+      "startSec": 11.06,
+      "endSec": 12.528,
       "text": "和一份借名合同",
       "emphasis": [
         "借名合同"
       ]
     },
     {
-      "startSec": 13.32,
-      "endSec": 15.19,
+      "startSec": 12.53,
+      "endSec": 14.4,
       "text": "38 块收的旧表壳",
       "emphasis": [
         "38 块"
       ]
     },
     {
-      "startSec": 15.19,
-      "endSec": 17.76,
+      "startSec": 14.4,
+      "endSec": 16.968,
       "text": "挂到境外卖 2900 美金",
       "emphasis": [
         "2900 美金"
       ]
     },
     {
-      "startSec": 17.76,
-      "endSec": 18.57,
+      "startSec": 16.97,
+      "endSec": 17.86,
       "text": "不用露脸"
     },
     {
-      "startSec": 18.57,
-      "endSec": 20.19,
+      "startSec": 17.86,
+      "endSec": 19.63,
       "text": "不找客户不投广告"
     },
     {
-      "startSec": 20.19,
-      "endSec": 22.008,
+      "startSec": 19.63,
+      "endSec": 21.624,
       "text": "听到这儿你心动了吗",
       "emphasis": [
         "你心动了吗"
       ]
     },
     {
-      "startSec": 22.01,
-      "endSec": 23.78,
+      "startSec": 21.62,
+      "endSec": 23.34,
       "text": "搭六个怀表页面"
     },
     {
-      "startSec": 23.78,
-      "endSec": 26.57,
+      "startSec": 23.34,
+      "endSec": 26.05,
       "text": "44 小时到账 78 万欧元",
       "emphasis": [
         "44 小时",
@@ -4424,34 +4424,34 @@
       ]
     },
     {
-      "startSec": 26.57,
-      "endSec": 28.848,
+      "startSec": 26.05,
+      "endSec": 28.272,
       "text": "转头 1600 万被扣",
       "emphasis": [
         "1600 万"
       ]
     },
     {
-      "startSec": 28.85,
-      "endSec": 30.49,
+      "startSec": 28.27,
+      "endSec": 30.03,
       "text": "钱来得快去得更快"
     },
     {
-      "startSec": 30.49,
-      "endSec": 31.104,
+      "startSec": 30.03,
+      "endSec": 30.696,
       "text": "为什么",
       "emphasis": [
         "为什么"
       ]
     },
     {
-      "startSec": 31.1,
-      "endSec": 32.55,
+      "startSec": 30.7,
+      "endSec": 32.15,
       "text": "门槛只剩两条"
     },
     {
-      "startSec": 32.55,
-      "endSec": 34.49,
+      "startSec": 32.15,
+      "endSec": 34.08,
       "text": "会搭页面肯借名字",
       "emphasis": [
         "搭页面",
@@ -4459,18 +4459,18 @@
       ]
     },
     {
-      "startSec": 34.49,
-      "endSec": 35.952,
+      "startSec": 34.08,
+      "endSec": 35.52,
       "text": "别的都不要求"
     },
     {
-      "startSec": 35.95,
-      "endSec": 37.66,
+      "startSec": 35.52,
+      "endSec": 37.38,
       "text": "整条链分四步"
     },
     {
-      "startSec": 37.66,
-      "endSec": 39.94,
+      "startSec": 37.38,
+      "endSec": 39.86,
       "text": "造壳挂价扩盘借名",
       "emphasis": [
         "造壳挂价",
@@ -4478,8 +4478,8 @@
       ]
     },
     {
-      "startSec": 39.94,
-      "endSec": 42.216,
+      "startSec": 39.86,
+      "endSec": 42.336,
       "text": "换壳转嫁封口清算",
       "emphasis": [
         "换壳转嫁",
@@ -4487,100 +4487,100 @@
       ]
     },
     {
-      "startSec": 42.22,
-      "endSec": 44.16,
+      "startSec": 42.34,
+      "endSec": 44.2,
       "text": "420 亿过一趟",
       "emphasis": [
         "420 亿"
       ]
     },
     {
-      "startSec": 44.16,
-      "endSec": 45.27,
+      "startSec": 44.2,
+      "endSec": 45.26,
       "text": "抽六个点",
       "emphasis": [
         "六个点"
       ]
     },
     {
-      "startSec": 45.27,
-      "endSec": 46.656,
+      "startSec": 45.26,
+      "endSec": 46.584,
       "text": "就是 25 亿",
       "emphasis": [
         "25 亿"
       ]
     },
     {
-      "startSec": 46.66,
-      "endSec": 47.88,
+      "startSec": 46.58,
+      "endSec": 48.09,
       "text": "先别急着羡慕"
     },
     {
-      "startSec": 47.88,
-      "endSec": 48.69,
+      "startSec": 48.09,
+      "endSec": 49.1,
       "text": "换作是你"
     },
     {
-      "startSec": 48.69,
-      "endSec": 49.896,
+      "startSec": 49.1,
+      "endSec": 50.616,
       "text": "这钱你敢接吗",
       "emphasis": [
         "你敢接吗"
       ]
     },
     {
-      "startSec": 49.9,
-      "endSec": 51.12,
+      "startSec": 50.62,
+      "endSec": 51.89,
       "text": "跟着我的视角"
     },
     {
-      "startSec": 51.12,
-      "endSec": 53.36,
+      "startSec": 51.89,
+      "endSec": 54.21,
       "text": "我将带你们走进这个套路",
       "emphasis": [
         "走进这个套路"
       ]
     },
     {
-      "startSec": 53.36,
-      "endSec": 54.168,
+      "startSec": 54.21,
+      "endSec": 55.056,
       "text": "正片开始",
       "emphasis": [
         "正片开始"
       ]
     },
     {
-      "startSec": 54.17,
-      "endSec": 55.61,
+      "startSec": 55.06,
+      "endSec": 56.5,
       "text": "第一步造壳",
       "emphasis": [
         "造壳"
       ]
     },
     {
-      "startSec": 55.61,
-      "endSec": 58.2,
+      "startSec": 56.5,
+      "endSec": 59.088,
       "text": "先看一个 31 岁男人",
       "emphasis": [
         "31 岁"
       ]
     },
     {
-      "startSec": 58.2,
-      "endSec": 59.67,
+      "startSec": 59.09,
+      "endSec": 60.76,
       "text": "他原本卖挖掘机",
       "emphasis": [
         "卖挖掘机"
       ]
     },
     {
-      "startSec": 59.67,
-      "endSec": 61.14,
+      "startSec": 60.76,
+      "endSec": 62.43,
       "text": "后来在佛山南海"
     },
     {
-      "startSec": 61.14,
-      "endSec": 64.08,
+      "startSec": 62.43,
+      "endSec": 65.76,
       "text": "租了间 47 平办公室做海外网店",
       "emphasis": [
         "47 平",
@@ -4588,631 +4588,631 @@
       ]
     },
     {
-      "startSec": 64.08,
-      "endSec": 66.67,
+      "startSec": 65.76,
+      "endSec": 68.87,
       "text": "深夜十一点他盯着电脑发愁",
       "emphasis": [
         "深夜十一点"
       ]
     },
     {
-      "startSec": 66.67,
-      "endSec": 68.62,
+      "startSec": 68.87,
+      "endSec": 71.2,
       "text": "十个月流水 430 万",
       "emphasis": [
         "430 万"
       ]
     },
     {
-      "startSec": 68.62,
-      "endSec": 70.128,
+      "startSec": 71.2,
+      "endSec": 73.008,
       "text": "扣完只剩 28 万",
       "emphasis": [
         "28 万"
       ]
     },
     {
-      "startSec": 70.13,
-      "endSec": 71.11,
+      "startSec": 73.01,
+      "endSec": 73.99,
       "text": "手机亮了"
     },
     {
-      "startSec": 71.11,
-      "endSec": 73.31,
+      "startSec": 73.99,
+      "endSec": 76.19,
       "text": "是跑资金生意的祁姐",
       "emphasis": [
         "祁姐"
       ]
     },
     {
-      "startSec": 73.31,
-      "endSec": 74.53,
+      "startSec": 76.19,
+      "endSec": 77.41,
       "text": "她约他见面"
     },
     {
-      "startSec": 74.53,
-      "endSec": 76.968,
+      "startSec": 77.41,
+      "endSec": 79.848,
       "text": "在纸巾上写下 420 亿",
       "emphasis": [
         "420 亿"
       ]
     },
     {
-      "startSec": 76.97,
-      "endSec": 78.4,
+      "startSec": 79.85,
+      "endSec": 81.53,
       "text": "钱散在 58 个国家",
       "emphasis": [
         "58 个国家"
       ]
     },
     {
-      "startSec": 78.4,
-      "endSec": 79.66,
+      "startSec": 81.53,
+      "endSec": 83.01,
       "text": "境外漂过三道手",
       "emphasis": [
         "三道手"
       ]
     },
     {
-      "startSec": 79.66,
-      "endSec": 81.624,
+      "startSec": 83.01,
+      "endSec": 85.32,
       "text": "缺一条不显眼的通道过账",
       "emphasis": [
         "不显眼的通道"
       ]
     },
     {
-      "startSec": 81.62,
-      "endSec": 82.75,
+      "startSec": 85.32,
+      "endSec": 86.46,
       "text": "活儿很简单"
     },
     {
-      "startSec": 82.75,
-      "endSec": 84.12,
+      "startSec": 86.46,
+      "endSec": 87.82,
       "text": "搭境外钟表站",
       "emphasis": [
         "境外钟表站"
       ]
     },
     {
-      "startSec": 84.12,
-      "endSec": 86.84,
+      "startSec": 87.82,
+      "endSec": 90.56,
       "text": "墙那边的人照名单下单付款",
       "emphasis": [
         "照名单下单付款"
       ]
     },
     {
-      "startSec": 86.84,
-      "endSec": 88.656,
+      "startSec": 90.56,
+      "endSec": 92.376,
       "text": "过一趟账抽六个点",
       "emphasis": [
         "抽六个点"
       ]
     },
     {
-      "startSec": 88.66,
-      "endSec": 90.35,
+      "startSec": 92.38,
+      "endSec": 93.98,
       "text": "他问有正规通道"
     },
     {
-      "startSec": 90.35,
-      "endSec": 92.52,
+      "startSec": 93.98,
+      "endSec": 96.024,
       "text": "为什么还分他六个点",
       "emphasis": [
         "六个点"
       ]
     },
     {
-      "startSec": 92.52,
-      "endSec": 93.8,
+      "startSec": 96.02,
+      "endSec": 97.19,
       "text": "老崔拍他肩",
       "emphasis": [
         "老崔"
       ]
     },
     {
-      "startSec": 93.8,
-      "endSec": 95.59,
+      "startSec": 97.19,
+      "endSec": 98.84,
       "text": "干满半年就收手",
       "emphasis": [
         "干满半年就收手"
       ]
     },
     {
-      "startSec": 95.59,
-      "endSec": 96.88,
+      "startSec": 98.84,
+      "endSec": 100.01,
       "text": "没人查得到"
     },
     {
-      "startSec": 96.88,
-      "endSec": 99.18,
+      "startSec": 100.01,
+      "endSec": 102.13,
       "text": "老崔是线上出面的人"
     },
     {
-      "startSec": 99.18,
-      "endSec": 100.98,
+      "startSec": 102.13,
+      "endSec": 103.77,
       "text": "背后老板是秦叔",
       "emphasis": [
         "秦叔"
       ]
     },
     {
-      "startSec": 100.98,
-      "endSec": 102,
+      "startSec": 103.77,
+      "endSec": 104.712,
       "text": "人在境外"
     },
     {
-      "startSec": 102,
-      "endSec": 102.84,
+      "startSec": 104.71,
+      "endSec": 105.64,
       "text": "可白掉的饼"
     },
     {
-      "startSec": 102.84,
-      "endSec": 103.848,
+      "startSec": 105.64,
+      "endSec": 106.752,
       "text": "底下压着牢门",
       "emphasis": [
         "牢门"
       ]
     },
     {
-      "startSec": 103.85,
-      "endSec": 105.73,
+      "startSec": 106.75,
+      "endSec": 108.44,
       "text": "账上只剩 8.3 万",
       "emphasis": [
         "8.3 万"
       ]
     },
     {
-      "startSec": 105.73,
-      "endSec": 107.07,
+      "startSec": 108.44,
+      "endSec": 109.64,
       "text": "他坐到天亮"
     },
     {
-      "startSec": 107.07,
-      "endSec": 109.488,
+      "startSec": 109.64,
+      "endSec": 111.816,
       "text": "回了四个字走四百万",
       "emphasis": [
         "走四百万"
       ]
     },
     {
-      "startSec": 109.49,
-      "endSec": 110.52,
+      "startSec": 111.82,
+      "endSec": 112.92,
       "text": "明知道有坑"
     },
     {
-      "startSec": 110.52,
-      "endSec": 111.744,
+      "startSec": 112.92,
+      "endSec": 114.24,
       "text": "他为什么还接",
       "emphasis": [
         "为什么"
       ]
     },
     {
-      "startSec": 111.74,
-      "endSec": 114.19,
+      "startSec": 114.24,
+      "endSec": 117.05,
       "text": "造壳就是用八份注册文件",
       "emphasis": [
         "八份注册文件"
       ]
     },
     {
-      "startSec": 114.19,
-      "endSec": 115.74,
+      "startSec": 117.05,
+      "endSec": 118.83,
       "text": "搭出三个钟表站",
       "emphasis": [
         "三个钟表站"
       ]
     },
     {
-      "startSec": 115.74,
-      "endSec": 118.416,
+      "startSec": 118.83,
+      "endSec": 121.896,
       "text": "把 38 块的旧表壳挂到境外",
       "emphasis": [
         "38 块"
       ]
     },
     {
-      "startSec": 118.42,
-      "endSec": 120.15,
+      "startSec": 121.9,
+      "endSec": 123.83,
       "text": "标价 2900 美金",
       "emphasis": [
         "2900 美金"
       ]
     },
     {
-      "startSec": 120.15,
-      "endSec": 121.872,
+      "startSec": 123.83,
+      "endSec": 125.76,
       "text": "暗单半夜响个不停",
       "emphasis": [
         "响个不停"
       ]
     },
     {
-      "startSec": 121.87,
-      "endSec": 122.68,
+      "startSec": 125.76,
+      "endSec": 126.61,
       "text": "36 小时",
       "emphasis": [
         "36 小时"
       ]
     },
     {
-      "startSec": 122.68,
-      "endSec": 124.29,
+      "startSec": 126.61,
+      "endSec": 128.31,
       "text": "400 万等值外币",
       "emphasis": [
         "400 万"
       ]
     },
     {
-      "startSec": 124.29,
-      "endSec": 125.904,
+      "startSec": 128.31,
+      "endSec": 130.008,
       "text": "打进他的收款账户"
     },
     {
-      "startSec": 125.9,
-      "endSec": 126.97,
+      "startSec": 130.01,
+      "endSec": 131.27,
       "text": "他结清尾款"
     },
     {
-      "startSec": 126.97,
-      "endSec": 128.46,
+      "startSec": 131.27,
+      "endSec": 133.03,
       "text": "给自己划了条线",
       "emphasis": [
         "划了条线"
       ]
     },
     {
-      "startSec": 128.46,
-      "endSec": 130.176,
+      "startSec": 133.03,
+      "endSec": 135.048,
       "text": "到 900 万就停手",
       "emphasis": [
         "900 万"
       ]
     },
     {
-      "startSec": 130.18,
-      "endSec": 132.32,
+      "startSec": 135.05,
+      "endSec": 137.45,
       "text": "货真报关真税也交足"
     },
     {
-      "startSec": 132.32,
-      "endSec": 134.93,
+      "startSec": 137.45,
+      "endSec": 140.38,
       "text": "你猜最后被买走的是什么",
       "emphasis": [
         "你猜"
       ]
     },
     {
-      "startSec": 134.93,
-      "endSec": 136.824,
+      "startSec": 140.38,
+      "endSec": 142.512,
       "text": "不是货是你这个人",
       "emphasis": [
         "是你这个人"
       ]
     },
     {
-      "startSec": 136.82,
-      "endSec": 138.13,
+      "startSec": 142.51,
+      "endSec": 143.82,
       "text": "第二步扩盘",
       "emphasis": [
         "扩盘"
       ]
     },
     {
-      "startSec": 138.13,
-      "endSec": 140.22,
+      "startSec": 143.82,
+      "endSec": 145.91,
       "text": "900 万的停手线",
       "emphasis": [
         "900 万"
       ]
     },
     {
-      "startSec": 140.22,
-      "endSec": 141.264,
+      "startSec": 145.91,
+      "endSec": 146.952,
       "text": "他没守住"
     },
     {
-      "startSec": 141.26,
-      "endSec": 143.43,
+      "startSec": 146.95,
+      "endSec": 149.16,
       "text": "三个月后他退掉小铺"
     },
     {
-      "startSec": 143.43,
-      "endSec": 145.11,
+      "startSec": 149.16,
+      "endSec": 150.89,
       "text": "租下老厂房整层",
       "emphasis": [
         "老厂房整层"
       ]
     },
     {
-      "startSec": 145.11,
-      "endSec": 147.28,
+      "startSec": 150.89,
+      "endSec": 153.1,
       "text": "招 18 个新人分三组",
       "emphasis": [
         "18 个新人"
       ]
     },
     {
-      "startSec": 147.28,
-      "endSec": 149.928,
+      "startSec": 153.1,
+      "endSec": 155.808,
       "text": "老崔又送来 320 张执照",
       "emphasis": [
         "320 张执照"
       ]
     },
     {
-      "startSec": 149.93,
-      "endSec": 151.7,
+      "startSec": 155.81,
+      "endSec": 158.09,
       "text": "流水一下蹿到亿级",
       "emphasis": [
         "亿级"
       ]
     },
     {
-      "startSec": 151.7,
-      "endSec": 152.81,
+      "startSec": 158.09,
+      "endSec": 159.51,
       "text": "头月 2.3 亿",
       "emphasis": [
         "2.3 亿"
       ]
     },
     {
-      "startSec": 152.81,
-      "endSec": 153.92,
+      "startSec": 159.51,
+      "endSec": 160.93,
       "text": "次月 6.8 亿",
       "emphasis": [
         "6.8 亿"
       ]
     },
     {
-      "startSec": 153.92,
-      "endSec": 156.36,
+      "startSec": 160.93,
+      "endSec": 164.064,
       "text": "私人账户趴着 6400 万",
       "emphasis": [
         "6400 万"
       ]
     },
     {
-      "startSec": 156.36,
-      "endSec": 157.43,
+      "startSec": 164.06,
+      "endSec": 165.12,
       "text": "第四个月"
     },
     {
-      "startSec": 157.43,
-      "endSec": 159.3,
+      "startSec": 165.12,
+      "endSec": 166.98,
       "text": "马耳他弹来红字",
       "emphasis": [
         "马耳他"
       ]
     },
     {
-      "startSec": 159.3,
-      "endSec": 160.632,
+      "startSec": 166.98,
+      "endSec": 168.312,
       "text": "冻结 2.7 亿",
       "emphasis": [
         "2.7 亿"
       ]
     },
     {
-      "startSec": 160.63,
-      "endSec": 161.77,
+      "startSec": 168.31,
+      "endSec": 169.57,
       "text": "他冲进会所"
     },
     {
-      "startSec": 161.77,
-      "endSec": 163.82,
+      "startSec": 169.57,
+      "endSec": 171.84,
       "text": "把手机甩到老崔面前",
       "emphasis": [
         "老崔"
       ]
     },
     {
-      "startSec": 163.82,
-      "endSec": 164.96,
+      "startSec": 171.84,
+      "endSec": 173.1,
       "text": "老崔掐灭烟"
     },
     {
-      "startSec": 164.96,
-      "endSec": 166.104,
+      "startSec": 173.1,
+      "endSec": 174.36,
       "text": "语气全变了",
       "emphasis": [
         "全变了"
       ]
     },
     {
-      "startSec": 166.1,
-      "endSec": 167.81,
+      "startSec": 174.36,
+      "endSec": 176.07,
       "text": "六个点不是技术费",
       "emphasis": [
         "不是技术费"
       ]
     },
     {
-      "startSec": 167.81,
-      "endSec": 169.728,
+      "startSec": 176.07,
+      "endSec": 177.984,
       "text": "是买你伸手接这一笔",
       "emphasis": [
         "伸手接这一笔"
       ]
     },
     {
-      "startSec": 169.73,
-      "endSec": 170.38,
+      "startSec": 177.98,
+      "endSec": 178.72,
       "text": "这句话"
     },
     {
-      "startSec": 170.38,
-      "endSec": 171.88,
+      "startSec": 178.72,
+      "endSec": 180.44,
       "text": "你品出味道了吗",
       "emphasis": [
         "品出味道"
       ]
     },
     {
-      "startSec": 171.88,
-      "endSec": 173.17,
+      "startSec": 180.44,
+      "endSec": 181.92,
       "text": "页面是谁搭的"
     },
     {
-      "startSec": 173.17,
-      "endSec": 174.68,
+      "startSec": 181.92,
+      "endSec": 183.64,
       "text": "公司挂在谁名下"
     },
     {
-      "startSec": 174.68,
-      "endSec": 176.4,
+      "startSec": 183.64,
+      "endSec": 185.616,
       "text": "收款账户又是谁的",
       "emphasis": [
         "收款账户"
       ]
     },
     {
-      "startSec": 176.4,
-      "endSec": 178.7,
+      "startSec": 185.62,
+      "endSec": 187.92,
       "text": "老板躲在九个国家后面",
       "emphasis": [
         "九个国家"
       ]
     },
     {
-      "startSec": 178.7,
-      "endSec": 179.39,
+      "startSec": 187.92,
+      "endSec": 188.61,
       "text": "灯一照"
     },
     {
-      "startSec": 179.39,
-      "endSec": 181.224,
+      "startSec": 188.61,
+      "endSec": 190.44,
       "text": "站在光里的只有他",
       "emphasis": [
         "只有他"
       ]
     },
     {
-      "startSec": 181.22,
-      "endSec": 181.8,
+      "startSec": 190.44,
+      "endSec": 191.12,
       "text": "避坑点",
       "emphasis": [
         "避坑点"
       ]
     },
     {
-      "startSec": 181.8,
-      "endSec": 183.36,
+      "startSec": 191.12,
+      "endSec": 192.93,
       "text": "你以为只是借个名"
     },
     {
-      "startSec": 183.36,
-      "endSec": 185.1,
+      "startSec": 192.93,
+      "endSec": 194.96,
       "text": "其实从第一笔进账起"
     },
     {
-      "startSec": 185.1,
-      "endSec": 187.632,
+      "startSec": 194.96,
+      "endSec": 197.904,
       "text": "你就是链上唯一被灯照着的人",
       "emphasis": [
         "唯一被灯照着"
       ]
     },
     {
-      "startSec": 187.63,
-      "endSec": 189.04,
+      "startSec": 197.9,
+      "endSec": 199.58,
       "text": "这壳他不想当了"
     },
     {
-      "startSec": 189.04,
-      "endSec": 190.05,
+      "startSec": 199.58,
+      "endSec": 200.79,
       "text": "3 月 12 号",
       "emphasis": [
         "3 月 12 号"
       ]
     },
     {
-      "startSec": 190.05,
-      "endSec": 191.66,
+      "startSec": 200.79,
+      "endSec": 202.71,
       "text": "他注销三个对公户",
       "emphasis": [
         "注销三个对公户"
       ]
     },
     {
-      "startSec": 191.66,
-      "endSec": 194.688,
+      "startSec": 202.71,
+      "endSec": 206.328,
       "text": "把借名合同转手给几个急缺钱的人",
       "emphasis": [
         "借名合同转手"
       ]
     },
     {
-      "startSec": 194.69,
-      "endSec": 195.94,
+      "startSec": 206.33,
+      "endSec": 207.72,
       "text": "自己退到后面"
     },
     {
-      "startSec": 195.94,
-      "endSec": 197.82,
+      "startSec": 207.72,
+      "endSec": 209.81,
       "text": "不再替秦叔挡在前面",
       "emphasis": [
         "秦叔"
       ]
     },
     {
-      "startSec": 197.82,
-      "endSec": 198.24,
+      "startSec": 209.81,
+      "endSec": 210.27,
       "text": "转手"
     },
     {
-      "startSec": 198.24,
-      "endSec": 200.328,
+      "startSec": 210.27,
+      "endSec": 212.592,
       "text": "真能把风险也转出去吗",
       "emphasis": [
         "风险也转出去"
       ]
     },
     {
-      "startSec": 200.33,
-      "endSec": 201.62,
+      "startSec": 212.59,
+      "endSec": 213.88,
       "text": "第三步换壳",
       "emphasis": [
         "换壳"
       ]
     },
     {
-      "startSec": 201.62,
-      "endSec": 204.192,
+      "startSec": 213.88,
+      "endSec": 216.456,
       "text": "他只是换了个更贵的壳",
       "emphasis": [
         "更贵的壳"
       ]
     },
     {
-      "startSec": 204.19,
-      "endSec": 205.55,
+      "startSec": 216.46,
+      "endSec": 217.91,
       "text": "他飞到吉隆坡",
       "emphasis": [
         "吉隆坡"
       ]
     },
     {
-      "startSec": 205.55,
-      "endSec": 207.816,
+      "startSec": 217.91,
+      "endSec": 220.32,
       "text": "花 42 万雇七人技术组",
       "emphasis": [
         "42 万"
       ]
     },
     {
-      "startSec": 207.82,
-      "endSec": 209.8,
+      "startSec": 220.32,
+      "endSec": 222.3,
       "text": "注册六家离岸贸易行",
       "emphasis": [
         "六家离岸贸易行"
       ]
     },
     {
-      "startSec": 209.8,
-      "endSec": 212,
+      "startSec": 222.3,
+      "endSec": 224.5,
       "text": "挂在木器物流咨询名下",
       "emphasis": [
         "木器",
@@ -5221,48 +5221,48 @@
       ]
     },
     {
-      "startSec": 212,
-      "endSec": 214.632,
+      "startSec": 224.5,
+      "endSec": 227.136,
       "text": "法人全是花名册上的陌生人",
       "emphasis": [
         "陌生人"
       ]
     },
     {
-      "startSec": 214.63,
-      "endSec": 217.32,
+      "startSec": 227.14,
+      "endSec": 230.07,
       "text": "每批旧木家具都配齐装箱单",
       "emphasis": [
         "旧木家具"
       ]
     },
     {
-      "startSec": 217.32,
-      "endSec": 218.9,
+      "startSec": 230.07,
+      "endSec": 231.78,
       "text": "提单和完税凭证",
       "emphasis": [
         "完税凭证"
       ]
     },
     {
-      "startSec": 218.9,
-      "endSec": 220.92,
+      "startSec": 231.78,
+      "endSec": 233.976,
       "text": "就是一条完整出口链",
       "emphasis": [
         "完整出口链"
       ]
     },
     {
-      "startSec": 220.92,
-      "endSec": 221.86,
+      "startSec": 233.98,
+      "endSec": 235.09,
       "text": "他绕过秦叔",
       "emphasis": [
         "绕过秦叔"
       ]
     },
     {
-      "startSec": 221.86,
-      "endSec": 225.06,
+      "startSec": 235.09,
+      "endSec": 238.87,
       "text": "在苏州老宅见到秦叔背后的东家岑先生",
       "emphasis": [
         "苏州老宅",
@@ -5270,306 +5270,306 @@
       ]
     },
     {
-      "startSec": 225.06,
-      "endSec": 226.56,
+      "startSec": 238.87,
+      "endSec": 240.648,
       "text": "推过去 40 页方案",
       "emphasis": [
         "40 页方案"
       ]
     },
     {
-      "startSec": 226.56,
-      "endSec": 228.97,
+      "startSec": 240.65,
+      "endSec": 242.87,
       "text": "秦叔只靠 12 个中转户",
       "emphasis": [
         "12 个中转户"
       ]
     },
     {
-      "startSec": 228.97,
-      "endSec": 231.624,
+      "startSec": 242.87,
+      "endSec": 245.304,
       "text": "一次风控就能拖垮整条链",
       "emphasis": [
         "一次风控"
       ]
     },
     {
-      "startSec": 231.62,
-      "endSec": 233.85,
+      "startSec": 245.3,
+      "endSec": 247.69,
       "text": "他答应一年做到 140 亿",
       "emphasis": [
         "140 亿"
       ]
     },
     {
-      "startSec": 233.85,
-      "endSec": 235.47,
+      "startSec": 247.69,
+      "endSec": 249.42,
       "text": "只求把秦叔踢出局",
       "emphasis": [
         "踢出局"
       ]
     },
     {
-      "startSec": 235.47,
-      "endSec": 237.096,
+      "startSec": 249.42,
+      "endSec": 251.16,
       "text": "直接对岑先生负责",
       "emphasis": [
         "岑先生"
       ]
     },
     {
-      "startSec": 237.1,
-      "endSec": 238.58,
+      "startSec": 251.16,
+      "endSec": 252.91,
       "text": "岑先生问了岁数"
     },
     {
-      "startSec": 238.58,
-      "endSec": 239.64,
+      "startSec": 252.91,
+      "endSec": 254.16,
       "text": "他答 31 岁",
       "emphasis": [
         "31 岁"
       ]
     },
     {
-      "startSec": 239.64,
-      "endSec": 241.536,
+      "startSec": 254.16,
+      "endSec": 256.416,
       "text": "对方合上方案点了头",
       "emphasis": [
         "点了头"
       ]
     },
     {
-      "startSec": 241.54,
-      "endSec": 242.75,
+      "startSec": 256.42,
+      "endSec": 257.68,
       "text": "11 个月后",
       "emphasis": [
         "11 个月"
       ]
     },
     {
-      "startSec": 242.75,
-      "endSec": 245.4,
+      "startSec": 257.68,
+      "endSec": 260.448,
       "text": "他管着 1700 家借名行",
       "emphasis": [
         "1700 家"
       ]
     },
     {
-      "startSec": 245.4,
-      "endSec": 246.31,
+      "startSec": 260.45,
+      "endSec": 261.45,
       "text": "买下独栋"
     },
     {
-      "startSec": 246.31,
-      "endSec": 249.28,
+      "startSec": 261.45,
+      "endSec": 264.72,
       "text": "却还住月租 3200 的老小区",
       "emphasis": [
         "月租 3200"
       ]
     },
     {
-      "startSec": 249.28,
-      "endSec": 249.73,
+      "startSec": 264.72,
+      "endSec": 265.22,
       "text": "你猜"
     },
     {
-      "startSec": 249.73,
-      "endSec": 250.872,
+      "startSec": 265.22,
+      "endSec": 266.472,
       "text": "他在怕什么",
       "emphasis": [
         "怕什么"
       ]
     },
     {
-      "startSec": 250.87,
-      "endSec": 252.75,
+      "startSec": 266.47,
+      "endSec": 268.91,
       "text": "替他跑腿管仓库的阿坤",
       "emphasis": [
         "阿坤"
       ]
     },
     {
-      "startSec": 252.75,
-      "endSec": 254.45,
+      "startSec": 268.91,
+      "endSec": 271.12,
       "text": "拿着三张退货单来问",
       "emphasis": [
         "三张退货单"
       ]
     },
     {
-      "startSec": 254.45,
-      "endSec": 256.896,
+      "startSec": 271.12,
+      "endSec": 274.296,
       "text": "旧木家具被送进废品站压碎了",
       "emphasis": [
         "废品站"
       ]
     },
     {
-      "startSec": 256.9,
-      "endSec": 258.73,
+      "startSec": 274.3,
+      "endSec": 276.19,
       "text": "他说客户要求销毁",
       "emphasis": [
         "客户要求销毁"
       ]
     },
     {
-      "startSec": 258.73,
-      "endSec": 260.79,
+      "startSec": 276.19,
+      "endSec": 278.31,
       "text": "转天给阿坤转 38 万",
       "emphasis": [
         "38 万"
       ]
     },
     {
-      "startSec": 260.79,
-      "endSec": 262.4,
+      "startSec": 278.31,
+      "endSec": 279.96,
       "text": "把人打发去后勤"
     },
     {
-      "startSec": 262.4,
-      "endSec": 263.31,
+      "startSec": 279.96,
+      "endSec": 280.9,
       "text": "阿坤走了"
     },
     {
-      "startSec": 263.31,
-      "endSec": 264.912,
+      "startSec": 280.9,
+      "endSec": 282.552,
       "text": "他的手一直在抖",
       "emphasis": [
         "一直在抖"
       ]
     },
     {
-      "startSec": 264.91,
-      "endSec": 267,
+      "startSec": 282.55,
+      "endSec": 284.72,
       "text": "风险真的转出去了吗",
       "emphasis": [
         "转出去了吗"
       ]
     },
     {
-      "startSec": 267,
-      "endSec": 267.47,
+      "startSec": 284.72,
+      "endSec": 285.2,
       "text": "没有"
     },
     {
-      "startSec": 267.47,
-      "endSec": 269.79,
+      "startSec": 285.2,
+      "endSec": 287.61,
       "text": "它只会沿着签字那条线",
       "emphasis": [
         "签字那条线"
       ]
     },
     {
-      "startSec": 269.79,
-      "endSec": 270.96,
+      "startSec": 287.61,
+      "endSec": 288.816,
       "text": "原路找回来",
       "emphasis": [
         "原路找回来"
       ]
     },
     {
-      "startSec": 270.96,
-      "endSec": 272.55,
+      "startSec": 288.82,
+      "endSec": 290.41,
       "text": "第四步清算",
       "emphasis": [
         "清算"
       ]
     },
     {
-      "startSec": 272.55,
-      "endSec": 273.81,
+      "startSec": 290.41,
+      "endSec": 291.67,
       "text": "十八天后"
     },
     {
-      "startSec": 273.81,
-      "endSec": 275.4,
+      "startSec": 291.67,
+      "endSec": 293.256,
       "text": "阿坤被带走",
       "emphasis": [
         "阿坤"
       ]
     },
     {
-      "startSec": 275.4,
-      "endSec": 276.5,
+      "startSec": 293.26,
+      "endSec": 294.18,
       "text": "在审讯室"
     },
     {
-      "startSec": 276.5,
-      "endSec": 277.32,
+      "startSec": 294.18,
+      "endSec": 294.86,
       "text": "把回执",
       "emphasis": [
         "回执"
       ]
     },
     {
-      "startSec": 277.32,
-      "endSec": 278.42,
+      "startSec": 294.86,
+      "endSec": 295.78,
       "text": "仓库钥匙",
       "emphasis": [
         "仓库钥匙"
       ]
     },
     {
-      "startSec": 278.42,
-      "endSec": 281.448,
+      "startSec": 295.78,
+      "endSec": 298.296,
       "text": "报关扫码枪一件件摆上桌",
       "emphasis": [
         "扫码枪"
       ]
     },
     {
-      "startSec": 281.45,
-      "endSec": 282.29,
+      "startSec": 298.3,
+      "endSec": 299.08,
       "text": "同一天"
     },
     {
-      "startSec": 282.29,
-      "endSec": 284.8,
+      "startSec": 299.08,
+      "endSec": 301.41,
       "text": "三条收款通路亮红灯",
       "emphasis": [
         "亮红灯"
       ]
     },
     {
-      "startSec": 284.8,
-      "endSec": 287.304,
+      "startSec": 301.41,
+      "endSec": 303.744,
       "text": "2.4 亿垫款冻在闸口",
       "emphasis": [
         "2.4 亿"
       ]
     },
     {
-      "startSec": 287.3,
-      "endSec": 289.36,
+      "startSec": 303.74,
+      "endSec": 305.71,
       "text": "加密手机震了 20 秒",
       "emphasis": [
         "20 秒"
       ]
     },
     {
-      "startSec": 289.36,
-      "endSec": 291.18,
+      "startSec": 305.71,
+      "endSec": 307.47,
       "text": "霍老板只回七个字",
       "emphasis": [
         "霍老板"
       ]
     },
     {
-      "startSec": 291.18,
-      "endSec": 292.56,
+      "startSec": 307.47,
+      "endSec": 308.784,
       "text": "别乱动等我说",
       "emphasis": [
         "别乱动"
       ]
     },
     {
-      "startSec": 292.56,
-      "endSec": 293.59,
+      "startSec": 308.78,
+      "endSec": 309.81,
       "text": "这七个字"
     },
     {
-      "startSec": 293.59,
-      "endSec": 295.392,
+      "startSec": 309.81,
+      "endSec": 311.616,
       "text": "是安慰还是警告",
       "emphasis": [
         "安慰",
@@ -5577,323 +5577,323 @@
       ]
     },
     {
-      "startSec": 295.39,
-      "endSec": 298.4,
+      "startSec": 311.62,
+      "endSec": 314.31,
       "text": "霍老板是这条链最上面管钱的人",
       "emphasis": [
         "最上面管钱的人"
       ]
     },
     {
-      "startSec": 298.4,
-      "endSec": 299.256,
+      "startSec": 314.31,
+      "endSec": 315.072,
       "text": "从不露面",
       "emphasis": [
         "从不露面"
       ]
     },
     {
-      "startSec": 299.26,
-      "endSec": 301.26,
+      "startSec": 315.07,
+      "endSec": 317.46,
       "text": "他翻着余额 7.8 亿",
       "emphasis": [
         "7.8 亿"
       ]
     },
     {
-      "startSec": 301.26,
-      "endSec": 303.52,
+      "startSec": 317.46,
+      "endSec": 320.15,
       "text": "下一条消息只有两行"
     },
     {
-      "startSec": 303.52,
-      "endSec": 305.02,
+      "startSec": 320.15,
+      "endSec": 321.94,
       "text": "桂花巷 17 号",
       "emphasis": [
         "桂花巷 17 号"
       ]
     },
     {
-      "startSec": 305.02,
-      "endSec": 305.52,
+      "startSec": 321.94,
+      "endSec": 322.536,
       "text": "令堂",
       "emphasis": [
         "令堂"
       ]
     },
     {
-      "startSec": 305.52,
-      "endSec": 307.36,
+      "startSec": 322.54,
+      "endSec": 324.49,
       "text": "窗外警笛由远及近",
       "emphasis": [
         "警笛"
       ]
     },
     {
-      "startSec": 307.36,
-      "endSec": 308.74,
+      "startSec": 324.49,
+      "endSec": 325.95,
       "text": "阿坤发来消息",
       "emphasis": [
         "阿坤"
       ]
     },
     {
-      "startSec": 308.74,
-      "endSec": 309.66,
+      "startSec": 325.95,
+      "endSec": 326.92,
       "text": "两个便衣"
     },
     {
-      "startSec": 309.66,
-      "endSec": 310.81,
+      "startSec": 326.92,
+      "endSec": 328.14,
       "text": "扛着报关单"
     },
     {
-      "startSec": 310.81,
-      "endSec": 312.192,
+      "startSec": 328.14,
+      "endSec": 329.592,
       "text": "问他新仓在哪",
       "emphasis": [
         "新仓在哪"
       ]
     },
     {
-      "startSec": 312.19,
-      "endSec": 312.82,
+      "startSec": 329.59,
+      "endSec": 330.25,
       "text": "屏幕上"
     },
     {
-      "startSec": 312.82,
-      "endSec": 315.79,
+      "startSec": 330.25,
+      "endSec": 333.34,
       "text": "41 个国家的资金同时亮起红点",
       "emphasis": [
         "41 个国家"
       ]
     },
     {
-      "startSec": 315.79,
-      "endSec": 316.848,
+      "startSec": 333.34,
+      "endSec": 334.44,
       "text": "连成一张网",
       "emphasis": [
         "一张网"
       ]
     },
     {
-      "startSec": 316.85,
-      "endSec": 318.39,
+      "startSec": 334.44,
+      "endSec": 336.04,
       "text": "23 时 59 分",
       "emphasis": [
         "23 时 59 分"
       ]
     },
     {
-      "startSec": 318.39,
-      "endSec": 321.21,
+      "startSec": 336.04,
+      "endSec": 338.97,
       "text": "霍老板把开闸定在三点半",
       "emphasis": [
         "三点半"
       ]
     },
     {
-      "startSec": 321.21,
-      "endSec": 322.488,
+      "startSec": 338.97,
+      "endSec": 340.296,
       "text": "只剩 58 秒",
       "emphasis": [
         "58 秒"
       ]
     },
     {
-      "startSec": 322.49,
-      "endSec": 324.29,
+      "startSec": 340.3,
+      "endSec": 342,
       "text": "最后一笔 3.8 亿",
       "emphasis": [
         "3.8 亿"
       ]
     },
     {
-      "startSec": 324.29,
-      "endSec": 326.352,
+      "startSec": 342,
+      "endSec": 343.944,
       "text": "调拨单只有他能签",
       "emphasis": [
         "只有他能签"
       ]
     },
     {
-      "startSec": 326.35,
-      "endSec": 328.29,
+      "startSec": 343.94,
+      "endSec": 346.07,
       "text": "手指悬在确认键上",
       "emphasis": [
         "确认键"
       ]
     },
     {
-      "startSec": 328.29,
-      "endSec": 328.776,
+      "startSec": 346.07,
+      "endSec": 346.608,
       "text": "冰的",
       "emphasis": [
         "冰的"
       ]
     },
     {
-      "startSec": 328.78,
-      "endSec": 329.63,
+      "startSec": 346.61,
+      "endSec": 347.56,
       "text": "这一按下去"
     },
     {
-      "startSec": 329.63,
-      "endSec": 332.016,
+      "startSec": 347.56,
+      "endSec": 350.232,
       "text": "他还是当年那个卖挖掘机的人吗",
       "emphasis": [
         "卖挖掘机"
       ]
     },
     {
-      "startSec": 332.02,
-      "endSec": 333.17,
+      "startSec": 350.23,
+      "endSec": 351.38,
       "text": "倒计时归零",
       "emphasis": [
         "倒计时归零"
       ]
     },
     {
-      "startSec": 333.17,
-      "endSec": 335.472,
+      "startSec": 351.38,
+      "endSec": 353.688,
       "text": "钱转向了他母亲的名字",
       "emphasis": [
         "母亲的名字"
       ]
     },
     {
-      "startSec": 335.47,
-      "endSec": 338.1,
+      "startSec": 353.69,
+      "endSec": 356.52,
       "text": "这套逻辑能识破任何不出本钱",
       "emphasis": [
         "不出本钱"
       ]
     },
     {
-      "startSec": 338.1,
-      "endSec": 338.9,
+      "startSec": 356.52,
+      "endSec": 357.4,
       "text": "不找客户",
       "emphasis": [
         "不找客户"
       ]
     },
     {
-      "startSec": 338.9,
-      "endSec": 340.32,
+      "startSec": 357.4,
+      "endSec": 358.92,
       "text": "只借你名字的活",
       "emphasis": [
         "只借你名字"
       ]
     },
     {
-      "startSec": 340.32,
-      "endSec": 340.79,
+      "startSec": 358.92,
+      "endSec": 359.47,
       "text": "记住"
     },
     {
-      "startSec": 340.79,
-      "endSec": 342.19,
+      "startSec": 359.47,
+      "endSec": 361.11,
       "text": "只缺真实买家",
       "emphasis": [
         "真实买家"
       ]
     },
     {
-      "startSec": 342.19,
-      "endSec": 344.77,
+      "startSec": 361.11,
+      "endSec": 364.12,
       "text": "还按过账金额分你高点的",
       "emphasis": [
         "按过账金额"
       ]
     },
     {
-      "startSec": 344.77,
-      "endSec": 346.176,
+      "startSec": 364.12,
+      "endSec": 365.76,
       "text": "多半不是生意",
       "emphasis": [
         "不是生意"
       ]
     },
     {
-      "startSec": 346.18,
-      "endSec": 348.37,
+      "startSec": 365.76,
+      "endSec": 367.95,
       "text": "只借你名字和手艺的活",
       "emphasis": [
         "名字和手艺"
       ]
     },
     {
-      "startSec": 348.37,
-      "endSec": 349.248,
+      "startSec": 367.95,
+      "endSec": 368.832,
       "text": "先停三秒",
       "emphasis": [
         "先停三秒"
       ]
     },
     {
-      "startSec": 349.25,
-      "endSec": 351.58,
+      "startSec": 368.83,
+      "endSec": 371.07,
       "text": "当年他给自己划过一条线",
       "emphasis": [
         "划过一条线"
       ]
     },
     {
-      "startSec": 351.58,
-      "endSec": 353.28,
+      "startSec": 371.07,
+      "endSec": 372.696,
       "text": "到 900 万就停手",
       "emphasis": [
         "900 万"
       ]
     },
     {
-      "startSec": 353.28,
-      "endSec": 355.21,
+      "startSec": 372.7,
+      "endSec": 374.52,
       "text": "后来余额到了 7.8 亿",
       "emphasis": [
         "7.8 亿"
       ]
     },
     {
-      "startSec": 355.21,
-      "endSec": 357.144,
+      "startSec": 374.52,
+      "endSec": 376.344,
       "text": "那条线再也没人提起",
       "emphasis": [
         "再也没人提起"
       ]
     },
     {
-      "startSec": 357.14,
-      "endSec": 359.11,
+      "startSec": 376.34,
+      "endSec": 378.56,
       "text": "你身边有人接过这种活吗",
       "emphasis": [
         "接过这种活"
       ]
     },
     {
-      "startSec": 359.11,
-      "endSec": 360,
+      "startSec": 378.56,
+      "endSec": 379.57,
       "text": "评论区说说",
       "emphasis": [
         "评论区"
       ]
     },
     {
-      "startSec": 360,
-      "endSec": 361.79,
+      "startSec": 379.57,
+      "endSec": 381.58,
       "text": "也转给想找副业的朋友",
       "emphasis": [
         "转给"
       ]
     },
     {
-      "startSec": 361.79,
-      "endSec": 362.69,
+      "startSec": 381.58,
+      "endSec": 382.59,
       "text": "清单放最后"
     },
     {
-      "startSec": 362.69,
-      "endSec": 363.408,
+      "startSec": 382.59,
+      "endSec": 383.4,
       "text": "记得收藏",
       "emphasis": [
         "记得收藏"
@@ -5977,6 +5977,7 @@
     "人物身份随出场交代（祁姐 / 老崔 / 秦叔 / 岑先生 / 阿坤 / 霍老板）；故事用第三人称“他”，“你”只用于互动提问与防骗提醒；每步留悬念或互动问题。",
     "素材复用：沿用 ep-01 既有动漫插画与场景静图；新增 assets/anime/b1-8.png（老崔拍肩许诺）与 assets/anime/b3-13.png（转 38 万打发阿坤后手在抖）两张动漫插画；封面由 visual.cover 经 generate-cover.py 重新生成（全片 6 分钟）。",
     "BGM 与 SFX 为本地脚本合成；逐镜配音分段按文本 hash 缓存在期目录 cache/（accounts/anti-fraud/episodes/ep-01/cache/，已 gitignore、长期保留不删），改文案时未改动镜头自动复用、只重生成改动镜头。",
-    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 363.41s。全片 71 镜（anime-panel 27 / info-board 44），筹备层首句已去重为「门槛只剩两条：会搭页面，肯借名字，别的都不要求。」。"
+    "配音：使用账号固定 TTS 刘飞 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_liufei_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 363.41s。全片 71 镜（anime-panel 27 / info-board 44），筹备层首句已去重为「门槛只剩两条：会搭页面，肯借名字，别的都不要求。」。",
+    "配音：使用账号固定 TTS 云舟 2.0（豆包语音合成 2.0）（豆包 doubao-seed-tts-2.0，speaker zh_male_m191_uranus_bigtts，speed 1）经 Agent Plan 语音接口逐镜头生成并拼接为 assets/voiceover.mp3；全片时长按实测音频重算为 383.4s。"
   ]
 }

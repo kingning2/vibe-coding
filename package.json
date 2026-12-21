@@ -11,6 +11,7 @@
     "image": "node scripts/generate-image.mjs",
     "anime": "node scripts/generate-anime-scene.mjs",
     "compile-visual": "node scripts/compile-visual-script.mjs",
+    "review:script": "node scripts/review-script.mjs",
     "build": "node scripts/sync-manifests.mjs && remotion bundle src/index.ts",
     "ui:doctor": "remotion-ui doctor --json",
     "ui:search": "remotion-ui search",

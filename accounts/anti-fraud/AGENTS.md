@@ -91,10 +91,10 @@
 
 - **数据源**：`accounts/anti-fraud/theme.json` → `fixedAssets`；本账号所有 `episodes/*` 的配音与人物小人画面统一读取，不随单期更换。
 - **人物小人（character）**：`fixedAssets.character { id, name, kind, source, sheet, status }`。当前绑定：`hero`（白圆头连帽卫衣主角·动漫版）→ 透明底动漫版立绘 `accounts/anti-fraud/fixed-assets/hero-anime.png`，表情设定图 `hero-anime-sheet.png`，`status: "set"`。新风格（2026-12-19 用户确认）：16:9 横屏 `1920x1080`、配色沿用本账号主题（深色 `#0B0F14` + 强调色 `#F5A524`），借鉴参考视频的“双模式”思路——奶油底大圆角动漫演绎画面（`anime-panel`，主角画在画面里，隐藏角落角色层）与深色网格信息屏（`info-board`，左下角圆形主角头像徽章）高频交替；不照搬参考视频的绿色配色。
-- **TTS 音色（tts）**：`fixedAssets.tts { provider, model, voiceId, name, speed, status }`。当前绑定：`doubao`（豆包语音合成 2.0）/ `doubao-seed-tts-2.0` / `zh_male_liufei_uranus_bigtts`（刘飞 2.0，厚重成熟男声·纪实解说）/ `speed: 1.0`，`status: "set"`；生成脚本 `scripts/generate-voiceover-doubao.mjs`（Agent Plan 共用 `ARK_API_KEY`，经 `scripts/doubao_tts.py` WebSocket 接口逐镜头合成）。
+- **TTS 音色（tts）**：`fixedAssets.tts { provider, model, voiceId, name, speed, status }`。当前绑定：`doubao`（豆包语音合成 2.0）/ `doubao-seed-tts-2.0` / `zh_male_m191_uranus_bigtts`（云舟 2.0，通用场景男声·S2S 主打音色；2026-12-21 用户试听后确认，替换原刘飞 2.0）/ `speed: 1.0`，`status: "set"`；生成脚本 `scripts/generate-voiceover-doubao.mjs`（Agent Plan 共用 `ARK_API_KEY`，经 `scripts/doubao_tts.py` WebSocket 接口逐镜头合成）。
 - **阻断**：任一 `status` 不为 `"set"` 时，禁止生成对应配音或角色画面，先向用户确认选型并回填 `theme.json`；不得编造 id / voiceId / 路径或随机选择。
 - **变更**：仅按用户明确要求改账号级 `theme.json`（并同步本节记录），对之后新期数生效；不得在单期 manifest 或 `.tsx` 中覆盖。
-- **v12 出片流程**：新会话按 `.agents/skills/matrix-page-script-compiler/references/v12-production-runbook.md` 执行（原始口播 → 7 页多镜 `visual-script.json` → 动漫插画/静态图/封面 → `node scripts/build-episode.mjs anti-fraud <episode-id>` 一键出片）；成片 1920x1080 / 30fps / 约 6 分钟（5.5–6.5 分钟），含刘飞 2.0 配音、BGM、SFX、第 0 帧隐藏封面。`script.md` 是唯一文案源（先改它并经确认，再同步 `visual-script.json`）；TTS 分段按文本 hash 缓存在 `episodes/<episode-id>/cache/`（已 gitignore、长期保留不删），改文案只重生成改动镜头；画面素材优先复用期目录已有文件，确实没有再生成。
+- **v12 出片流程**：新会话按 `.agents/skills/matrix-page-script-compiler/references/v12-production-runbook.md` 执行（原始口播 → 7 页多镜 `visual-script.json` → 动漫插画/静态图/封面 → `node scripts/build-episode.mjs anti-fraud <episode-id>` 一键出片）；成片 1920x1080 / 30fps / 约 6 分钟（5.5–6.5 分钟），含云舟 2.0 配音、BGM、SFX、第 0 帧隐藏封面。`script.md` 是唯一文案源（先改它并经确认，再同步 `visual-script.json`）；TTS 分段按文本 hash 缓存在 `episodes/<episode-id>/cache/`（已 gitignore、长期保留不删），改文案只重生成改动镜头；画面素材优先复用期目录已有文件，确实没有再生成。
 - 细则见 `.agents/skills/matrix-voiceover-compiler/references/fixed-assets.md`。
 
 ### 3.7 口播文案写法（v12 悬念互动版）

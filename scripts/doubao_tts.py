@@ -2,7 +2,7 @@
 """Minimal Doubao Seed-TTS 2.0 client (Agent Plan WebSocket single-stream).
 
 Reads one JSON object from stdin:
-  {"text": "...", "speaker": "zh_male_liufei_uranus_bigtts", "speed": 1.0, "out": "x.mp3"}
+  {"text": "...", "speaker": "zh_male_m191_uranus_bigtts", "speed": 1.0, "out": "x.mp3"}
 Writes the synthesized MP3 bytes to `out`. API key comes from ARK_API_KEY.
 """
 import asyncio

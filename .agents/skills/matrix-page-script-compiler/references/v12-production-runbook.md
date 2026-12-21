@@ -14,7 +14,7 @@
   → out/final.mp4 + out/cover.png
 ```
 
-- 账号：`anti-fraud`；画布 `1920x1080`（16:9）、`30fps`；固定主角 `theme.json → fixedAssets.character`（hero 动漫版）；固定配音 `fixedAssets.tts`（`provider: "doubao"`, `model: "doubao-seed-tts-2.0"`, `voiceId: "zh_male_liufei_uranus_bigtts"` 刘飞 2.0）。
+- 账号：`anti-fraud`；画布 `1920x1080`（16:9）、`30fps`；固定主角 `theme.json → fixedAssets.character`（hero 动漫版）；固定配音 `fixedAssets.tts`（`provider: "doubao"`, `model: "doubao-seed-tts-2.0"`, `voiceId: "zh_male_m191_uranus_bigtts"` 云舟 2.0）。
 - 用户明确说“直接出片/生成视频”时，无需再等页面脚本二次确认；合规 BLOCK 或固定资产 `status != "set"` 才停下问。
 - 唯一数据源是 `accounts/<slug>/episodes/<episode-id>/visual-script.json`（不要手写 `manifest.json`，由脚本编译）。
 
@@ -167,7 +167,7 @@
 ## 4. 第四步：音频（全部脚本化，不用手工剪）
 
 - **配音**：`node scripts/generate-voiceover-doubao.mjs anti-fraud <episode>`
-  - 读 `theme.json → fixedAssets.tts`（`provider:"doubao"`, `model:"doubao-seed-tts-2.0"`, `voiceId:"zh_male_liufei_uranus_bigtts"`, `speed:1.0`）。
+  - 读 `theme.json → fixedAssets.tts`（`provider:"doubao"`, `model:"doubao-seed-tts-2.0"`, `voiceId:"zh_male_m191_uranus_bigtts"`, `speed:1.0`）。
   - 每个 shot 调 `scripts/doubao_tts.py` 经 **WebSocket 单流** `wss://openspeech.bytedance.com/api/v3/plan/tts/unidirectional/stream`，请求头 `X-Api-Key: ARK_API_KEY`、`X-Api-Resource-Id: seed-tts-2.0`、`X-Api-Connect-Id: uuid`；请求体 `{"req_params":{"speaker":..., "text":..., "audio_params":{"format":"mp3","sample_rate":24000,"speech_rate":...}}}`。
   - 坑：HTTP `/api/v3/plan/tts/unidirectional` 可能返回空音频（code 0 + data null），**只用 WebSocket 单流**；Windows 下 Python 读 stdin 必须 `sys.stdin.buffer` 按 UTF-8 解码（否则中文 surrogate 报错）。
   - 逐镜分段按文本 hash 缓存在期目录 `<episodeDir>/cache/`，即 `accounts/<slug>/episodes/<episodeId>/cache/<序号>-<shotId>.mp3` + 同名 `.json`（如 `accounts/anti-fraud/episodes/ep-01/cache/001-s-h1.mp3`；json 记 `hash/text/speaker/model/speed`，hash = `sha1(provider|model|voiceId|speed|text)`；可用 `MATRIX_TTS_CACHE_DIR` 覆盖；已在 `.gitignore` 忽略）：同序号/镜头且 hash 一致的分段直接复用，**只对新增/改动镜头请求 TTS**；每次运行清理过期条目并删除 `concat.txt`，`assets/` 不残留分段缓存。`cache/` 是长期增量缓存、**用完不删**。`--warm-cache` 只补齐缓存、不改 `voiceover.mp3` / 时间轴（可用于新期预热或核对复用率）。改文案流程：先改 `script.md`（唯一文案源，经确认）→ 同步 `visual-script.json` 对应 shots → 重跑本脚本（只重生成改动镜头并重算时间轴，日志与 JSON 输出 `reusedSegments / generatedSegments / cacheDir`）→ 时长变化时重生成 BGM → compile → sync → tsc → render → 复制 `out/cover.png` → QA。

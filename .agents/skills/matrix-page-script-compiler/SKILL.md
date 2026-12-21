@@ -11,7 +11,7 @@ description: 多账号短视频矩阵「页面脚本 → 成片」编译器（v1
 ## 0. 硬入口（新会话先做）
 
 1. 读 `accounts/<slug>/episodes/<episode-id>/script.md`（或用户给的原始口播）、`accounts/<slug>/theme.json`、`accounts/<slug>/AGENTS.md`、根 `AGENTS.md`、本 Skill 与 `references/v12-production-runbook.md`。
-2. 检查固定资产：`theme.json → fixedAssets.character`（hero 动漫版）与 `fixedAssets.tts`（当前 `provider:"doubao"`, `model:"doubao-seed-tts-2.0"`, `voiceId:"zh_male_liufei_uranus_bigtts"` 刘飞 2.0）必须 `status:"set"`；未 set 禁止生成对应配音/角色画面，先问用户。
+2. 检查固定资产：`theme.json → fixedAssets.character`（hero 动漫版）与 `fixedAssets.tts`（当前 `provider:"doubao"`, `model:"doubao-seed-tts-2.0"`, `voiceId:"zh_male_m191_uranus_bigtts"` 云舟 2.0）必须 `status:"set"`；未 set 禁止生成对应配音/角色画面，先问用户。
 3. 当前账号画布：`1920x1080`（16:9 横屏）、`30fps`；成片规格：约 6 分钟（5.5–6.5 分钟，有效口播约 1500–1700 字）、动漫大画框 + 深色网格信息屏交替、底部无标点字幕、固定主角 hero、左下角圆形头像徽章（信息屏）、3D 笔记本转场、配音 + BGM + SFX、第 0 帧隐藏封面。
 
 ## 1. 从口播到成片的 6 步
