@@ -33,7 +33,9 @@ import { MediaCard } from "@/remotion/scenes/media-card";
 import { TalkStage } from "@/remotion/scenes/talk-stage";
 import { AnimePanel } from "@/remotion/scenes/anime-panel";
 import { InfoBoard } from "@/remotion/scenes/info-board";
+import { ScreenRecording } from "@/remotion/scenes/screen-recording";
 import { TvScreenOverlay } from "@/remotion/primitives/tv-screen-overlay";
+import { FxOverlay } from "@/remotion/primitives/fx-overlay";
 
 type SceneTheme = "dark" | "light";
 type TimelineStepProp = { title: string; description?: string };
@@ -112,6 +114,8 @@ function sceneHasData(
       return Boolean(section.visualAsset);
     case "info-board":
       return true;
+    case "screen-recording":
+      return Boolean(section.videoClip);
   }
 }
 
@@ -162,6 +166,9 @@ const SectionVisual: React.FC<{
   const accentColor = theme.palette.accent;
   const visualSrc = resolved.visualSrcs[section.id]
     ? staticFile(resolved.visualSrcs[section.id])
+    : null;
+  const videoSrc = resolved.videoSrcs[section.id]
+    ? staticFile(resolved.videoSrcs[section.id])
     : null;
 
   if (!scene) {
@@ -303,6 +310,7 @@ const SectionVisual: React.FC<{
           emojis={section.emojis}
           paperColor={theme.palette.paper ?? "#F3F1E8"}
           inkColor={theme.palette.paperInk ?? "#2B2A26"}
+          accentColor={theme.palette.paperAccent ?? theme.palette.accent}
         />
       );
     }
@@ -327,6 +335,7 @@ const SectionVisual: React.FC<{
           mapFlight={section.mapFlight}
           durationFrames={Math.max(2, Math.round((section.endSec - section.startSec) * fps))}
           accentColor={accentColor}
+          chapterNoColor={theme.palette.chapterNo ?? accentColor}
           surfaceColor={theme.palette.surface ?? "#131A22"}
           backgroundColor={backgroundColor}
           textColor={theme.palette.text ?? "#F2F4F7"}
@@ -334,10 +343,32 @@ const SectionVisual: React.FC<{
           paperColor={theme.palette.paper ?? "#F3F1E8"}
         />
       );
+    case "screen-recording": {
+      if (!videoSrc || !section.videoClip) return null;
+      return (
+        <ScreenRecording
+          src={videoSrc}
+          clip={section.videoClip}
+          durationInFrames={Math.max(
+            2,
+            Math.round((section.endSec - section.startSec) * fps),
+          )}
+          backgroundColor={backgroundColor}
+        />
+      );
+    }
     default:
       return null;
   }
 };
+
+type SmoothTransition = "mixed" | "fade" | "slide-up";
+
+// Rule: page switches are never hard cuts. Any theme value that is not a
+// supported smooth transition falls back to "mixed".
+function resolveSceneTransition(value: string | undefined): SmoothTransition {
+  return value === "fade" || value === "slide-up" ? value : "mixed";
+}
 
 const SectionEntrance: React.FC<{
   transition: string;
@@ -851,6 +882,8 @@ export const Episode: React.FC<EpisodeProps> = ({
     ? pickScene(activeSegment, manifest.sections)
     : null;
   const activeStartSec = activeSegment?.startSec ?? 0;
+  // Opening cover fades into the first shot (soft page switch, not a cut).
+  const coverFadeFrames = Math.max(8, Math.round(fps * 0.4));
   const sfxEvents = manifest.sections.flatMap((section) =>
     (section.shots ?? []).flatMap((shot) =>
       (shot.sfx ?? []).map((cue) => ({
@@ -903,6 +936,26 @@ export const Episode: React.FC<EpisodeProps> = ({
         const endFrame = isLast
           ? baseEndFrame
           : Math.min(totalFrames, baseEndFrame + overlapFrames);
+        const overlaySpec = section.overlay;
+        const overlayStaged = resolved.videoSrcs[`${section.id}:overlay`];
+        const overlaySrc =
+          overlaySpec && overlayStaged ? staticFile(overlayStaged) : null;
+        const shotFrames = endFrame - startFrame;
+        const overlayAtFrames = overlaySpec
+          ? Math.max(0, Math.round((overlaySpec.atSec ?? 0) * fps))
+          : 0;
+        const overlayInFrames = overlaySpec
+          ? Math.max(0, Math.round((overlaySpec.inSec ?? 0) * fps))
+          : 0;
+        const overlayFrames = overlaySpec
+          ? Math.max(
+              0,
+              Math.min(
+                Math.round(overlaySpec.durationSec * fps) - overlayInFrames,
+                shotFrames - overlayAtFrames,
+              ),
+            )
+          : 0;
         return (
           <Sequence
             key={section.id}
@@ -910,9 +963,9 @@ export const Episode: React.FC<EpisodeProps> = ({
             durationInFrames={Math.max(1, endFrame - startFrame)}
           >
             <SectionEntrance
-              transition={
-                segmentIndex === 0 ? "cut" : theme.motion.defaultTransition
-              }
+              transition={resolveSceneTransition(
+                theme.motion.defaultTransition,
+              )}
               maxFrames={overlapFrames}
               variantIndex={segmentIndex}
             >
@@ -925,6 +978,20 @@ export const Episode: React.FC<EpisodeProps> = ({
                 motionVariant={segmentIndex}
               />
             </SectionEntrance>
+            {overlaySpec && overlaySrc && overlayFrames > 0 ? (
+              <Sequence
+                from={overlayAtFrames}
+                durationInFrames={overlayFrames}
+              >
+                <FxOverlay
+                  src={overlaySrc}
+                  trimBefore={overlayInFrames}
+                  durationInFrames={overlayFrames}
+                  opacity={overlaySpec.opacity ?? 1}
+                  blendMode={overlaySpec.blendMode ?? "normal"}
+                />
+              </Sequence>
+            ) : null}
           </Sequence>
         );
       })}
@@ -943,7 +1010,7 @@ export const Episode: React.FC<EpisodeProps> = ({
       ) : null}
 
       {manifest.useCharacter && resolved.characterSrc ? (
-        activeScene === "anime-panel" ? null : activeScene === "info-board" ? (
+        activeScene === "anime-panel" || activeScene === "screen-recording" ? null : activeScene === "info-board" ? (
           <CharacterBadge
             key={activeSegment?.id ?? "badge"}
             src={staticFile(resolved.characterSrc)}
@@ -969,12 +1036,22 @@ export const Episode: React.FC<EpisodeProps> = ({
         <EpisodeCaptions
           captions={manifest.captions}
           theme={theme}
-          plain={activeScene === "info-board"}
+          plain={
+            activeScene === "info-board" || activeScene === "screen-recording"
+          }
         />
       ) : null}
 
-      {frame === 0 && resolved.assetSrcs.cover ? (
-        <AbsoluteFill style={{ zIndex: 100 }}>
+      {frame < coverFadeFrames && resolved.assetSrcs.cover ? (
+        <AbsoluteFill
+          style={{
+            zIndex: 100,
+            opacity: interpolate(frame, [0, coverFadeFrames], [1, 0], {
+              ...CLAMP,
+              easing: Easing.inOut(Easing.cubic),
+            }),
+          }}
+        >
           <Img
             src={staticFile(resolved.assetSrcs.cover)}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}

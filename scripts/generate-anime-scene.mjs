@@ -105,12 +105,33 @@ function loadReference(ref, character) {
   return `data:${mime};base64,${fs.readFileSync(absolute).toString("base64")}`;
 }
 
-function buildScenePrompt(scene) {
+const DEFAULT_PAPER_COLOR = "#F3F1E8";
+const DEFAULT_CHARACTER_DESCRIPTION =
+  "白色圆圆的头、黑色简笔圆眼睛、深灰色连帽卫衣";
+
+function buildScenePrompt(
+  scene,
+  paperColor = DEFAULT_PAPER_COLOR,
+  characterDescription = DEFAULT_CHARACTER_DESCRIPTION,
+) {
+  const paper =
+    typeof paperColor === "string" && /^#[0-9a-fA-F]{6}$/.test(paperColor)
+      ? paperColor
+      : DEFAULT_PAPER_COLOR;
+  const warm = paper.toUpperCase() === DEFAULT_PAPER_COLOR;
+  const paperTone = warm ? "奶油米白纸底" : "浅色纸底";
+  const paletteLine = warm
+    ? "低饱和暖灰与柔和淡彩配色"
+    : "低饱和柔和淡彩配色，整体色调与纸底协调统一";
+  const character =
+    typeof characterDescription === "string" && characterDescription.trim()
+      ? characterDescription.trim()
+      : DEFAULT_CHARACTER_DESCRIPTION;
   return [
-    "日系动漫 Q 版角色插画，绘本水彩风，整体明亮柔和，奶油米白纸底（#F3F1E8），低饱和暖灰与柔和淡彩配色，干净细腻的黑色描边。",
-    "参考图中的同一个主角（白色圆圆的头、黑色简笔圆眼睛、深灰色连帽卫衣），保持角色造型与画风完全一致，只改变动作、表情与场景。",
+    `日系动漫 Q 版角色插画，绘本水彩风，整体明亮柔和，${paperTone}（${paper}），${paletteLine}，干净细腻的黑色描边。`,
+    `参考图中的同一个主角（${character}），保持角色造型与画风完全一致，只改变动作、表情与场景。`,
     `画面内容：${scene.trim()}。`,
-    "主角位于画面中央附近，动作与表情清楚可见；即使表现夜晚或紧张情节，也保持奶油米白纸色背景与柔和明亮淡彩，不使用大面积深色；横屏构图，画面为单一完整插画，无分格、无文字、无字母、无数字、无水印、无对话框。",
+    `主角位于画面中央附近，动作与表情清楚可见；即使表现夜晚或紧张情节，也保持${paperTone}（${paper}）背景与柔和明亮淡彩，不使用大面积深色；横屏构图，画面为单一完整插画，无分格、无文字、无字母、无数字、无水印、无对话框。`,
   ].join("");
 }
 
@@ -144,7 +165,11 @@ async function main() {
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
 
   const reference = loadReference(args.ref, character);
-  const prompt = buildScenePrompt(scene);
+  const prompt = buildScenePrompt(
+    scene,
+    theme?.palette?.paper,
+    character?.description,
+  );
   const size = args.size ?? "1280x720";
   const seed = args.seed !== undefined ? Number(args.seed) : undefined;
   console.log(`[anime] ${scene.slice(0, 28)}… → ${path.relative(ROOT_DIR, outPath)}`);

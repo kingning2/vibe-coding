@@ -6,7 +6,7 @@
 
 | style id | 风格名 | 定义文件 | 适用与口吻要点 |
 | :--- | :--- | :--- | :--- |
-| `viral-breakdown` | 爆款拆解·四步法（悬念互动版） | `viral-breakdown.md` | 反诈 / 黑灰产 / 套路揭秘 / 工作流拆解；约 6 分钟；第一人称调查者 + 第二人称互动代入；四层 + 四步法 + 每步悬念提问 + 评论区互动 + 自查清单。验收样例：`../../examples/viral-breakdown-sample.md`（历史样例）；定稿见 `accounts/anti-fraud/episodes/ep-01/script.md` |
+| `viral-breakdown` | 爆款拆解·四步法（悬念互动版） | `viral-breakdown.md` | 反诈 / 黑灰产 / 套路揭秘 / 工作流拆解；篇幅按单期需求确定；第一人称调查者 + 第二人称互动代入；四层 + 四步法 + 每步悬念提问 + 评论区互动 + 自查清单。验收样例：`../../examples/viral-breakdown-sample.md`（历史样例）；定稿见 `accounts/anti-fraud/episodes/ep-01/script.md` |
 
 > 新增风格后必须在本表登记一行，风格才会进入选择门。
 

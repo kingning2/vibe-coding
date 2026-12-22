@@ -105,7 +105,7 @@ function parsePublish(md) {
 }
 
 function parseChecklist(md) {
-  const head = /^##\s*附：防骗自查清单.*$/m.exec(md);
+  const head = /^##\s*附：.*自查清单.*$/m.exec(md);
   if (!head) return [];
   let rest = md.slice(head.index + head[0].length);
   const nextH2 = rest.search(/^##\s+/m);

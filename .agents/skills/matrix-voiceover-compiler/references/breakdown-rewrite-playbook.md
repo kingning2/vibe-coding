@@ -65,7 +65,7 @@
 - [ ] 钩子 5 秒完播：首句为轻量钩子，钩子/筹备层无具体人物、第三人称与「正片开始」；筹备层首句不重复钩子卖点
 - [ ] 悬念与互动：每步至少 1 个悬念提问或选择题、≥3 处互动反问；收尾有评论区提问、转发、收藏
 - [ ] 人称统一：故事第三人称「他」、人物随出场交代身份；「你」只用于互动与提醒；转场句只在筹备层之后出现一次
-- [ ] 目标时长约 6 分钟（5.5–6.5 分钟，有效口播约 1500–1700 字），四步篇幅均衡
+- [ ] 按本期明确要求确定篇幅，未指定则按内容自然展开，四步各有作用，详略由内容决定
 - [ ] 内部结构术语（钩子/悬念/筹备/干货/收尾等）未出现在屏上文案或对外标题
 - [ ] `script.md` 文末含「平台发布文案（不朗读 · 不进入配音与时间轴）」：按账号平台清单（至少 抖音 / 小红书 / 视频号）逐平台给出「标题 / 正文 / 标签」三件套，并含可直接粘贴的 `### 首评（发布后置顶）`（一句引入 + 4–6 条编号清单 + 互动提问 + 固定免责声明）；正文与首评均含固定免责声明，合规、无内部术语，数字与口播一致
 - [ ] 原素材事实锚点全部保留、无杜撰数字、假设已标注
@@ -82,5 +82,5 @@
    - 先读 `accounts/<slug>/AGENTS.md` 与该目录现有文件；`episodes/<episode-id>/` 不存在则创建。
    - 只写 `accounts/<slug>/episodes/<episode-id>/script.md`，内容为已确认的完整脚本（含文末「附：防骗自查清单」与「附：平台发布文案（不朗读）」区块：按账号平台清单逐平台给出标题 / 正文 / 标签，并附可直接粘贴的「首评（发布后置顶）」）；不覆盖已存在的 `script.md`（除非用户明确同意覆盖），不顺手编造 `manifest.json` 或 `assets/`。
    - 素材/配音就绪后，再按该期 `visual-script.json → manifest.json` 拆分时间轴；缺失素材按仓库根 `AGENTS.md` 阻断并询问，不得占位渲染。
-   - **改稿闭环**：`script.md` 是唯一文案源；后续任何文案修改先改 `script.md` 并经用户确认，再同步 `visual-script.json` 对应 shots（narration 拼接逐字一致）；TTS 按镜头文本 hash 缓存于 `accounts/<slug>/episodes/<episode-id>/cache/`，只重生成改动镜头；画面素材优先复用已有，确实没有再生成（见 `matrix-page-script-compiler/references/v12-production-runbook.md`）。
+   - **改稿闭环**：`script.md` 是唯一文案源；后续任何文案修改先改 `script.md` 并经用户确认，再同步 `visual-script.json` 对应 shots（narration 拼接逐字一致）；TTS 按镜头文本 hash 缓存于 `accounts/<slug>/episodes/<episode-id>/cache/`，只重生成改动镜头；画面素材优先复用已有，确实没有再生成（见 `accounts/anti-fraud/skills/matrix-page-script-compiler/references/v12-production-runbook.md`）。
 4. **用户否定或要改**：按反馈修改脚本，再次询问确认；确认前不落盘。

@@ -112,6 +112,72 @@ function main() {
     shotsByPage.get(shot.pageId).push(shot);
   }
 
+  // Screen-recording playback window: keep the original file untouched and let
+  // Remotion play [startSec, endSec) across the shot's own duration.
+  const compileVideoClip = (shot) => {
+    const clip = shot.videoClip;
+    if (!clip) return null;
+    if (clip.camera && !clip.camera.from) {
+      throw new Error(`shot ${shot.id}.videoClip.camera 需要 from（{x,y,zoom}）`);
+    }
+    requireAsset(clip.src, `shot ${shot.id}.videoClip.src`);
+    const shotSeconds = shot.time.endSec - shot.time.startSec;
+    const windowSeconds = clip.endSec - clip.startSec;
+    if (!(shotSeconds > 0)) {
+      throw new Error(`shot ${shot.id}: time.endSec 必须大于 time.startSec`);
+    }
+    if (!(windowSeconds > 0)) {
+      throw new Error(`shot ${shot.id}.videoClip: endSec 必须大于 startSec`);
+    }
+    const rate = windowSeconds / shotSeconds;
+    if (rate < 0.5 || rate > 2) {
+      console.log(
+        `[videoClip] ${shot.id}: 源区间 ${clip.startSec}–${clip.endSec}s (${windowSeconds.toFixed(2)}s) 适配 ${shotSeconds.toFixed(2)}s 镜头，playbackRate=${rate.toFixed(2)}（建议 0.5–2.0）`,
+      );
+    }
+    return {
+      src: clip.src,
+      startSec: clip.startSec,
+      endSec: clip.endSec,
+      ...(clip.camera
+        ? {
+            camera: {
+              from: clip.camera.from,
+              ...(clip.camera.to ? { to: clip.camera.to } : {}),
+            },
+          }
+        : {}),
+      ...(clip.muted === true ? { muted: true } : {}),
+    };
+  };
+
+  // Baked effect overlay (HyperFrames clip): plays 1× over the shot, no time-fitting.
+  const compileOverlay = (shot) => {
+    const fx = shot.overlay;
+    if (!fx) return null;
+    requireAsset(fx.src, `shot ${shot.id}.overlay.src`);
+    if (!(fx.durationSec > 0)) {
+      throw new Error(`shot ${shot.id}.overlay.durationSec 必须大于 0`);
+    }
+    const inSec = fx.inSec ?? 0;
+    if (!(fx.durationSec > inSec)) {
+      throw new Error(`shot ${shot.id}.overlay: durationSec 必须大于 inSec`);
+    }
+    if (fx.opacity !== undefined && (fx.opacity < 0 || fx.opacity > 1)) {
+      throw new Error(`shot ${shot.id}.overlay.opacity 必须在 0–1`);
+    }
+    return {
+      src: fx.src,
+      durationSec: fx.durationSec,
+      ...(fx.atSec ? { atSec: fx.atSec } : {}),
+      ...(inSec ? { inSec } : {}),
+      ...(fx.opacity !== undefined ? { opacity: fx.opacity } : {}),
+      ...(fx.blendMode && fx.blendMode !== "normal"
+        ? { blendMode: fx.blendMode }
+        : {}),
+    };
+  };
+
   const pages = (visual.pages ?? []).map((page) => {
     const shots = shotsByPage.get(page.id) ?? [];
     if (shots.length === 0) {
@@ -129,6 +195,8 @@ function main() {
         const character = shot.character ?? {};
         const hasVisual = requireAsset(shot.visualAsset, `shot ${shot.id}.visualAsset`);
         const hasPose = requireAsset(character.poseAsset, `shot ${shot.id}.characterAsset`);
+        const videoClip = compileVideoClip(shot);
+        const overlay = compileOverlay(shot);
         return {
           id: shot.id,
           layer: shot.layer,
@@ -143,6 +211,8 @@ function main() {
           ...(hasPose ? { characterAsset: character.poseAsset } : {}),
           visual: shot.visual ?? "",
           ...(hasVisual ? { visualAsset: shot.visualAsset } : {}),
+          ...(videoClip ? { videoClip } : {}),
+          ...(overlay ? { overlay } : {}),
           ...(Array.isArray(shot.sfx) && shot.sfx.length ? { sfx: shot.sfx } : {}),
         };
       }),

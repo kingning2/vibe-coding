@@ -114,7 +114,7 @@
 
 ### 2.1 场景组件（`component` / manifest `scene`）
 
-合法 10 个值：`hook-card / auto-fit-title / feature-list / timeline-steps / stat-card / end-card / media-card / talk-stage / anime-panel / info-board`。本账号实际用 **双模式**：
+合法 11 个值：`hook-card / auto-fit-title / feature-list / timeline-steps / stat-card / end-card / media-card / talk-stage / anime-panel / info-board / screen-recording`。本账号实际用 **双模式**（出现真实录屏时另加 `screen-recording`）：
 
 - **`anime-panel`（奶油米白纸底大画框动漫演绎）**
   - `visualAsset` 必填：1280×720 动漫插画（人物与场景画在同一张图里）。
@@ -136,6 +136,14 @@
     - `window` / `window-right`: `visualAsset`（静态动漫插画）+ `headline` + `points[]`（可加 `itemTimingsSec`）
     - `device`: `visualAsset`（16:9 宽屏图）+ 可选 `kicker/headline/subtitle`；3D 笔记本官方动画（开盖→旋转→推近），**屏幕宽高比固定 16:9**，屏幕图按 cover 裁切不拉伸。
     - `map-flight` / `map-markers`: `mapFlight { from, to?, via?:[{coord,label?}], fromLabel?, toLabel?, markers?:[[lng,lat]] }` + `headline`（离线 SVG 世界地图，不联网）
+- **`screen-recording`（真实录屏 / 界面实录，可数字推拉）**
+  - 必填 `videoClip { src, startSec, endSec, camera?: { from: {x,y,zoom}, to?: {x,y,zoom} }, muted? }`；`src` 是期目录内真实存在的视频相对路径，`startSec / endSec` 是源视频播放区间；同一文件可被多镜复用，**不做物理切割**。
+  - 播放时 `playbackRate = (endSec - startSec) ÷ 镜头秒数` 自动把源区间适配到镜头时长（配音重算时间轴后区间内容不变；建议 0.5–2.0，超出时 compile 打印提示）；`camera.from → to` 为帧驱动数字推拉（`x/y` 为 0–1 归一化焦点、`zoom ≥ 1`，超出源画面的部分自动夹回），省略 `to` 即固定构图，省略 `camera` 为原画幅。
+  - 无角落角色 / 徽章；字幕走无底白字（同 `info-board`）；非末镜重叠帧定格末帧。需要静帧起播时，把从同一视频抽出的 16:9 静帧放进 `visualAsset`（如 `info-board/device` 转场），下一镜 `screen-recording` 的 `startSec` 与该静帧同帧即无缝。
+- **可选镜头叠层 `overlay`（HyperFrames 烘焙动效，试点能力）**
+  - 任一 scene 的 shot 都可加 `overlay { src, atSec?, inSec?, durationSec, opacity?, blendMode? }`：`src` 为 `assets/fx/*.webm` 等烘焙好的效果片（带 alpha 的 VP9 WebM），`atSec` 为镜头内延迟秒（默认 0），`inSec` 为叠层片内入点，`durationSec` 为叠层片总长（播完即卸载）。叠层**不拉伸、不变速**（`playbackRate=1`，只播到镜头末尾或片尾为止），与 `videoClip` 的自动适配相反。
+  - 已烘焙 / 已验证的 HyperFrames 叠层统一登记在 `SCENE-MAP.md` §2.1（FX01 暖色漏光、FX02 左图飘雪，含源工程、规格、使用镜头与参数），新烘焙的先查表复用、再回填。烘焙源工程放 `src/hyperframes/<name>/`（HyperFrames HTML + GSAP，目录组件 Apache-2.0，如 `organic-light-leak`），渲染：`npx -y hyperframes@0.10.60 render src/hyperframes/<name> --format webm --fps 30 --quality high -o accounts/<slug>/episodes/<id>/assets/fx/<file>.webm`；产物仍须真实存在于期目录（compile 校验存在性，sync 暂存到 `resolved.videoSrcs["<shotId>:overlay"]`）。
+  - 渲染层 `primitives/fx-overlay.tsx`：`OffthreadVideo` 必须带 `transparent` 才保留 alpha（否则透明区按黑底合成、正常混合会发黑/屏幕混合过曝），`trimBefore / durationInFrames` 定位；放在 `SectionEntrance` 之外、字幕/标题/徽章之下；`blendMode` 对应 CSS `mix-blend-mode`（发光 / 漏光类用 `screen`，普通覆盖用 `normal`）。仅用于**不跟口播节拍的镜头氛围 / 光效**；需要卡口播拍点的动效仍用帧驱动 Remotion 原语。
 - 屏上文案规则：短、通俗、清楚；**列表/卡片只写关键词，不复述字幕整句**；编号条目要与口播同步逐条点亮（`itemTimingsSec`）。**严禁内部结构术语上屏**（钩子 / 悬念 / 筹备 / 干货 / 收尾 / 转折 / 分镜等只留在制作文档）。`anime-panel/editorial` 的 `headline` 控制在约 11 个全角等效字符内（数字/空格按实测宽度折算），避免折行出孤字；`strip` 标题单行不换行；`quote` 单行约 20 字内。
 
 ### 2.2 镜头拆分经验（v12）
@@ -150,14 +158,16 @@
 - 字幕只展示文本，**全部去掉标点**；`narration` 保留原文标点。
 - 每条 ≤ 20 字（主题 `captions.maxCharsPerLine=18, maxLines=2`，实测 20 字内安全）；一个镜头 1–3 条；数字与单位不拆开。
 
-## 3. 第三步：素材生成（`assets/`）
+## 3. 第三步：素材（用户提供 / 复用优先）
+
+**素材来源规则**：图片素材（插画 / 截图 / 照片 / 封面）与真实录屏由用户提供。分镜定稿前就在 `visual-script.json` 写清待录制 / 待提供的清单：`assetSummary.assets[]`（`status:"planned"`，写 id、名称、用途 role、尺寸、画面内容 scene、composition、shotIds、proposedOutput）、`recordingPlan`（画幅 1920×1080 / 30fps、静音、隐私脱敏要求、每种用途的起止秒与画面动作）及镜头级 `recordingCue { id, usage, required, status:"planned" }`、`visualAssetStatus:"planned"`，并在 `script.md` 批注块写素材需求摘要。用户录制 / 提供后把文件放进期目录、状态改 `"ready"` 并填路径；未就绪时 `compile-visual-script.mjs` 报 PENDING_ASSETS / BLOCK。**不得**用占位图、假图代替，也不得擅自生成；仅当用户明确要求 AI 生成某张图时，才用下列脚本并在 `assetSummary` 登记来源。已有素材（未改镜头沿用、能匹配就复用）不重复生成。
 
 固定主角：`accounts/<slug>/fixed-assets/hero-anime.png`（动漫版），由 `generate-anime-scene.mjs` 自动作参考图，不单独粘贴角色层。
 
-1. **动漫演绎插画（anime-panel 用）**：`1280x720` PNG，用
+1. **动漫演绎插画（仅用户明确要求 AI 生成时；anime-panel 用）**：`1280x720` PNG，用
    `node scripts/generate-anime-scene.mjs --slug anti-fraud --scene "<场景+主角动作+表情>" --out accounts/anti-fraud/episodes/<ep>/assets/anime/<name>.png [--seed 42]`
    - 脚本内置：日系动漫 Q 版角色插画、绘本水彩感、奶油米白纸底、自动带固定主角参考图。提示词不要写文字/水印，动作表情要具体（如“低头看放大镜”“摊手无奈”）。
-2. **场景 / 证据 / 道具静态图（info-board window 或 device 用）**：用 `scripts/generate-image.mjs`：
+2. **场景 / 证据 / 道具静态图（仅用户明确要求 AI 生成时；info-board window 或 device 用）**：用 `scripts/generate-image.mjs`：
    `node scripts/generate-image.mjs --prompt "<日系动漫风格插画，赛璐璐平涂上色，粗黑线条描边，纯2D动漫画面，绝不是写实照片不是3D渲染，无人物、无文字、无字母、无数字、无水印；<场景描述>>" --out accounts/anti-fraud/episodes/<ep>/assets/<name>.png --size 1024x1024`
    - **场景/实物只做单张静态图，不做 GIF**。画风必须动漫化，不要写实。
    - `device` 转场及紧随其后的 `anime-panel/full` 如需 16:9：把选定区域裁成 1024×576（或等比）宽图，两镜共用同一文件，保证屏幕与转场后画面一致。
@@ -217,11 +227,14 @@ node scripts/generate-voiceover-doubao.mjs anti-fraud ep-02 --warm-cache
 - 硬约束：Remotion 纯帧驱动（`useCurrentFrame/interpolate clamp/spring/Sequence`），禁止 CSS transition/animation、timers、无种子随机；组件不硬编码文案/时间/路径；RemotionUI 组件只能 `npx remotion-ui add` 后用本地路径导入。
 - `src/remotion/scenes/episode/index.tsx`：
   - `buildRenderSegments(manifest)` 展开 `sections[].shots[]`；每个 shot 一个 `<Sequence>`，非末镜尾部延长 `overlapFrames = max(maxTransitionFrames, 0.45s)` 让上一镜在下一镜淡入时保留残影（交叉溶解不硬切）。
-  - `SectionEntrance` 用 `theme.motion.defaultTransition`（anti-fraud=`mixed`）多种过渡轮播。
+  - `SectionEntrance` 用 `theme.motion.defaultTransition`（两账号均 `mixed`）多种过渡轮播；**规则：页面切换禁止硬切**——schema 限定 `mixed` / `fade` / `slide-up`（拒绝 `cut`），`maxTransitionFrames ≥ 8`，渲染层 `resolveSceneTransition` 把未知值回落 `mixed`；第一镜同样走过渡，由封面在第 0 帧后 `max(8 帧, 0.4s)` 淡出揭示（旧写法「第 0 帧封面、0.04s 直接进正片」已废止）。
   - `anime-panel`：无角落角色层/徽章，有 Ken Burns、AnimatedNoiseGrain、TvScreenOverlay、CaptionEmojiBeat、paper 圆角画框、图片 `object-fit: cover`。
   - `info-board`：DynamicGrid + LightRays(chapter/stat/quote) + 全局 TvScreenOverlay；`CharacterBadge` 左下 186u 圆头像 + 4 条随说话伸缩的强调色放射线；底部字幕无底条白字阴影；`DeviceMockup3D` 传 `durationFrames`（该镜时长）和 `screenAspect={16/9}`，屏幕贴图 cover 裁切。
-  - 字幕：`anime-panel` 黑色圆角底条白字；`info-board` 无底白字阴影；均高亮关键词。
-  - 音频：voiceover vol 1.0（已 -16 LUFS）、bgm 0.24、sfx 按 `SFX_GAIN`；`frame===0` 封面覆盖层 zIndex 100。
+  - 字幕：`anime-panel` 黑色圆角底条白字；`info-board` / `screen-recording` 无底白字阴影；均高亮关键词。
+  - `screen-recording`：`OffthreadVideo` + `trimBefore` / `durationInFrames` / `playbackRate` 播放 `videoClip` 区间（源文件不切开），`camera.from → to` 帧驱动数字推拉，重叠帧 `<Freeze>` 定格末帧；无角落角色 / 徽章；`resolved.videoSrcs[shotId]` 由 `sync-manifests.mjs` 把 `videoClip.src` 暂存到 `public/`。
+  - 镜头叠层 `overlay`：`Episode` 在每个 shot 的 `<Sequence>` 内、`SectionEntrance` 之后渲染 `<Sequence from={atSec×fps}><FxOverlay/></Sequence>`（`OffthreadVideo transparent`，`mixBlendMode` + `opacity`），时长 = `min(durationSec − inSec, 镜头余量)`，帧来自 `resolved.videoSrcs["<shotId>:overlay"]`。
+  - 音频：voiceover vol 1.0（已 -16 LUFS）、bgm 0.24、sfx 按 `SFX_GAIN`；封面覆盖层 zIndex 100，第 0 帧不透明，`frame < max(8, 0.4s×fps)` 内帧驱动淡出。
+- **动效检索顺序（按序）**：① `.agents/skills/hyperframes-registry/`（`npx -y hyperframes@0.10.60 catalog --query "<English>" --json`；命中后在 `src/hyperframes/<name>/` 烘焙透明叠层 `overlay` 或移植参数）→ ② RemotionUI 市场（`npx remotion-ui search/view/add`）→ ③ 两者都没有才手写帧驱动原语 / 定制场景；检索词与结论记入 `registryReview`。
 - 已安装并接入的 RemotionUI 组件：`light-rays`、`dynamic-grid`、`animated-noise-grain`、`caption-emoji-beat`、`animated-bar-chart`、`metric-ticker`、`countdown-timer`、`device-mockup-3d`；离线 SVG 地图 `info-board/offline-map.tsx` + `src/remotion/data/world-110m.json`（不用 maplibre）。
 - **新增动画必须同步登记**：每次加新场景/变体/转场/全局叠加动画/组件原语，必须同时更新 `SCENE-MAP.md`（选型表 + 全局动效登记表）与本手册；SCENE-MAP 是动画总清单，未登记不得写进 manifest。
 
@@ -230,6 +243,7 @@ node scripts/generate-voiceover-doubao.mjs anti-fraud ep-02 --warm-cache
 1. `compile-visual-script.mjs --check` 无 missing；`build-episode.mjs` 输出 `PASS`；`sync` 输出 `OK` 无 `BLOCK`；`tsc --noEmit` 通过。
 2. `ffprobe out/final.mp4`：1920x1080 / 30fps / 有音频（aac）；时长合理（约 6 分钟，5.5–6.5 分钟）。
 3. 文案校验：`shots[].narration` 拼接逐字等于 `script.md` 口播正文；钩子首句为轻量钩子，钩子/筹备层无具体人物、第三人称与「正片开始」；「正片开始」只在 `device` 镜出现一次；每步有悬念提问/互动；所有字幕无标点、每条 ≤20 字、`emphasis` 为子串；全量扫描 `screenText` 确认无「钩子 / 悬念 / 筹备 / 干货 / 收尾」等内部术语；`script.md` 文末含各平台发布文案（标题 / 正文 / 标签齐全，正文带固定免责声明，合规且无内部术语）与可直接粘贴的「首评（发布后置顶）」（一句引入 + 4–6 条编号清单 + 互动提问 + 固定免责声明）。
-4. 抽帧检查（`ffmpeg -ss`）：**第 0 帧=封面**、0.04s 已进入开场正片、开场动漫页、3D 电脑转场屏幕与紧接着的全屏画面一致、中段信息屏、结尾页。
+4. 抽帧检查（`ffmpeg -ss`）：**第 0 帧=封面**、约 0.4s 后封面淡出露出开场正片（期间是渐变不是硬切）、开场动漫页、3D 电脑转场屏幕与紧接着的全屏画面一致、中段信息屏、结尾页；另在任意 2–3 处镜切点前后各抽 1 帧（切点 ±3 帧）确认是交叉溶解残影，**发现硬切即返工**。
 5. 音量：`ffmpeg -af volumedetect` 成片均值约 -20 dB 左右、峰值 < -2 dB。
 6. 交付：`out/final.mp4`、`out/cover.png`；报告时长/帧数/大小、配音音色、关键改动；`cp assets/cover.png out/cover.png`。
+7. 踩坑记录：把本次新踩的坑（现象 / 原因 / 解决 / 防再踩）追加到根 `PITFALLS.md`（通用工具链）或 `accounts/<slug>/PITFALLS.md`（账号专属）；开工前先读这两个文件。

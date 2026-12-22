@@ -16,6 +16,7 @@ export type AnimePanelProps = {
   motionVariant?: number;
   paperColor?: string;
   inkColor?: string;
+  accentColor?: string;
   emojis?: {
     emoji: string;
     x: number;
@@ -34,6 +35,21 @@ const CLAMP = {
 const MONO = 'Consolas, "Courier New", monospace';
 const FONT = '"Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif';
 
+function mixHex(a: string, b: string, t: number): string {
+  const parse = (hex: string) => {
+    const h = hex.replace("#", "");
+    const full = h.length === 3 ? h.split("").map((c) => c + c).join("") : h;
+    return [0, 2, 4].map((i) => parseInt(full.slice(i, i + 2), 16));
+  };
+  const [r1, g1, b1] = parse(a);
+  const [r2, g2, b2] = parse(b);
+  const channel = (x: number, y: number) =>
+    Math.round(x * t + y * (1 - t))
+      .toString(16)
+      .padStart(2, "0");
+  return `#${channel(r1, r2)}${channel(g1, g2)}${channel(b1, b2)}`;
+}
+
 /**
  * Cream-paper anime story page. Three compositions share the same assets:
  * - full: big rounded illustration frame across the page (code top-right)
@@ -50,12 +66,15 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
   motionVariant = 0,
   paperColor = "#F3F1E8",
   inkColor = "#2B2A26",
+  accentColor = "#F5A524",
   emojis,
 }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const u = width / 1920;
   const mode = ((motionVariant % 4) + 4) % 4;
+  const kickerColor = mixHex(accentColor, inkColor, 0.62);
+  const subtitleColor = mixHex(inkColor, paperColor, 0.72);
 
   const enter = spring({
     frame,
@@ -148,7 +167,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
         overflow: "hidden",
         border: `${Math.max(2, Math.round(4 * u))}px solid ${inkColor}`,
         background: paperColor,
-        boxShadow: `0 ${Math.round(12 * u)}px ${Math.round(32 * u)}px rgba(43,42,38,0.18), inset 0 0 0 ${Math.round(6 * u)}px rgba(255,255,255,0.22), inset 0 0 ${Math.round(48 * u)}px rgba(43,42,38,0.22)`,
+        boxShadow: `0 ${Math.round(12 * u)}px ${Math.round(32 * u)}px ${inkColor}2E, inset 0 0 0 ${Math.round(6 * u)}px rgba(255,255,255,0.22), inset 0 0 ${Math.round(48 * u)}px ${inkColor}38`,
         opacity: enterOpacity,
         ...style,
       }}
@@ -161,7 +180,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
   const kickerEl = kicker ? (
     <div
       style={{
-        color: "#A66A0A",
+        color: kickerColor,
         fontFamily: MONO,
         fontSize: Math.round(24 * u),
         fontWeight: 700,
@@ -178,7 +197,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
     const imageH = Math.min(contentHeight, Math.round(imageW / (16 / 9)));
     return (
       <div style={{ width, height, position: "relative", overflow: "hidden", background: paperColor, fontFamily: FONT }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 75% 70% at 40% 45%, rgba(255,255,255,0.5), rgba(243,241,232,0) 70%)" }} />
+        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 75% 70% at 40% 45%, rgba(255,255,255,0.5), rgba(255,255,255,0) 70%)" }} />
         {codeEl}
         {frameBox({
           position: "absolute",
@@ -206,7 +225,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
               width: Math.round(72 * u),
               height: Math.round(8 * u),
               borderRadius: Math.round(5 * u),
-              background: "#F5A524",
+              background: accentColor,
               marginBottom: Math.round(26 * u),
             }}
           />
@@ -224,7 +243,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
           {subtitle ? (
             <div
               style={{
-                color: "#6B665B",
+                color: subtitleColor,
                 fontSize: Math.round(28 * u),
                 lineHeight: 1.45,
                 marginTop: Math.round(22 * u),
@@ -247,7 +266,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
     const imageLeft = Math.round((width - imageW) / 2);
     return (
       <div style={{ width, height, position: "relative", overflow: "hidden", background: paperColor, fontFamily: FONT }}>
-        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 80% 70% at 50% 45%, rgba(255,255,255,0.5), rgba(243,241,232,0) 70%)" }} />
+        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 80% 70% at 50% 45%, rgba(255,255,255,0.5), rgba(255,255,255,0) 70%)" }} />
         {codeEl}
         <div
           style={{
@@ -294,7 +313,7 @@ export const AnimePanel: React.FC<AnimePanelProps> = ({
   // full (default)
   return (
     <div style={{ width, height, position: "relative", overflow: "hidden", background: paperColor, fontFamily: FONT }}>
-      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 80% 70% at 50% 40%, rgba(255,255,255,0.5), rgba(243,241,232,0) 70%)" }} />
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 80% 70% at 50% 40%, rgba(255,255,255,0.5), rgba(255,255,255,0) 70%)" }} />
       {codeEl}
       {frameBox({
         position: "absolute",

@@ -201,7 +201,7 @@ function firstSentence(text) {
   return m ? m[0].trim() : firstParagraph;
 }
 
-function loadAccountConfig(slug, rootDir = ROOT_DIR) {
+function loadAccountConfig(slug, episodeId, scriptText, rootDir = ROOT_DIR) {
   const agentsPath = path.join(rootDir, "accounts", slug, "AGENTS.md");
   const md = fs.existsSync(agentsPath) ? readText(agentsPath) : "";
   const row = (label) => {
@@ -217,17 +217,36 @@ function loadAccountConfig(slug, rootDir = ROOT_DIR) {
         .map((item) => item.trim())
         .filter(Boolean)
     : [...DEFAULT_PLATFORMS];
+  // This account has two step tables. Select the requested one before parsing.
+  const mode = slug === "ai-video-tutorial"
+    ? scriptText.match(/^> 写作模式：(成长开篇|成长记录|作品拆解)\s*$/m)?.[1]
+    : null;
+  const launch = episodeId === "ep-01" && mode === "成长开篇";
+  const growth = launch || mode === "成长记录";
+  const stepsMarkdown = mode === "作品拆解" ? md.split(/^### 3\.8 /m)[0] : md;
   const stepTerms = {};
-  for (const m of md.matchAll(
+  for (const m of stepsMarkdown.matchAll(
     /^\|\s*(第[一二三四]步)\s*\|\s*([^|]+?)\s*\|/gm,
   )) {
     stepTerms[m[1]] = m[2].trim();
   }
   const disclaimerMatch = md.match(/固定免责声明[^\n]*?`([^`]+)`/);
+  const transitionMatch = md.match(/固定转场句[^\n]*?`([^`]+)`/);
+  const checklistMatch = md.match(/`(##\s*附：[^`]*自查清单)`/);
   return {
     agentsPath,
+    launch,
+    growth,
+    wordRange: md.match(/有效口播约\s*(\d+)\s*[–—-]\s*(\d+)\s*字/)?.slice(1).map(Number),
     platforms,
     stepTerms,
+    typeName: row("类型") || "反诈 / 黑灰产揭露",
+    transitionLine: transitionMatch
+      ? transitionMatch[1].trim()
+      : TRANSITION_LINE,
+    checklistHeading: checklistMatch
+      ? checklistMatch[1].trim()
+      : "## 附：防骗自查清单",
     disclaimer: disclaimerMatch
       ? disclaimerMatch[1].trim()
       : DEFAULT_DISCLAIMER,
@@ -473,13 +492,14 @@ function analyzeScript(text, account, options = {}) {
   const stepCounts = parsed.steps.map((step) => effectiveCount(step.text));
   const totalEffective = Object.values(layerCounts).reduce((a, b) => a + b, 0);
   const estimatedMinutes = (totalEffective / 1600) * 6;
-  const countDetail = `有效口播 ${totalEffective} 字（估算约 ${estimatedMinutes.toFixed(1)} 分钟；分步 ${stepCounts.join("/")}）；目标 1500–1700 字 / 5.5–6.5 分钟`;
-  if (totalEffective >= 1500 && totalEffective <= 1700) {
-    pass("word-count", "体量字数", countDetail);
-  } else if (totalEffective >= 1350 && totalEffective <= 1880) {
-    warn("word-count", "体量字数", countDetail);
+  const countDetail = `有效口播 ${totalEffective} 字（估算约 ${estimatedMinutes.toFixed(1)} 分钟；分步 ${stepCounts.join("/")}）`;
+  if (!account.wordRange) {
+    info("word-count", "篇幅参考", countDetail);
   } else {
-    block("word-count", "体量字数", countDetail);
+    const [low, high] = account.wordRange;
+    const check = totalEffective >= low && totalEffective <= high ? pass
+      : totalEffective >= low * 0.9 && totalEffective <= high * 1.1 ? warn : block;
+    check("word-count", "账号指定字数", `${countDetail}；目标 ${low}–${high} 字`);
   }
 
   // 4. 钩子层
@@ -535,13 +555,16 @@ function analyzeScript(text, account, options = {}) {
   }
   if (parsed.setupSection) {
     const setupText = parsed.layers.setup;
-    if (/四步|4\s*步/.test(setupText)) {
+    if (account.launch) {
+      const question = /[？?]/.test(setupText) && /自媒体|副业|账号/.test(setupText);
+      (question ? pass : warn)("setup-map", "首期选题", question ? "提出起号问题" : "缺少起号问题");
+    } else if (/四步|4\s*步/.test(setupText)) {
       pass("setup-map", "筹备层四步地图", "含「四步」流程预告");
     } else {
       warn("setup-map", "筹备层四步地图", "筹备层未见「四步」流程预告");
     }
     const setupFirst = firstSentence(setupText);
-    if (/门槛|只剩|只要|只要求|只需/.test(setupFirst)) {
+    if (/门槛|只剩|只要|只要求|只需/.test(setupFirst) || (account.launch && /下班/.test(setupFirst))) {
       pass("setup-threshold", "筹备层首句给门槛", `「${setupFirst}」`);
     } else {
       warn("setup-threshold", "筹备层首句给门槛", `首句未直接给门槛：「${setupFirst}」`);
@@ -564,7 +587,8 @@ function analyzeScript(text, account, options = {}) {
   // 6. 「正片开始」唯一转场
   const normalizedNarration = stripWs(parsed.narration);
   const transitionCount = (normalizedNarration.match(/正片开始/g) || []).length;
-  const expectedTransition = stripWs(TRANSITION_LINE);
+  const transitionLine = account.transitionLine || TRANSITION_LINE;
+  const expectedTransition = stripWs(transitionLine);
   const hasExactTransition = normalizedNarration.includes(expectedTransition);
   const step1First = parsed.steps[0] ? firstSentence(parsed.steps[0].text) : "";
   const step1FirstNormalized = stripWs(step1First);
@@ -575,7 +599,7 @@ function analyzeScript(text, account, options = {}) {
   ) {
     const reasons = [];
     if (transitionCount !== 1) reasons.push(`「正片开始」出现 ${transitionCount} 次（应为 1 次）`);
-    if (!hasExactTransition) reasons.push(`缺少固定转场句「${TRANSITION_LINE}」`);
+    if (!hasExactTransition) reasons.push(`缺少固定转场句「${transitionLine}」`);
     if (step1FirstNormalized.startsWith(expectedTransition) === false)
       reasons.push("固定转场句不是第一步首段");
     block("transition", "「正片开始」唯一转场", reasons.join("；"));
@@ -601,16 +625,17 @@ function analyzeScript(text, account, options = {}) {
   }
   if (parsed.steps.length === 4) {
     const min = Math.min(...stepCounts);
-    const max = Math.max(...stepCounts);
-    const ratio = min > 0 ? max / min : Infinity;
-    if (min < 150 || ratio > 2.2) {
-      warn("step-balance", "四步篇幅均衡", `字数 ${stepCounts.join("/")}，比例 ${ratio.toFixed(2)}`);
+    if (min === 0) {
+      block("step-balance", "正文完整性", "存在没有口播的步骤");
     } else {
-      pass("step-balance", "四步篇幅均衡", `字数 ${stepCounts.join("/")}`);
+      pass("step-balance", "正文完整性", `字数 ${stepCounts.join("/")}`);
     }
   }
   if (parsed.bodySection) {
-    if (/他/.test(parsed.layers.body)) {
+    if (account.growth) {
+      const personal = /我/.test(parsed.layers.body);
+      (personal ? pass : warn)("body-first-person", "成长记录第一人称", personal ? "正文含「我」自述" : "未见第一人称自述");
+    } else if (/他/.test(parsed.layers.body)) {
       pass("body-third-person", "故事第三人称「他」", "正文含「他」叙述");
     } else {
       warn("body-third-person", "故事第三人称「他」", "正文未见第三人称「他」");
@@ -633,8 +658,12 @@ function analyzeScript(text, account, options = {}) {
   }
 
   // 9. 自查清单
+  const checklistName = (account.checklistHeading || "## 附：防骗自查清单").replace(
+    /^##\s*附：/,
+    "",
+  );
   if (!parsed.checklistSection) {
-    block("checklist", "防骗自查清单", "缺少 `## 附：防骗自查清单`");
+    block("checklist", checklistName, `缺少 \`${account.checklistHeading || "## 附：防骗自查清单"}\``);
   } else {
     const checklistLines = parsed.checklistSection.lines;
     const items = checklistLines.filter((line) =>
@@ -647,9 +676,9 @@ function analyzeScript(text, account, options = {}) {
     if (items.length < 4 || items.length > 6) reasons.push(`条目 ${items.length} 条（应为 4–6 条）`);
     if (!hasDisclaimer) reasons.push("缺少固定免责声明");
     if (reasons.length) {
-      warn("checklist", "防骗自查清单", reasons.join("；"));
+      warn("checklist", checklistName, reasons.join("；"));
     } else {
-      pass("checklist", "防骗自查清单", `${items.length} 条 + 固定免责声明`);
+      pass("checklist", checklistName, `${items.length} 条 + 固定免责声明`);
     }
   }
 
@@ -814,17 +843,28 @@ function analyzeScript(text, account, options = {}) {
 }
 
 function buildSharedContext({ slug, account, scriptText, referenceText, referenceLabel }) {
+  const checklistHeading = account.checklistHeading || "## 附：防骗自查清单";
+  const stepTermsLine =
+    ["一", "二", "三", "四"]
+      .map((cjk) => account.stepTerms?.[`第${cjk}步`])
+      .filter(Boolean)
+      .join(" / ") || "识局 / 拆链 / 留证 / 设防";
+  const transitionLine = account.transitionLine || TRANSITION_LINE;
   const rules = [
-    "账号：反诈 / 黑灰产揭露（anti-fraud）；1920x1080 / 30fps；成片约 6 分钟（5.5–6.5 分钟，有效口播约 1500–1700 字）。",
-    "`>` 开头的引用块是制作批注，不朗读、不上屏；`## 附：防骗自查清单` 与 `## 附：平台发布文案` 不朗读但需按规则检查。",
+    `账号：${account.typeName || "反诈 / 黑灰产揭露"}（${slug}）；1920x1080 / 30fps；${account.wordRange ? "账号指定字数：" + account.wordRange.join("–") + " 字。" : "篇幅按本期明确要求确定，未指定时按内容安排，不按字数或估算时长判定合格。"}`,
+    "`>` 开头的引用块是制作批注，不朗读、不上屏；`## 附：…自查清单` 与 `## 附：平台发布文案` 不朗读但需按规则检查。",
     "",
     "【v12 悬念互动版模式硬规则】",
-    "1. 固定四层骨架，顺序不可变：钩子层 → 筹备层 → 干货层四步（识局 / 拆链 / 留证 / 设防）→ 收尾层。",
+    `1. 固定四层骨架，顺序不可变：钩子层 → 筹备层 → 干货层四步（${stepTermsLine}）→ 收尾层。`,
     "2. 钩子层（前 5 秒完播）：首句只放轻量钩子（不堆高潮数字、不出现具体人物与第三人称、不放「正片开始」）；第二拍给工具/成本反差；再用反问拉入 + 案例结果数字 + 一个「为什么」的悬念；钩子层不做转发/收藏/评论引导。",
-    "3. 筹备层：首句只给门槛，不重复钩子已说过的卖点（如「不用露脸、不找客户、不投广告」）；给四步地图 + 一个数字锚点/反问；不出现具体人物与第三人称；每层只给新信息。",
-    "4. 「正片开始」转场：筹备层全部说完后，正文第一镜固定口播「跟着我的视角，我将带你们走进这个套路，正片开始。」，全片只出现这一次。",
-    "5. 干货层：人物随出场交代身份；故事统一第三人称「他」，「你」只用于互动、反问和防骗提醒；每步至少留一个悬念提问或选择题（先让观众猜、下一段揭晓），善用「换作是你」「你猜」「这句话，你品出味道了吗？」；保留避坑点、阶段盘点与清算；四步篇幅均衡。",
-    "6. 收尾层：举一反三 + 极简记忆句 + 评论区提问 + 定向转发 + 收藏清单；`## 附：防骗自查清单` 4–6 条，不朗读；固定免责声明原文保留。",
+    account.launch
+      ? "3. 筹备层：交代下班时间的限制，提出起号难题。四步用正文结构体现，不必口头预告。"
+      : "3. 筹备层：首句只给门槛，不重复钩子已说过的卖点（如「不用露脸、不找客户、不投广告」）；给四步地图 + 一个数字锚点/反问；不出现具体人物与第三人称；每层只给新信息。",
+    `4. 「正片开始」转场：筹备层全部说完后，正文第一镜固定口播「${transitionLine}」，全片只出现这一次。`,
+    account.growth
+      ? "5. 干货层：在职程序员第一人称自述，四步各留一问。让新手带走一个具体动作，不能虚构收益或履历。"
+      : "5. 干货层：人物随出场交代身份；案例故事统一第三人称「他」，「你」只用于互动、反问和提醒；每步至少留一个悬念提问或选择题（先让观众猜、下一段揭晓），善用「换作是你」「你猜」「这句话，你品出味道了吗？」；保留避坑点、阶段盘点与清算；四步各有作用，按内容安排详略。",
+    `6. 收尾层：举一反三 + 极简记忆句 + 评论区提问 + 定向转发 + 收藏清单；\`${checklistHeading}\` 4–6 条，不朗读；固定免责声明原文保留。`,
     "7. 平台发布文案（不朗读）：抖音 / 小红书 / 视频号 / YouTube Shorts 各写「标题 / 正文 / 标签」；标题带 1 个核心数字或反常识点、不做标题党（抖音/小红书约 20 字内，视频号约 18 字内）；正文 2–4 句、末尾原样附固定免责声明；标签 3–6 个 `#话题`；另附 `### 首评（发布后置顶）`：一句引入 + 4–6 条编号清单 + 一句互动提问 + 固定免责声明。",
     "8. 合规与事实：不改事实、不编数字，保留金额/时间/人数/道具/人物身份锚点；禁用「涉诈 / 判刑 / 洗钱 / 诈骗团伙 / 稳赚 / 包过 / 保本 / 零风险 / 必爆 / 单日入千 / 一定能追回 / 加微信 / 加QQ / Telegram / 私下交易 / 规避风控」等表达；屏上文案、口播与发布文案不得出现内部结构术语（钩子 / 悬念 / 筹备 / 干货 / 收尾 / 转折 / 分镜）。",
     "9. 口播要口语化、短句、有自然标点，适合配音与字幕断句。",
@@ -960,7 +1000,7 @@ ${challengerR1}
 ${challengeBlock}
 【任务】
 1. 先简短回应审查模型的质疑（包括它第 1 轮里你不认同的建议）：合理就采纳，不合理就驳回并给一句理由。不要为了迎合而全盘接受，也不要为了坚持而拒绝好建议。
-2. 在原始 script.md 基础上做最小必要修订，产出完整「最佳文案」：保留原文 Markdown 结构（标题、四层、四步、附录防骗自查清单、平台发布文案与首评），未改动处原样保留；不得改动事实、数字、人物、金额、时间与固定免责声明。
+2. 在原始 script.md 基础上做最小必要修订，产出完整「最佳文案」：保留原文 Markdown 结构（标题、四层、四步、附录自查清单、平台发布文案与首评），未改动处原样保留；不得改动事实、数字、人物、金额、时间与固定免责声明。
 3. 再次提醒：如果某一部分已经足够好，请直接保留，不要为了改而强行修改；保住原文的锐气、网感与节奏，避免改写成四平八稳的正确废话。
 4. 把完整最佳文案放在 \`<<<SCRIPT_BEGIN>>>\` 与 \`<<<SCRIPT_END>>>\` 之间（必须是可独立保存的完整 script.md，禁止用省略号省略）。
 5. \`<<<SCRIPT_END>>>\` 之后依次输出：
@@ -1528,7 +1568,7 @@ async function main() {
     throw new Error(`找不到账号规范: accounts/${slug}/AGENTS.md`);
   }
   const scriptText = readText(scriptPath);
-  const account = loadAccountConfig(slug);
+  const account = loadAccountConfig(slug, episodeId, scriptText);
   const visualInfo = loadVisualNarration(episodeDir);
   const outDir = args.out
     ? path.resolve(ROOT_DIR, args.out)

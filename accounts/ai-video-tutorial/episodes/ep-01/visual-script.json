@@ -1,0 +1,4482 @@
+{
+  "kind": "matrix-visual-script",
+  "account": "ai-video-tutorial",
+  "episodeId": "ep-01",
+  "title": "工作两年，我越来越不敢辞职了",
+  "code": "程序员下班后 01",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "style": "v12-dual-mode+anime-panel+info-board",
+  "totalDurationSec": 187.633,
+  "timing": {
+    "basis": "estimated",
+    "note": "依据有效口播字数与停顿逐镜估算。正式配音后重算所有时间、复查列表与音效。",
+    "totalFrames": 5629
+  },
+  "pages": [
+    {
+      "id": "hook",
+      "layer": "hook",
+      "title": "同一个人，两种心情",
+      "startSec": 0.0,
+      "endSec": 34.933,
+      "narration": "AI 越好用，我越不敢辞职。我学的是计算机，干了两年程序员。刚毕业那会儿，找工作最怕看见一行字，要求两年工作经验。现在好不容易够两年了，反倒不敢轻易换工作了。上班的时候，我恨不得 AI 再聪明点，最好今天的活儿，上午就能帮我干完。下了班我又想，能不能发展得慢一点，好歹再等我挣两年工资？可我更想知道，哪天离开了这家公司，除了再找一家公司，我还能靠什么挣钱？",
+      "shotIds": [
+        "s-01",
+        "s-02",
+        "s-03",
+        "s-04",
+        "s-05",
+        "s-06",
+        "s-07"
+      ],
+      "musicDirection": "开场人声先行，薄合成器铺底。上班用轻快的键盘拍点，下班换成钟表声，最后的反问留白。"
+    },
+    {
+      "id": "setup",
+      "layer": "setup",
+      "title": "下班后，第一条拍什么",
+      "startSec": 34.933,
+      "endSec": 45.3,
+      "narration": "我能拿来试的，就下班后那点时间。趁着还有份工资，我想试试用 AI 做自媒体。可真要开个账号，第一条拍什么呢？",
+      "shotIds": [
+        "s-08",
+        "s-09",
+        "s-10"
+      ],
+      "musicDirection": "收起鼓点，台灯开关带入暖和的音色。"
+    },
+    {
+      "id": "step-1",
+      "layer": "body",
+      "title": "给自己提需求",
+      "startSec": 45.3,
+      "endSec": 66.8,
+      "narration": "跟着我的视角，我将带你们走完这套流程，正片开始。我先给自己提了个需求。做个能赚钱的账号。这话要是上班的时候听见，我肯定得追着问三句。给谁做？帮忙解决什么问题？做到什么样算交差？这回倒好，提需求的是我，接需求的也是我。",
+      "shotIds": [
+        "s-11",
+        "s-12",
+        "s-13",
+        "s-14",
+        "s-15"
+      ],
+      "musicDirection": "开盖时轻微上扬，发出审核请求时给一次轻响，回到便签再落三次短音。",
+      "stepTerm": "起点"
+    },
+    {
+      "id": "step-2",
+      "layer": "body",
+      "title": "只改一句，后面都得挪",
+      "startSec": 66.8,
+      "endSec": 93.0,
+      "narration": "给谁做？就给跟我一样，想做自媒体，又只有下班才有空的人。能帮上什么忙呢？就拿这条视频来说。假如我把第一句话改长两秒，配音得重来，字幕得跟着挪，后面的画面也得重新对。白天改完需求，晚上回来还得改自己的。可改一个地方，让剩下的跟着一起变，这活儿，交给程序干不就行了吗？",
+      "shotIds": [
+        "s-16",
+        "s-17",
+        "s-18",
+        "s-19",
+        "s-20"
+      ],
+      "musicDirection": "让三次挪动落在同一节奏。说到「自己的」后留口气，转到程序能做什么。",
+      "stepTerm": "踩坑"
+    },
+    {
+      "id": "step-3",
+      "layer": "body",
+      "title": "这条就是成品",
+      "startSec": 93.0,
+      "endSec": 126.7,
+      "narration": "我就让 AI 帮我写代码。你看，程序员的老毛病又犯了。本来只想剪一条视频，结果先给自己做了一套剪视频的工具。我把文案改好，程序就能按段生成配音，把字幕、画面和音效对上，再合成一条视频。剪完顺不顺，我还得从头看一遍。你现在看的这条视频，就是我用 AI 自动剪出来的。至于做到什么样算交差？你能刷到这条视频，我给自己提的第一个需求，就算完成了一半。",
+      "shotIds": [
+        "s-21",
+        "s-22",
+        "s-23",
+        "s-24",
+        "s-25",
+        "s-26",
+        "s-27"
+      ],
+      "musicDirection": "文件打开后进入轻律动。回看第一镜时建议伴奏让位给人声，「一半」只给单次提示。",
+      "stepTerm": "成品"
+    },
+    {
+      "id": "step-4",
+      "layer": "body",
+      "title": "第一条发了，收入还是问号",
+      "startSec": 126.7,
+      "endSec": 161.233,
+      "narration": "为什么是一半？账号有了，钱能不能挣到，我还不知道。以前学编程，是为了找份工作。现在研究怎么用 AI 写代码，是想让自己有一天不用那么依赖这份工作。所以我开了这个账号。下一期，我打算用 AI 写代码，做一棵能转起来的立体圣诞树。从第一句话怎么跟 AI 说，到最后做出来什么样，哪儿没做好，怎么改的，我都给你看。这套自动剪视频的工具，我也会单独拿一期，拆开来讲。",
+      "shotIds": [
+        "s-28",
+        "s-29",
+        "s-30",
+        "s-31",
+        "s-32",
+        "s-33",
+        "s-34"
+      ],
+      "musicDirection": "轻一点，别用收款提示音。讲纸树时让高音进来，回到人工尝试与下期约定。",
+      "stepTerm": "连载"
+    },
+    {
+      "id": "outro",
+      "layer": "outro",
+      "title": "轮到你了",
+      "startSec": 161.233,
+      "endSec": 187.633,
+      "narration": "如果你也想做自媒体，第一步卡在哪儿了？不知道拍什么，还是拍完了不会剪？评论区聊聊。置顶那三个问题可以先收藏，也转给那个跟你约好一起做账号的朋友。AI 发展得太快了，我也得动起来了。工具与流程仅为演示参考，实际效果受素材质量、平台规则与运营能力影响，不代表收益承诺。",
+      "shotIds": [
+        "s-35",
+        "s-36",
+        "s-37",
+        "s-38",
+        "s-39",
+        "s-40"
+      ],
+      "musicDirection": "减掉打击乐，留出选择时间。回车落下后只留平稳底音，免责声明完整念完。"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s-01",
+      "pageId": "hook",
+      "layer": "hook",
+      "time": {
+        "startSec": 0.0,
+        "endSec": 2.533,
+        "startFrame": 0,
+        "endFrame": 76,
+        "durationSec": 2.533
+      },
+      "narration": "AI 越好用，我越不敢辞职。",
+      "subtitles": [
+        {
+          "text": "AI越好用",
+          "emphasis": [],
+          "startSec": 0.0,
+          "endSec": 1.167
+        },
+        {
+          "text": "我越不敢辞职",
+          "emphasis": [
+            "不敢辞职"
+          ],
+          "startSec": 1.167,
+          "endSec": 2.533
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "full",
+      "screenText": {
+        "variant": "full"
+      },
+      "visual": "封面闪过即见悬在回车键上的手。保留人物迟疑的眼神，不加开场介绍或大标题。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 0.0,
+          "atFrame": 0
+        },
+        {
+          "id": "heartbeat",
+          "trigger": "手指停住",
+          "offsetSec": 1.6,
+          "atSec": 1.6,
+          "atFrame": 48
+        }
+      ],
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A01",
+      "visualAsset": "assets/anime/a01.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-02",
+      "pageId": "hook",
+      "layer": "hook",
+      "time": {
+        "startSec": 2.533,
+        "endSec": 5.7,
+        "startFrame": 76,
+        "endFrame": 171,
+        "durationSec": 3.167
+      },
+      "narration": "我学的是计算机，干了两年程序员。",
+      "subtitles": [
+        {
+          "text": "我学的是计算机",
+          "emphasis": [],
+          "startSec": 2.533,
+          "endSec": 4.133
+        },
+        {
+          "text": "干了两年程序员",
+          "emphasis": [
+            "两年"
+          ],
+          "startSec": 4.133,
+          "endSec": 5.7
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "editorial",
+      "screenText": {
+        "variant": "editorial",
+        "kicker": "我的工牌",
+        "headline": "程序员",
+        "subtitle": "工作两年"
+      },
+      "visual": "切工牌近景，右侧只留职业和年资。先让观众认人。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 2.533,
+          "atFrame": 76
+        },
+        {
+          "id": "click",
+          "trigger": "工牌落位",
+          "offsetSec": 2.033,
+          "atSec": 4.567,
+          "atFrame": 137
+        }
+      ],
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A02",
+      "visualAsset": "assets/anime/a02.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-03",
+      "pageId": "hook",
+      "layer": "hook",
+      "time": {
+        "startSec": 5.7,
+        "endSec": 11.1,
+        "startFrame": 171,
+        "endFrame": 333,
+        "durationSec": 5.4
+      },
+      "narration": "刚毕业那会儿，找工作最怕看见一行字，要求两年工作经验。",
+      "subtitles": [
+        {
+          "text": "刚毕业那会儿",
+          "emphasis": [],
+          "startSec": 5.7,
+          "endSec": 7.033
+        },
+        {
+          "text": "找工作最怕看见一行字",
+          "emphasis": [],
+          "startSec": 7.033,
+          "endSec": 9.3
+        },
+        {
+          "text": "要求两年工作经验",
+          "emphasis": [
+            "两年工作经验"
+          ],
+          "startSec": 9.3,
+          "endSec": 11.1
+        }
+      ],
+      "component": "info-board",
+      "variant": "stat",
+      "screenText": {
+        "variant": "stat",
+        "kicker": "刚毕业",
+        "headline": "工作经验",
+        "stat": {
+          "value": 2,
+          "suffix": "年",
+          "label": "那时的应聘门槛"
+        }
+      },
+      "visual": "招聘条件压成一个滚动数字。只强调年限，不展示虚构招聘页面。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 5.7,
+          "atFrame": 171
+        },
+        {
+          "id": "tick",
+          "trigger": "年限滚动",
+          "offsetSec": 0.5,
+          "atSec": 6.2,
+          "atFrame": 186
+        },
+        {
+          "id": "stamp",
+          "trigger": "读出经验要求",
+          "offsetSec": 3.6,
+          "atSec": 9.3,
+          "atFrame": 279
+        }
+      ]
+    },
+    {
+      "id": "s-04",
+      "pageId": "hook",
+      "layer": "hook",
+      "time": {
+        "startSec": 11.1,
+        "endSec": 15.567,
+        "startFrame": 333,
+        "endFrame": 467,
+        "durationSec": 4.467
+      },
+      "narration": "现在好不容易够两年了，反倒不敢轻易换工作了。",
+      "subtitles": [
+        {
+          "text": "现在好不容易够两年了",
+          "emphasis": [],
+          "startSec": 11.1,
+          "endSec": 13.333
+        },
+        {
+          "text": "反倒不敢轻易换工作了",
+          "emphasis": [
+            "不敢轻易换工作"
+          ],
+          "startSec": 13.333,
+          "endSec": 15.567
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "full",
+      "screenText": {
+        "variant": "full"
+      },
+      "visual": "从年限数字切到折角简历。手缩回去，观众先看懂迟疑，再听到原因。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 11.1,
+          "atFrame": 333
+        },
+        {
+          "id": "paper",
+          "trigger": "简历入画",
+          "offsetSec": 0.467,
+          "atSec": 11.567,
+          "atFrame": 347
+        },
+        {
+          "id": "thud",
+          "trigger": "情绪转低",
+          "offsetSec": 2.233,
+          "atSec": 13.333,
+          "atFrame": 400
+        }
+      ],
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A03",
+      "visualAsset": "assets/anime/a03.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-05",
+      "pageId": "hook",
+      "layer": "hook",
+      "time": {
+        "startSec": 15.567,
+        "endSec": 22.333,
+        "startFrame": 467,
+        "endFrame": 670,
+        "durationSec": 6.767
+      },
+      "narration": "上班的时候，我恨不得 AI 再聪明点，最好今天的活儿，上午就能帮我干完。",
+      "subtitles": [
+        {
+          "text": "上班的时候",
+          "emphasis": [],
+          "startSec": 15.567,
+          "endSec": 16.7
+        },
+        {
+          "text": "我恨不得AI再聪明点",
+          "emphasis": [],
+          "startSec": 16.7,
+          "endSec": 18.967
+        },
+        {
+          "text": "最好今天的活儿上午就能帮我干完",
+          "emphasis": [
+            "上午"
+          ],
+          "startSec": 18.967,
+          "endSec": 22.333
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "editorial",
+      "screenText": {
+        "variant": "editorial",
+        "kicker": "上班时",
+        "headline": "再快点",
+        "subtitle": "午饭前能交吗"
+      },
+      "visual": "回到开头的电脑前，左图保留手和键盘，右侧像给 AI 留了个口信。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 15.567,
+          "atFrame": 467
+        },
+        {
+          "id": "click",
+          "trigger": "轻敲键盘",
+          "offsetSec": 2.467,
+          "atSec": 18.033,
+          "atFrame": 541
+        },
+        {
+          "id": "ding",
+          "trigger": "想象提前收工",
+          "offsetSec": 4.967,
+          "atSec": 20.533,
+          "atFrame": 616
+        }
+      ],
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A01",
+      "visualAsset": "assets/anime/a01.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-06",
+      "pageId": "hook",
+      "layer": "hook",
+      "time": {
+        "startSec": 22.333,
+        "endSec": 27.933,
+        "startFrame": 670,
+        "endFrame": 838,
+        "durationSec": 5.6
+      },
+      "narration": "下了班我又想，能不能发展得慢一点，好歹再等我挣两年工资？",
+      "subtitles": [
+        {
+          "text": "下了班我又想",
+          "emphasis": [],
+          "startSec": 22.333,
+          "endSec": 23.667
+        },
+        {
+          "text": "能不能发展得慢一点",
+          "emphasis": [
+            "慢一点"
+          ],
+          "startSec": 23.667,
+          "endSec": 25.7
+        },
+        {
+          "text": "好歹再等我挣两年工资",
+          "emphasis": [],
+          "startSec": 25.7,
+          "endSec": 27.933
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "strip",
+      "screenText": {
+        "variant": "strip",
+        "kicker": "下班后",
+        "headline": "等等我"
+      },
+      "visual": "横幅上保留上一镜的「再快点」，主角和电脑都不动。 +0 秒沿用上班时的愿望；+1.33 秒从左到右划掉「再快点」；+2.7 秒随「慢一点」落下「等等我」并停到句尾。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 22.333,
+          "atFrame": 670
+        },
+        {
+          "id": "tick",
+          "trigger": "速度反差落点",
+          "offsetSec": 2.7,
+          "atSec": 25.033,
+          "atFrame": 751
+        }
+      ],
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A01",
+      "visualAsset": "assets/anime/a01.png",
+      "visualAssetStatus": "planned",
+      "animationPlan": {
+        "registry": "remotion-ui",
+        "name": "strikethrough-replace",
+        "status": "proposed",
+        "reason": "同一张工位图换一句话，让上班和下班的心情在观众眼前反过来。",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "action": "沿用上班时的愿望"
+          },
+          {
+            "offsetSec": 1.33,
+            "action": "从左到右划掉「再快点」"
+          },
+          {
+            "offsetSec": 2.7,
+            "action": "随「慢一点」落下「等等我」并停到句尾"
+          }
+        ],
+        "proposedProps": {
+          "from": "再快点",
+          "to": "等等我",
+          "textAlign": "left"
+        },
+        "integrationNote": "只作用于横幅标题，保留 A01 和下方白字字幕。划线用纸页墨色，时间从秒换算为帧。"
+      }
+    },
+    {
+      "id": "s-07",
+      "pageId": "hook",
+      "layer": "hook",
+      "time": {
+        "startSec": 27.933,
+        "endSec": 34.933,
+        "startFrame": 838,
+        "endFrame": 1048,
+        "durationSec": 7.0
+      },
+      "narration": "可我更想知道，哪天离开了这家公司，除了再找一家公司，我还能靠什么挣钱？",
+      "subtitles": [
+        {
+          "text": "可我更想知道哪天离开了这家公司",
+          "emphasis": [],
+          "startSec": 27.933,
+          "endSec": 31.333
+        },
+        {
+          "text": "除了再找一家公司",
+          "emphasis": [],
+          "startSec": 31.333,
+          "endSec": 33.133
+        },
+        {
+          "text": "我还能靠什么挣钱",
+          "emphasis": [
+            "挣钱"
+          ],
+          "startSec": 33.133,
+          "endSec": 34.933
+        }
+      ],
+      "component": "info-board",
+      "variant": "quote",
+      "screenText": {
+        "variant": "quote",
+        "headline": "工资之外呢？"
+      },
+      "visual": "把工位撤掉，深蓝底只留一个问题，末尾不弹答案。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 27.933,
+          "atFrame": 838
+        },
+        {
+          "id": "heartbeat",
+          "trigger": "工位消失后留一个低拍",
+          "offsetSec": 1.8,
+          "atSec": 29.733,
+          "atFrame": 892
+        }
+      ]
+    },
+    {
+      "id": "s-08",
+      "pageId": "setup",
+      "layer": "setup",
+      "time": {
+        "startSec": 34.933,
+        "endSec": 38.1,
+        "startFrame": 1048,
+        "endFrame": 1143,
+        "durationSec": 3.167
+      },
+      "narration": "我能拿来试的，就下班后那点时间。",
+      "subtitles": [
+        {
+          "text": "我能拿来试的",
+          "emphasis": [],
+          "startSec": 34.933,
+          "endSec": 36.3
+        },
+        {
+          "text": "就下班后那点时间",
+          "emphasis": [
+            "下班后"
+          ],
+          "startSec": 36.3,
+          "endSec": 38.1
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "full",
+      "screenText": {
+        "variant": "full"
+      },
+      "visual": "从空屏切回家中，台灯在画面中心。钥匙和背包说明刚到家。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 34.933,
+          "atFrame": 1048
+        },
+        {
+          "id": "click",
+          "trigger": "台灯开关",
+          "offsetSec": 1.6,
+          "atSec": 36.533,
+          "atFrame": 1096
+        }
+      ],
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A04",
+      "visualAsset": "assets/anime/a04.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-09",
+      "pageId": "setup",
+      "layer": "setup",
+      "time": {
+        "startSec": 38.1,
+        "endSec": 42.133,
+        "startFrame": 1143,
+        "endFrame": 1264,
+        "durationSec": 4.033
+      },
+      "narration": "趁着还有份工资，我想试试用 AI 做自媒体。",
+      "subtitles": [
+        {
+          "text": "趁着还有份工资",
+          "emphasis": [],
+          "startSec": 38.1,
+          "endSec": 39.667
+        },
+        {
+          "text": "我想试试用AI做自媒体",
+          "emphasis": [
+            "AI做自媒体"
+          ],
+          "startSec": 39.667,
+          "endSec": 42.133
+        }
+      ],
+      "component": "info-board",
+      "variant": "compare",
+      "screenText": {
+        "variant": "compare",
+        "headline": "一天里的两件事",
+        "points": [
+          {
+            "label": "白天",
+            "detail": "写代码"
+          },
+          {
+            "label": "下班后",
+            "detail": "做自己的账号"
+          }
+        ],
+        "itemTimingsSec": [
+          0.2,
+          2.0
+        ]
+      },
+      "visual": "左边是白天的本职，右边等说到「试试」才出现，呈现仍在上班的选择。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 38.1,
+          "atFrame": 1143
+        },
+        {
+          "id": "pop",
+          "trigger": "白天出现",
+          "offsetSec": 0.2,
+          "atSec": 38.3,
+          "atFrame": 1149
+        },
+        {
+          "id": "pop",
+          "trigger": "晚上出现",
+          "offsetSec": 2.0,
+          "atSec": 40.1,
+          "atFrame": 1203
+        }
+      ]
+    },
+    {
+      "id": "s-10",
+      "pageId": "setup",
+      "layer": "setup",
+      "time": {
+        "startSec": 42.133,
+        "endSec": 45.3,
+        "startFrame": 1264,
+        "endFrame": 1359,
+        "durationSec": 3.167
+      },
+      "narration": "可真要开个账号，第一条拍什么呢？",
+      "subtitles": [
+        {
+          "text": "可真要开个账号",
+          "emphasis": [],
+          "startSec": 42.133,
+          "endSec": 43.733
+        },
+        {
+          "text": "第一条拍什么呢",
+          "emphasis": [
+            "第一条"
+          ],
+          "startSec": 43.733,
+          "endSec": 45.3
+        }
+      ],
+      "component": "info-board",
+      "variant": "quote",
+      "screenText": {
+        "variant": "quote",
+        "headline": "第一条，拍什么？"
+      },
+      "visual": "问题居中，下一镜从同一深蓝背景打开电脑。不给选题答案。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 42.133,
+          "atFrame": 1264
+        },
+        {
+          "id": "tick",
+          "trigger": "第一条落字",
+          "offsetSec": 1.6,
+          "atSec": 43.733,
+          "atFrame": 1312
+        }
+      ]
+    },
+    {
+      "id": "s-11",
+      "pageId": "step-1",
+      "layer": "body",
+      "time": {
+        "startSec": 45.3,
+        "endSec": 50.067,
+        "startFrame": 1359,
+        "endFrame": 1502,
+        "durationSec": 4.767
+      },
+      "narration": "跟着我的视角，我将带你们走完这套流程，正片开始。",
+      "subtitles": [
+        {
+          "text": "跟着我的视角",
+          "emphasis": [],
+          "startSec": 45.3,
+          "endSec": 46.667
+        },
+        {
+          "text": "我将带你们走完这套流程",
+          "emphasis": [],
+          "startSec": 46.667,
+          "endSec": 49.167
+        },
+        {
+          "text": "正片开始",
+          "emphasis": [
+            "正片开始"
+          ],
+          "startSec": 49.167,
+          "endSec": 50.067
+        }
+      ],
+      "component": "info-board",
+      "variant": "device",
+      "screenText": {
+        "variant": "device"
+      },
+      "visual": "3D 笔记本开盖，屏幕展示真实 Claude Code 桌面端界面（取新录屏第 0 帧静帧：缩放的输入框，与第 12 镜首帧同帧）；说到「正片开始」镜头推近屏幕边缘。 暖色漏光只烘托开盖，贴近输入框前退净。",
+      "visualAsset": "assets/recording/claudecode-in-frame.png",
+      "visualAssetStatus": "ready",
+      "overlay": {
+        "src": "assets/fx/light-leak-warm.webm",
+        "atSec": 0.2,
+        "durationSec": 4,
+        "opacity": 0.38,
+        "blendMode": "screen"
+      },
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 45.3,
+          "atFrame": 1359
+        },
+        {
+          "id": "riser",
+          "trigger": "开盖向前",
+          "offsetSec": 0.267,
+          "atSec": 45.567,
+          "atFrame": 1367
+        },
+        {
+          "id": "click",
+          "trigger": "屏幕推近到位",
+          "offsetSec": 3.867,
+          "atSec": 49.167,
+          "atFrame": 1475
+        }
+      ],
+      "stepTerm": "起点",
+      "recordingCue": {
+        "id": "R01",
+        "usage": "still_at_in_point",
+        "required": true,
+        "status": "ready"
+      }
+    },
+    {
+      "id": "s-12",
+      "pageId": "step-1",
+      "layer": "body",
+      "time": {
+        "startSec": 50.067,
+        "endSec": 54.1,
+        "startFrame": 1502,
+        "endFrame": 1623,
+        "durationSec": 4.033
+      },
+      "narration": "我先给自己提了个需求。做个能赚钱的账号。",
+      "subtitles": [
+        {
+          "text": "我先给自己提了个需求",
+          "emphasis": [],
+          "startSec": 50.067,
+          "endSec": 52.3
+        },
+        {
+          "text": "做个能赚钱的账号",
+          "emphasis": [
+            "能赚钱的账号"
+          ],
+          "startSec": 52.3,
+          "endSec": 54.1
+        }
+      ],
+      "component": "screen-recording",
+      "screenText": {},
+      "visual": "镜头推进电脑屏幕，无缝衔接真实录屏（源 0–6 秒，素材自带放大）：放大视图里逐字输入「审核一下当前的视频脚本」并发送，随后镜头拉回完整窗口，露出「当前视频脚本审核」会话；首帧与第 11 镜屏幕同一静帧，缩放 1.042→1.0 承接推近。",
+      "videoClip": {
+        "src": "assets/claudecode-demo.mp4",
+        "startSec": 0,
+        "endSec": 6,
+        "camera": {
+          "from": {
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1.042
+          },
+          "to": {
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1.0
+          }
+        }
+      },
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 50.067,
+          "atFrame": 1502
+        },
+        {
+          "id": "click",
+          "trigger": "需求发送，会话开始审核",
+          "offsetSec": 3.158,
+          "atSec": 53.225,
+          "atFrame": 1597
+        }
+      ],
+      "stepTerm": "起点",
+      "character": {
+        "visible": false
+      },
+      "recordingCue": {
+        "id": "R01",
+        "usage": "play_from_same_in_point",
+        "required": true,
+        "status": "ready"
+      }
+    },
+    {
+      "id": "s-13",
+      "pageId": "step-1",
+      "layer": "body",
+      "time": {
+        "startSec": 54.1,
+        "endSec": 58.567,
+        "startFrame": 1623,
+        "endFrame": 1757,
+        "durationSec": 4.467
+      },
+      "narration": "这话要是上班的时候听见，我肯定得追着问三句。",
+      "subtitles": [
+        {
+          "text": "这话要是上班的时候听见",
+          "emphasis": [],
+          "startSec": 54.1,
+          "endSec": 56.567
+        },
+        {
+          "text": "我肯定得追着问三句",
+          "emphasis": [
+            "问三句"
+          ],
+          "startSec": 56.567,
+          "endSec": 58.567
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "editorial",
+      "screenText": {
+        "variant": "editorial",
+        "kicker": "收到需求",
+        "headline": "先问清楚",
+        "subtitle": "三个问题"
+      },
+      "visual": "两只手在桌面上相遇。把问题数放进右栏，暂不揭示答案。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 54.1,
+          "atFrame": 1623
+        },
+        {
+          "id": "tick",
+          "trigger": "三个问题即将出现",
+          "offsetSec": 4.033,
+          "atSec": 58.133,
+          "atFrame": 1744
+        }
+      ],
+      "stepTerm": "起点",
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A06",
+      "visualAsset": "assets/anime/a06.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-14",
+      "pageId": "step-1",
+      "layer": "body",
+      "time": {
+        "startSec": 58.567,
+        "endSec": 62.9,
+        "startFrame": 1757,
+        "endFrame": 1887,
+        "durationSec": 4.333
+      },
+      "narration": "给谁做？帮忙解决什么问题？做到什么样算交差？",
+      "subtitles": [
+        {
+          "text": "给谁做",
+          "emphasis": [
+            "给谁"
+          ],
+          "startSec": 58.567,
+          "endSec": 59.267
+        },
+        {
+          "text": "帮忙解决什么问题",
+          "emphasis": [
+            "什么问题"
+          ],
+          "startSec": 59.267,
+          "endSec": 61.067
+        },
+        {
+          "text": "做到什么样算交差",
+          "emphasis": [
+            "交差"
+          ],
+          "startSec": 61.067,
+          "endSec": 62.9
+        }
+      ],
+      "component": "info-board",
+      "variant": "biglist",
+      "screenText": {
+        "variant": "biglist",
+        "headline": "开工前的三问",
+        "points": [
+          {
+            "label": "给谁做",
+            "detail": "对象"
+          },
+          {
+            "label": "帮什么忙",
+            "detail": "问题"
+          },
+          {
+            "label": "怎样算完成",
+            "detail": "结果"
+          }
+        ],
+        "itemTimingsSec": [
+          0.1,
+          0.7,
+          2.5
+        ]
+      },
+      "visual": "三张便签转为编号清单，按三次发问依次亮起。问题顺序贯穿后半篇。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 58.567,
+          "atFrame": 1757
+        },
+        {
+          "id": "pop",
+          "trigger": "对象",
+          "offsetSec": 0.1,
+          "atSec": 58.667,
+          "atFrame": 1760
+        },
+        {
+          "id": "pop",
+          "trigger": "问题",
+          "offsetSec": 0.7,
+          "atSec": 59.267,
+          "atFrame": 1778
+        },
+        {
+          "id": "pop",
+          "trigger": "交付",
+          "offsetSec": 2.5,
+          "atSec": 61.067,
+          "atFrame": 1832
+        }
+      ],
+      "stepTerm": "起点"
+    },
+    {
+      "id": "s-15",
+      "pageId": "step-1",
+      "layer": "body",
+      "time": {
+        "startSec": 62.9,
+        "endSec": 66.8,
+        "startFrame": 1887,
+        "endFrame": 2004,
+        "durationSec": 3.9
+      },
+      "narration": "这回倒好，提需求的是我，接需求的也是我。",
+      "subtitles": [
+        {
+          "text": "这回倒好",
+          "emphasis": [],
+          "startSec": 62.9,
+          "endSec": 63.833
+        },
+        {
+          "text": "提需求的是我",
+          "emphasis": [],
+          "startSec": 63.833,
+          "endSec": 65.2
+        },
+        {
+          "text": "接需求的也是我",
+          "emphasis": [
+            "也是我"
+          ],
+          "startSec": 65.2,
+          "endSec": 66.8
+        }
+      ],
+      "component": "info-board",
+      "variant": "compare",
+      "screenText": {
+        "variant": "compare",
+        "headline": "这单谁来接？",
+        "points": [
+          {
+            "label": "甲方",
+            "detail": "我"
+          },
+          {
+            "label": "乙方",
+            "detail": "还是我"
+          }
+        ],
+        "itemTimingsSec": [
+          0.933,
+          2.3
+        ]
+      },
+      "visual": "左卡先放甲方，右卡等「接需求」再出现。两个身份下都写同一个「我」。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 62.9,
+          "atFrame": 1887
+        },
+        {
+          "id": "paper",
+          "trigger": "甲方递单",
+          "offsetSec": 0.933,
+          "atSec": 63.833,
+          "atFrame": 1915
+        },
+        {
+          "id": "stamp",
+          "trigger": "同一个人签收",
+          "offsetSec": 3.2,
+          "atSec": 66.1,
+          "atFrame": 1983
+        }
+      ],
+      "stepTerm": "起点"
+    },
+    {
+      "id": "s-16",
+      "pageId": "step-2",
+      "layer": "body",
+      "time": {
+        "startSec": 66.8,
+        "endSec": 72.267,
+        "startFrame": 2004,
+        "endFrame": 2168,
+        "durationSec": 5.467
+      },
+      "narration": "给谁做？就给跟我一样，想做自媒体，又只有下班才有空的人。",
+      "subtitles": [
+        {
+          "text": "给谁做",
+          "emphasis": [],
+          "startSec": 66.8,
+          "endSec": 67.467
+        },
+        {
+          "text": "就给跟我一样想做自媒体",
+          "emphasis": [],
+          "startSec": 67.467,
+          "endSec": 70.0
+        },
+        {
+          "text": "又只有下班才有空的人",
+          "emphasis": [
+            "下班才有空"
+          ],
+          "startSec": 70.0,
+          "endSec": 72.267
+        }
+      ],
+      "component": "info-board",
+      "variant": "window",
+      "screenText": {
+        "variant": "window",
+        "kicker": "便签 01",
+        "headline": "给谁做？",
+        "points": [
+          {
+            "label": "想做视频",
+            "detail": "刚开始做账号"
+          },
+          {
+            "label": "时间有限",
+            "detail": "下班后才有空"
+          }
+        ],
+        "itemTimingsSec": [
+          2.067,
+          3.867
+        ]
+      },
+      "visual": "左窗重新看见背包和台灯。右边是第一张便签的答案，不展示虚构用户资料。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 66.8,
+          "atFrame": 2004
+        },
+        {
+          "id": "paper",
+          "trigger": "翻到第一问",
+          "offsetSec": 0.267,
+          "atSec": 67.067,
+          "atFrame": 2012
+        },
+        {
+          "id": "pop",
+          "trigger": "可用时间出现",
+          "offsetSec": 3.867,
+          "atSec": 70.667,
+          "atFrame": 2120
+        }
+      ],
+      "stepTerm": "踩坑",
+      "illustrationId": "A04",
+      "visualAsset": "assets/anime/a04.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-17",
+      "pageId": "step-2",
+      "layer": "body",
+      "time": {
+        "startSec": 72.267,
+        "endSec": 78.3,
+        "startFrame": 2168,
+        "endFrame": 2349,
+        "durationSec": 6.033
+      },
+      "narration": "能帮上什么忙呢？就拿这条视频来说。假如我把第一句话改长两秒，",
+      "subtitles": [
+        {
+          "text": "能帮上什么忙呢",
+          "emphasis": [],
+          "startSec": 72.267,
+          "endSec": 73.833
+        },
+        {
+          "text": "就拿这条视频来说",
+          "emphasis": [],
+          "startSec": 73.833,
+          "endSec": 75.633
+        },
+        {
+          "text": "假如我把第一句话改长两秒",
+          "emphasis": [
+            "改长两秒"
+          ],
+          "startSec": 75.633,
+          "endSec": 78.3
+        }
+      ],
+      "component": "info-board",
+      "variant": "stat",
+      "screenText": {
+        "variant": "stat",
+        "kicker": "便签 02",
+        "headline": "假如开头多说了",
+        "stat": {
+          "prefix": "+",
+          "value": 2,
+          "suffix": "秒",
+          "label": "改稿示例"
+        }
+      },
+      "visual": "第二张便签。显眼标注「假如」，把多出的两秒作为假设展示，不做实测对比。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 72.267,
+          "atFrame": 2168
+        },
+        {
+          "id": "tick",
+          "trigger": "假设起点",
+          "offsetSec": 3.367,
+          "atSec": 75.633,
+          "atFrame": 2269
+        },
+        {
+          "id": "impact",
+          "trigger": "两秒落点",
+          "offsetSec": 5.6,
+          "atSec": 77.867,
+          "atFrame": 2336
+        }
+      ],
+      "stepTerm": "踩坑"
+    },
+    {
+      "id": "s-18",
+      "pageId": "step-2",
+      "layer": "body",
+      "time": {
+        "startSec": 78.3,
+        "endSec": 83.067,
+        "startFrame": 2349,
+        "endFrame": 2492,
+        "durationSec": 4.767
+      },
+      "narration": "配音得重来，字幕得跟着挪，后面的画面也得重新对。",
+      "subtitles": [
+        {
+          "text": "配音得重来",
+          "emphasis": [
+            "配音"
+          ],
+          "startSec": 78.3,
+          "endSec": 79.433
+        },
+        {
+          "text": "字幕得跟着挪",
+          "emphasis": [
+            "字幕"
+          ],
+          "startSec": 79.433,
+          "endSec": 80.8
+        },
+        {
+          "text": "后面的画面也得重新对",
+          "emphasis": [
+            "画面"
+          ],
+          "startSec": 80.8,
+          "endSec": 83.067
+        }
+      ],
+      "component": "info-board",
+      "variant": "flow",
+      "screenText": {
+        "variant": "flow",
+        "headline": "一句话牵动三处",
+        "steps": [
+          {
+            "title": "配音",
+            "description": "重新录"
+          },
+          {
+            "title": "字幕",
+            "description": "向后移"
+          },
+          {
+            "title": "画面",
+            "description": "重新对齐"
+          }
+        ],
+        "itemTimingsSec": [
+          0.133,
+          1.133,
+          3.167
+        ]
+      },
+      "visual": "沿用前镜的「假如」，在一条示意波形下依次点亮配音、字幕、画面。 +0.13 秒播放头过配音点；+1.13 秒点亮字幕标记；+3.17 秒点亮画面标记，保留三个位置。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 78.3,
+          "atFrame": 2349
+        },
+        {
+          "id": "click",
+          "trigger": "重录",
+          "offsetSec": 0.133,
+          "atSec": 78.433,
+          "atFrame": 2353
+        },
+        {
+          "id": "tick",
+          "trigger": "移字幕",
+          "offsetSec": 1.133,
+          "atSec": 79.433,
+          "atFrame": 2383
+        },
+        {
+          "id": "tick",
+          "trigger": "对画面",
+          "offsetSec": 3.167,
+          "atSec": 81.467,
+          "atFrame": 2444
+        }
+      ],
+      "stepTerm": "踩坑",
+      "animationPlan": {
+        "registry": "remotion-ui",
+        "name": "audio-scrubber",
+        "status": "proposed",
+        "reason": "让观众听到三件返工的事时，能在一条时间线上看到三个定位点。",
+        "beats": [
+          {
+            "offsetSec": 0.13,
+            "action": "播放头过配音点"
+          },
+          {
+            "offsetSec": 1.13,
+            "action": "点亮字幕标记"
+          },
+          {
+            "offsetSec": 3.17,
+            "action": "点亮画面标记，保留三个位置"
+          }
+        ],
+        "proposedProps": {
+          "showTime": false,
+          "mirrored": true
+        },
+        "integrationNote": "波形旁保留「改稿示意」。用逐帧播放头和标记，文字分次亮起需配合本地标签层。不是多轨编辑器，不把示意波形当成实测配音。"
+      }
+    },
+    {
+      "id": "s-19",
+      "pageId": "step-2",
+      "layer": "body",
+      "time": {
+        "startSec": 83.067,
+        "endSec": 86.667,
+        "startFrame": 2492,
+        "endFrame": 2600,
+        "durationSec": 3.6
+      },
+      "narration": "白天改完需求，晚上回来还得改自己的。",
+      "subtitles": [
+        {
+          "text": "白天改完需求",
+          "emphasis": [],
+          "startSec": 83.067,
+          "endSec": 84.4
+        },
+        {
+          "text": "晚上回来还得改自己的",
+          "emphasis": [
+            "改自己的"
+          ],
+          "startSec": 84.4,
+          "endSec": 86.667
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "strip",
+      "screenText": {
+        "variant": "strip",
+        "kicker": "今天还没完",
+        "headline": "又要改？"
+      },
+      "visual": "沿用自己递便签的双手，横裁到交接处，画面让同一个笑点再响一次。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 83.067,
+          "atFrame": 2492
+        },
+        {
+          "id": "paper",
+          "trigger": "便签又回来了",
+          "offsetSec": 1.333,
+          "atSec": 84.4,
+          "atFrame": 2532
+        }
+      ],
+      "stepTerm": "踩坑",
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A06",
+      "visualAsset": "assets/anime/a06.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-20",
+      "pageId": "step-2",
+      "layer": "body",
+      "time": {
+        "startSec": 86.667,
+        "endSec": 93.0,
+        "startFrame": 2600,
+        "endFrame": 2790,
+        "durationSec": 6.333
+      },
+      "narration": "可改一个地方，让剩下的跟着一起变，这活儿，交给程序干不就行了吗？",
+      "subtitles": [
+        {
+          "text": "可改一个地方",
+          "emphasis": [],
+          "startSec": 86.667,
+          "endSec": 88.033
+        },
+        {
+          "text": "让剩下的跟着一起变",
+          "emphasis": [],
+          "startSec": 88.033,
+          "endSec": 90.067
+        },
+        {
+          "text": "这活儿交给程序干不就行了吗",
+          "emphasis": [
+            "交给程序"
+          ],
+          "startSec": 90.067,
+          "endSec": 93.0
+        }
+      ],
+      "component": "info-board",
+      "variant": "quote",
+      "screenText": {
+        "variant": "quote",
+        "headline": "能不能只改一处？"
+      },
+      "visual": "擦掉刚才的三步，只剩一句疑问。让观众先猜到写代码的解决办法。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 86.667,
+          "atFrame": 2600
+        },
+        {
+          "id": "click",
+          "trigger": "想到办法",
+          "offsetSec": 4.067,
+          "atSec": 90.733,
+          "atFrame": 2722
+        }
+      ],
+      "stepTerm": "踩坑"
+    },
+    {
+      "id": "s-21",
+      "pageId": "step-3",
+      "layer": "body",
+      "time": {
+        "startSec": 93.0,
+        "endSec": 97.967,
+        "startFrame": 2790,
+        "endFrame": 2939,
+        "durationSec": 4.967
+      },
+      "narration": "我就让 AI 帮我写代码。你看，程序员的老毛病又犯了。",
+      "subtitles": [
+        {
+          "text": "我就让AI帮我写代码",
+          "emphasis": [
+            "AI"
+          ],
+          "startSec": 93.0,
+          "endSec": 95.267
+        },
+        {
+          "text": "你看程序员的老毛病又犯了",
+          "emphasis": [
+            "老毛病"
+          ],
+          "startSec": 95.267,
+          "endSec": 97.967
+        }
+      ],
+      "component": "screen-recording",
+      "screenText": {},
+      "visual": "真实录屏（源 10.35–15.3 秒，素材自带放大）：文件面板里镜头推近文件树，依次展开 accounts → ai-video-tutorial → episodes → ep-01，露出本期三个脚本文件 script.md、storyboard.md、visual-script.json；外层再裁掉右侧桌面壁纸与悬浮按钮。",
+      "videoClip": {
+        "src": "assets/claudecode-demo.mp4",
+        "startSec": 10.35,
+        "endSec": 15.3,
+        "camera": {
+          "from": {
+            "x": 0.4703,
+            "y": 0.5,
+            "zoom": 1.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 93.0,
+          "atFrame": 2790
+        },
+        {
+          "id": "tick",
+          "trigger": "ep-01 展开，露出三个脚本文件",
+          "offsetSec": 3.632,
+          "atSec": 96.632,
+          "atFrame": 2899
+        }
+      ],
+      "stepTerm": "成品",
+      "character": {
+        "visible": false
+      },
+      "recordingCue": {
+        "id": "R01",
+        "usage": "play_zoomed_file_tree",
+        "required": true,
+        "status": "ready"
+      }
+    },
+    {
+      "id": "s-22",
+      "pageId": "step-3",
+      "layer": "body",
+      "time": {
+        "startSec": 97.967,
+        "endSec": 103.5,
+        "startFrame": 2939,
+        "endFrame": 3105,
+        "durationSec": 5.533
+      },
+      "narration": "本来只想剪一条视频，结果先给自己做了一套剪视频的工具。",
+      "subtitles": [
+        {
+          "text": "本来只想剪一条视频",
+          "emphasis": [
+            "一条视频"
+          ],
+          "startSec": 97.967,
+          "endSec": 99.967
+        },
+        {
+          "text": "结果先给自己做了一套剪视频的工具",
+          "emphasis": [
+            "剪视频的工具"
+          ],
+          "startSec": 99.967,
+          "endSec": 103.5
+        }
+      ],
+      "component": "screen-recording",
+      "screenText": {},
+      "visual": "真实录屏（源 15.3–18.37 秒，素材自带放大）：点开 script.md，镜头聚焦右侧打开的口播稿——「工作两年，我越来越不敢辞职了」与开头的「AI 越好用，我越不敢辞职。我学的是计算机，干了两年程序员。」，末段镜头拉远回到完整窗口；外层裁掉右侧桌面壁纸与悬浮按钮。",
+      "videoClip": {
+        "src": "assets/claudecode-demo.mp4",
+        "startSec": 15.3,
+        "endSec": 18.367,
+        "camera": {
+          "from": {
+            "x": 0.4703,
+            "y": 0.5,
+            "zoom": 1.14
+          }
+        }
+      },
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 97.967,
+          "atFrame": 2939
+        },
+        {
+          "id": "pop",
+          "trigger": "script.md 打开，口播稿出现",
+          "offsetSec": 0.72,
+          "atSec": 98.687,
+          "atFrame": 2961
+        },
+        {
+          "id": "impact",
+          "trigger": "口播稿开头已露出，画面拉远",
+          "offsetSec": 4.87,
+          "atSec": 102.837,
+          "atFrame": 3085
+        }
+      ],
+      "stepTerm": "成品",
+      "recordingCue": {
+        "id": "R01",
+        "usage": "play_zoomed_script",
+        "required": true,
+        "status": "ready"
+      }
+    },
+    {
+      "id": "s-23",
+      "pageId": "step-3",
+      "layer": "body",
+      "time": {
+        "startSec": 103.5,
+        "endSec": 111.0,
+        "startFrame": 3105,
+        "endFrame": 3330,
+        "durationSec": 7.5
+      },
+      "narration": "我把文案改好，程序就能按段生成配音，把字幕、画面和音效对上，再合成一条视频。",
+      "subtitles": [
+        {
+          "text": "我把文案改好",
+          "emphasis": [],
+          "startSec": 103.5,
+          "endSec": 104.867
+        },
+        {
+          "text": "程序就能按段生成配音",
+          "emphasis": [
+            "按段生成配音"
+          ],
+          "startSec": 104.867,
+          "endSec": 107.133
+        },
+        {
+          "text": "把字幕画面和音效对上再合成一条视频",
+          "emphasis": [
+            "合成"
+          ],
+          "startSec": 107.133,
+          "endSec": 111.0
+        }
+      ],
+      "component": "info-board",
+      "variant": "flow",
+      "screenText": {
+        "variant": "flow",
+        "headline": "这条视频怎么做的",
+        "steps": [
+          {
+            "title": "安排画面",
+            "description": "每句话配什么"
+          },
+          {
+            "title": "备好素材",
+            "description": "插画 · 录屏 · 配音"
+          },
+          {
+            "title": "Remotion",
+            "description": "按代码合成视频"
+          }
+        ],
+        "itemTimingsSec": [
+          2.267,
+          3.633,
+          6.133
+        ]
+      },
+      "visual": "用光点串起三个步骤，标明这是流程示意。 +0.2 秒出现开场白，+2.27 秒亮起「安排画面」，+3.63 秒汇入素材，+6.13 秒亮起 Remotion。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 103.5,
+          "atFrame": 3105
+        },
+        {
+          "id": "click",
+          "trigger": "排镜头",
+          "offsetSec": 2.267,
+          "atSec": 105.767,
+          "atFrame": 3173
+        },
+        {
+          "id": "pop",
+          "trigger": "备好素材",
+          "offsetSec": 3.633,
+          "atSec": 107.133,
+          "atFrame": 3214
+        },
+        {
+          "id": "ding",
+          "trigger": "Remotion 合成",
+          "offsetSec": 6.133,
+          "atSec": 109.633,
+          "atFrame": 3289
+        }
+      ],
+      "stepTerm": "成品",
+      "animationPlan": {
+        "registry": "remotion-ui",
+        "name": "data-flow-pipes",
+        "status": "proposed",
+        "reason": "把分镜、备素材和按代码合成分开讲。只画步骤，避免让人以为打开文档就会自动出片。",
+        "beats": [
+          {
+            "offsetSec": 0.2,
+            "action": "第一镜的口播出现"
+          },
+          {
+            "offsetSec": 2.27,
+            "action": "从口播稿过渡到每句话的画面安排"
+          },
+          {
+            "offsetSec": 3.63,
+            "action": "插画、录屏和配音汇入"
+          },
+          {
+            "offsetSec": 6.13,
+            "action": "Remotion 按代码合成，提示音落下"
+          }
+        ],
+        "proposedProps": {
+          "stages": [
+            {
+              "label": "安排画面",
+              "detail": "每句话配什么"
+            },
+            {
+              "label": "备好素材",
+              "detail": "插画 · 录屏 · 配音"
+            },
+            {
+              "label": "Remotion",
+              "detail": "按代码合成视频"
+            }
+          ],
+          "packets": 1,
+          "theme": "dark"
+        },
+        "integrationNote": "原组件按固定节奏累计计数。接入时需隐藏计数，把到达时机绑定到三个口播点，不能只改播放速度。"
+      }
+    },
+    {
+      "id": "s-24",
+      "pageId": "step-3",
+      "layer": "body",
+      "time": {
+        "startSec": 111.0,
+        "endSec": 113.967,
+        "startFrame": 3330,
+        "endFrame": 3419,
+        "durationSec": 2.967
+      },
+      "narration": "剪完顺不顺，我还得从头看一遍。",
+      "subtitles": [
+        {
+          "text": "剪完顺不顺",
+          "emphasis": [],
+          "startSec": 111.0,
+          "endSec": 112.133
+        },
+        {
+          "text": "我还得从头看一遍",
+          "emphasis": [
+            "从头看一遍"
+          ],
+          "startSec": 112.133,
+          "endSec": 113.967
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "editorial",
+      "screenText": {
+        "variant": "editorial",
+        "kicker": "我的部分",
+        "headline": "自己看一遍",
+        "subtitle": "听停顿，看节奏"
+      },
+      "visual": "切回 A08。主角扶住耳机，听一句话的停顿。留出眼神看向屏幕的时间，再切回第一镜。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 111.0,
+          "atFrame": 3330
+        },
+        {
+          "id": "tick",
+          "trigger": "手扶耳罩",
+          "offsetSec": 1.833,
+          "atSec": 112.833,
+          "atFrame": 3385
+        }
+      ],
+      "stepTerm": "成品",
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A08",
+      "visualAsset": "assets/anime/a08.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-25",
+      "pageId": "step-3",
+      "layer": "body",
+      "time": {
+        "startSec": 113.967,
+        "endSec": 118.633,
+        "startFrame": 3419,
+        "endFrame": 3559,
+        "durationSec": 4.667
+      },
+      "narration": "你现在看的这条视频，就是我用 AI 自动剪出来的。",
+      "subtitles": [
+        {
+          "text": "你现在看的这条视频",
+          "emphasis": [
+            "这条视频"
+          ],
+          "startSec": 113.967,
+          "endSec": 115.967
+        },
+        {
+          "text": "就是我用AI自动剪出来的",
+          "emphasis": [
+            "AI自动剪出来"
+          ],
+          "startSec": 115.967,
+          "endSec": 118.633
+        }
+      ],
+      "component": "info-board",
+      "variant": "window-right",
+      "screenText": {
+        "variant": "window-right",
+        "headline": "就是眼前这条",
+        "points": [
+          {
+            "label": "还记得这只手吗",
+            "detail": "开头第一个镜头"
+          },
+          {
+            "label": "AI 帮我排画面",
+            "detail": "Remotion 合成"
+          }
+        ],
+        "itemTimingsSec": [
+          1.1,
+          2.9
+        ]
+      },
+      "visual": "右窗回到开场的 A01，裁切与第一镜一致。 +1.1 秒先认出悬着的手，+2.9 秒亮出成片的制作方式。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 113.967,
+          "atFrame": 3419
+        },
+        {
+          "id": "click",
+          "trigger": "认出开场",
+          "offsetSec": 1.1,
+          "atSec": 115.067,
+          "atFrame": 3452
+        },
+        {
+          "id": "ding",
+          "trigger": "回扣本片制作方式",
+          "offsetSec": 2.9,
+          "atSec": 116.867,
+          "atFrame": 3506
+        }
+      ],
+      "stepTerm": "成品",
+      "illustrationId": "A01",
+      "visualAsset": "assets/anime/a01.png",
+      "visualAssetStatus": "planned",
+      "animationPlan": {
+        "registry": "remotion-ui",
+        "name": "media-frame",
+        "status": "proposed",
+        "reason": "让观众认出第一秒看到的那张图，再说这条视频就是作品。",
+        "beats": [
+          {
+            "offsetSec": 0,
+            "action": "先开窗，不提前显示答案"
+          },
+          {
+            "offsetSec": 1.1,
+            "action": "左侧出现「还记得这只手吗」"
+          },
+          {
+            "offsetSec": 2.9,
+            "action": "亮出「AI 帮我排画面」和「Remotion 合成」"
+          }
+        ],
+        "proposedProps": {
+          "fit": "contain",
+          "aspect": 1.7777777777777777,
+          "theme": "dark"
+        },
+        "integrationNote": "将画框限定在右窗内。src 等 A01 确认并生成后取本镜素材；这里只回看插画，不嵌套渲染整部视频。"
+      }
+    },
+    {
+      "id": "s-26",
+      "pageId": "step-3",
+      "layer": "body",
+      "time": {
+        "startSec": 118.633,
+        "endSec": 120.867,
+        "startFrame": 3559,
+        "endFrame": 3626,
+        "durationSec": 2.233
+      },
+      "narration": "至于做到什么样算交差？",
+      "subtitles": [
+        {
+          "text": "至于做到什么样算交差",
+          "emphasis": [
+            "交差"
+          ],
+          "startSec": 118.633,
+          "endSec": 120.867
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "strip",
+      "screenText": {
+        "variant": "strip",
+        "kicker": "便签 03",
+        "headline": "怎样算完成？"
+      },
+      "visual": "第三次回到便签，横幅裁出笔尖与最后一张黄纸。只放问题。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 118.633,
+          "atFrame": 3559
+        },
+        {
+          "id": "paper",
+          "trigger": "翻到最后一张",
+          "offsetSec": 0.3,
+          "atSec": 118.933,
+          "atFrame": 3568
+        }
+      ],
+      "stepTerm": "成品",
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A05",
+      "visualAsset": "assets/anime/a05.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-27",
+      "pageId": "step-3",
+      "layer": "body",
+      "time": {
+        "startSec": 120.867,
+        "endSec": 126.7,
+        "startFrame": 3626,
+        "endFrame": 3801,
+        "durationSec": 5.833
+      },
+      "narration": "你能刷到这条视频，我给自己提的第一个需求，就算完成了一半。",
+      "subtitles": [
+        {
+          "text": "你能刷到这条视频",
+          "emphasis": [],
+          "startSec": 120.867,
+          "endSec": 122.667
+        },
+        {
+          "text": "我给自己提的第一个需求",
+          "emphasis": [],
+          "startSec": 122.667,
+          "endSec": 125.133
+        },
+        {
+          "text": "就算完成了一半",
+          "emphasis": [
+            "一半"
+          ],
+          "startSec": 125.133,
+          "endSec": 126.7
+        }
+      ],
+      "component": "info-board",
+      "variant": "quote",
+      "screenText": {
+        "variant": "quote",
+        "headline": "第一条，发出来了"
+      },
+      "visual": "先显示「第一条，发出来了」。在「一半」处只给一记低音，下一镜才交代另一半。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 120.867,
+          "atFrame": 3626
+        },
+        {
+          "id": "thud",
+          "trigger": "故意不响完成铃",
+          "offsetSec": 5.4,
+          "atSec": 126.267,
+          "atFrame": 3788
+        }
+      ],
+      "stepTerm": "成品"
+    },
+    {
+      "id": "s-28",
+      "pageId": "step-4",
+      "layer": "body",
+      "time": {
+        "startSec": 126.7,
+        "endSec": 131.533,
+        "startFrame": 3801,
+        "endFrame": 3946,
+        "durationSec": 4.833
+      },
+      "narration": "为什么是一半？账号有了，钱能不能挣到，我还不知道。",
+      "subtitles": [
+        {
+          "text": "为什么是一半",
+          "emphasis": [
+            "一半"
+          ],
+          "startSec": 126.7,
+          "endSec": 128.067
+        },
+        {
+          "text": "账号有了",
+          "emphasis": [],
+          "startSec": 128.067,
+          "endSec": 129.0
+        },
+        {
+          "text": "钱能不能挣到我还不知道",
+          "emphasis": [
+            "不知道"
+          ],
+          "startSec": 129.0,
+          "endSec": 131.533
+        }
+      ],
+      "component": "info-board",
+      "variant": "compare",
+      "screenText": {
+        "variant": "compare",
+        "headline": "还有一件事",
+        "points": [
+          {
+            "label": "账号",
+            "detail": "已开始"
+          },
+          {
+            "label": "收入",
+            "detail": "还不知道"
+          }
+        ],
+        "itemTimingsSec": [
+          1.367,
+          2.3
+        ]
+      },
+      "visual": "将第一条需求拆成两件事。右侧只写未知，不填收入数字，不做收益进度条。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 126.7,
+          "atFrame": 3801
+        },
+        {
+          "id": "click",
+          "trigger": "已开始",
+          "offsetSec": 1.367,
+          "atSec": 128.067,
+          "atFrame": 3842
+        },
+        {
+          "id": "tick",
+          "trigger": "另一半仍未知",
+          "offsetSec": 2.3,
+          "atSec": 129.0,
+          "atFrame": 3870
+        }
+      ],
+      "stepTerm": "连载"
+    },
+    {
+      "id": "s-29",
+      "pageId": "step-4",
+      "layer": "body",
+      "time": {
+        "startSec": 131.533,
+        "endSec": 134.267,
+        "startFrame": 3946,
+        "endFrame": 4028,
+        "durationSec": 2.733
+      },
+      "narration": "以前学编程，是为了找份工作。",
+      "subtitles": [
+        {
+          "text": "以前学编程",
+          "emphasis": [],
+          "startSec": 131.533,
+          "endSec": 132.667
+        },
+        {
+          "text": "是为了找份工作",
+          "emphasis": [
+            "找份工作"
+          ],
+          "startSec": 132.667,
+          "endSec": 134.267
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "full",
+      "screenText": {
+        "variant": "full"
+      },
+      "visual": "重看入职工牌。这次用大画框，不给字卡，让视线落在挂绳上。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 131.533,
+          "atFrame": 3946
+        },
+        {
+          "id": "paper",
+          "trigger": "过往记忆",
+          "offsetSec": 2.267,
+          "atSec": 133.8,
+          "atFrame": 4014
+        }
+      ],
+      "stepTerm": "连载",
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A02",
+      "visualAsset": "assets/anime/a02.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-30",
+      "pageId": "step-4",
+      "layer": "body",
+      "time": {
+        "startSec": 134.267,
+        "endSec": 140.867,
+        "startFrame": 4028,
+        "endFrame": 4226,
+        "durationSec": 6.6
+      },
+      "narration": "现在研究怎么用 AI 写代码，是想让自己有一天不用那么依赖这份工作。",
+      "subtitles": [
+        {
+          "text": "现在研究怎么用AI写代码",
+          "emphasis": [
+            "AI写代码"
+          ],
+          "startSec": 134.267,
+          "endSec": 136.9
+        },
+        {
+          "text": "是想让自己有一天",
+          "emphasis": [],
+          "startSec": 136.9,
+          "endSec": 138.667
+        },
+        {
+          "text": "不用那么依赖这份工作",
+          "emphasis": [
+            "依赖"
+          ],
+          "startSec": 138.667,
+          "endSec": 140.867
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "editorial",
+      "screenText": {
+        "variant": "editorial",
+        "kicker": "现在",
+        "headline": "多一个选择",
+        "subtitle": "下班后，给自己写"
+      },
+      "visual": "同一件蓝白上衣，场景从工牌切回家里的电脑。对照过去与现在学编程的动机。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 134.267,
+          "atFrame": 4028
+        },
+        {
+          "id": "click",
+          "trigger": "键盘重新响起",
+          "offsetSec": 1.967,
+          "atSec": 136.233,
+          "atFrame": 4087
+        }
+      ],
+      "stepTerm": "连载",
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A07",
+      "visualAsset": "assets/anime/a07.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-31",
+      "pageId": "step-4",
+      "layer": "body",
+      "time": {
+        "startSec": 140.867,
+        "endSec": 142.967,
+        "startFrame": 4226,
+        "endFrame": 4289,
+        "durationSec": 2.1
+      },
+      "narration": "所以我开了这个账号。",
+      "subtitles": [
+        {
+          "text": "所以我开了这个账号",
+          "emphasis": [
+            "开了这个账号"
+          ],
+          "startSec": 140.867,
+          "endSec": 142.967
+        }
+      ],
+      "component": "info-board",
+      "variant": "chapter",
+      "screenText": {
+        "variant": "chapter",
+        "headline": "程序员下班后",
+        "chapterNo": "01"
+      },
+      "visual": "大号 01 对应账号首条，简短落版后直接接下一件作品。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 140.867,
+          "atFrame": 4226
+        },
+        {
+          "id": "stamp",
+          "trigger": "首条落章",
+          "offsetSec": 0.7,
+          "atSec": 141.567,
+          "atFrame": 4247
+        }
+      ],
+      "stepTerm": "连载"
+    },
+    {
+      "id": "s-32",
+      "pageId": "step-4",
+      "layer": "body",
+      "time": {
+        "startSec": 142.967,
+        "endSec": 148.567,
+        "startFrame": 4289,
+        "endFrame": 4457,
+        "durationSec": 5.6
+      },
+      "narration": "下一期，我打算用 AI 写代码，做一棵能转起来的立体圣诞树。",
+      "subtitles": [
+        {
+          "text": "下一期我打算用AI写代码",
+          "emphasis": [],
+          "startSec": 142.967,
+          "endSec": 145.667
+        },
+        {
+          "text": "做一棵能转起来的立体圣诞树",
+          "emphasis": [
+            "立体圣诞树"
+          ],
+          "startSec": 145.667,
+          "endSec": 148.567
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "editorial",
+      "screenText": {
+        "variant": "editorial",
+        "kicker": "下一期",
+        "headline": "让树转起来",
+        "subtitle": "用代码做立体圣诞树"
+      },
+      "visual": "只举起折纸树当作构想道具。标题表明是下一期，画面不冒充已经实现的旋转效果。 左侧画框边缘飘少量雪花，树、脸、文字和字幕区留空。纸树保持静止。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 142.967,
+          "atFrame": 4289
+        },
+        {
+          "id": "ding",
+          "trigger": "纸星星亮相",
+          "offsetSec": 4.467,
+          "atSec": 147.433,
+          "atFrame": 4423
+        }
+      ],
+      "stepTerm": "连载",
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A09",
+      "visualAsset": "assets/anime/a09.png",
+      "visualAssetStatus": "planned",
+      "overlay": {
+        "src": "assets/fx/snow-left.webm",
+        "atSec": 0.4,
+        "durationSec": 4.8,
+        "opacity": 0.66,
+        "blendMode": "normal"
+      }
+    },
+    {
+      "id": "s-33",
+      "pageId": "step-4",
+      "layer": "body",
+      "time": {
+        "startSec": 148.567,
+        "endSec": 156.267,
+        "startFrame": 4457,
+        "endFrame": 4688,
+        "durationSec": 7.7
+      },
+      "narration": "从第一句话怎么跟 AI 说，到最后做出来什么样，哪儿没做好，怎么改的，我都给你看。",
+      "subtitles": [
+        {
+          "text": "从第一句话怎么跟AI说",
+          "emphasis": [],
+          "startSec": 148.567,
+          "endSec": 151.067
+        },
+        {
+          "text": "到最后做出来什么样",
+          "emphasis": [],
+          "startSec": 151.067,
+          "endSec": 153.1
+        },
+        {
+          "text": "哪儿没做好怎么改的我都给你看",
+          "emphasis": [
+            "怎么改"
+          ],
+          "startSec": 153.1,
+          "endSec": 156.267
+        }
+      ],
+      "component": "info-board",
+      "variant": "biglist",
+      "screenText": {
+        "variant": "biglist",
+        "headline": "下次一起看",
+        "points": [
+          {
+            "label": "怎么说",
+            "detail": "第一句需求"
+          },
+          {
+            "label": "做成什么样",
+            "detail": "实际效果"
+          },
+          {
+            "label": "哪里不对",
+            "detail": "改前和改后"
+          }
+        ],
+        "itemTimingsSec": [
+          0.167,
+          2.5,
+          4.533
+        ]
+      },
+      "visual": "按原话亮出三行，让不写代码的观众知道下次具体能看到什么。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 148.567,
+          "atFrame": 4457
+        },
+        {
+          "id": "pop",
+          "trigger": "需求",
+          "offsetSec": 0.167,
+          "atSec": 148.733,
+          "atFrame": 4462
+        },
+        {
+          "id": "pop",
+          "trigger": "结果",
+          "offsetSec": 2.5,
+          "atSec": 151.067,
+          "atFrame": 4532
+        },
+        {
+          "id": "pop",
+          "trigger": "调整",
+          "offsetSec": 4.533,
+          "atSec": 153.1,
+          "atFrame": 4593
+        }
+      ],
+      "stepTerm": "连载"
+    },
+    {
+      "id": "s-34",
+      "pageId": "step-4",
+      "layer": "body",
+      "time": {
+        "startSec": 156.267,
+        "endSec": 161.233,
+        "startFrame": 4688,
+        "endFrame": 4837,
+        "durationSec": 4.967
+      },
+      "narration": "这套自动剪视频的工具，我也会单独拿一期，拆开来讲。",
+      "subtitles": [
+        {
+          "text": "这套自动剪视频的工具",
+          "emphasis": [
+            "自动剪视频"
+          ],
+          "startSec": 156.267,
+          "endSec": 158.533
+        },
+        {
+          "text": "我也会单独拿一期拆开来讲",
+          "emphasis": [
+            "拆开来讲"
+          ],
+          "startSec": 158.533,
+          "endSec": 161.233
+        }
+      ],
+      "component": "info-board",
+      "variant": "window",
+      "screenText": {
+        "variant": "window",
+        "kicker": "第四期再讲",
+        "headline": "稿子怎么变成视频？",
+        "points": [
+          {
+            "label": "一句话",
+            "detail": "配什么画面"
+          },
+          {
+            "label": "用 Remotion",
+            "detail": "怎么合成"
+          }
+        ],
+        "itemTimingsSec": [
+          0.267,
+          2.933
+        ]
+      },
+      "visual": "左窗用 A08，右边点出第四期会讲的两个问题。这里不展示操作过程。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 156.267,
+          "atFrame": 4688
+        },
+        {
+          "id": "click",
+          "trigger": "再次回看",
+          "offsetSec": 0.2,
+          "atSec": 156.467,
+          "atFrame": 4694
+        },
+        {
+          "id": "paper",
+          "trigger": "记到后续清单",
+          "offsetSec": 2.933,
+          "atSec": 159.2,
+          "atFrame": 4776
+        }
+      ],
+      "stepTerm": "连载",
+      "illustrationId": "A08",
+      "visualAsset": "assets/anime/a08.png",
+      "visualAssetStatus": "planned"
+    },
+    {
+      "id": "s-35",
+      "pageId": "outro",
+      "layer": "outro",
+      "time": {
+        "startSec": 161.233,
+        "endSec": 165.033,
+        "startFrame": 4837,
+        "endFrame": 4951,
+        "durationSec": 3.8
+      },
+      "narration": "如果你也想做自媒体，第一步卡在哪儿了？",
+      "subtitles": [
+        {
+          "text": "如果你也想做自媒体",
+          "emphasis": [],
+          "startSec": 161.233,
+          "endSec": 163.233
+        },
+        {
+          "text": "第一步卡在哪儿了",
+          "emphasis": [
+            "卡在哪儿"
+          ],
+          "startSec": 163.233,
+          "endSec": 165.033
+        }
+      ],
+      "component": "info-board",
+      "variant": "quote",
+      "screenText": {
+        "variant": "quote",
+        "headline": "轮到你了"
+      },
+      "visual": "从角色的经历转到观众的第一条，问完再展示选项。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 161.233,
+          "atFrame": 4837
+        },
+        {
+          "id": "tick",
+          "trigger": "提问",
+          "offsetSec": 2.0,
+          "atSec": 163.233,
+          "atFrame": 4897
+        }
+      ]
+    },
+    {
+      "id": "s-36",
+      "pageId": "outro",
+      "layer": "outro",
+      "time": {
+        "startSec": 165.033,
+        "endSec": 169.367,
+        "startFrame": 4951,
+        "endFrame": 5081,
+        "durationSec": 4.333
+      },
+      "narration": "不知道拍什么，还是拍完了不会剪？评论区聊聊。",
+      "subtitles": [
+        {
+          "text": "不知道拍什么",
+          "emphasis": [
+            "拍什么"
+          ],
+          "startSec": 165.033,
+          "endSec": 166.4
+        },
+        {
+          "text": "还是拍完了不会剪",
+          "emphasis": [
+            "不会剪"
+          ],
+          "startSec": 166.4,
+          "endSec": 168.233
+        },
+        {
+          "text": "评论区聊聊",
+          "emphasis": [],
+          "startSec": 168.233,
+          "endSec": 169.367
+        }
+      ],
+      "component": "info-board",
+      "variant": "compare",
+      "screenText": {
+        "variant": "compare",
+        "headline": "哪一步最费劲？",
+        "points": [
+          {
+            "label": "没想法",
+            "detail": "选题"
+          },
+          {
+            "label": "剪不动",
+            "detail": "剪辑"
+          }
+        ],
+        "itemTimingsSec": [
+          0.133,
+          1.833
+        ]
+      },
+      "visual": "左右依次给出两个选项，标题允许观众直接说自己的情况。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 165.033,
+          "atFrame": 4951
+        },
+        {
+          "id": "pop",
+          "trigger": "选题",
+          "offsetSec": 0.133,
+          "atSec": 165.167,
+          "atFrame": 4955
+        },
+        {
+          "id": "pop",
+          "trigger": "剪辑",
+          "offsetSec": 1.833,
+          "atSec": 166.867,
+          "atFrame": 5006
+        }
+      ]
+    },
+    {
+      "id": "s-37",
+      "pageId": "outro",
+      "layer": "outro",
+      "time": {
+        "startSec": 169.367,
+        "endSec": 175.767,
+        "startFrame": 5081,
+        "endFrame": 5273,
+        "durationSec": 6.4
+      },
+      "narration": "置顶那三个问题可以先收藏，也转给那个跟你约好一起做账号的朋友。",
+      "subtitles": [
+        {
+          "text": "置顶那三个问题可以先收藏",
+          "emphasis": [
+            "三个问题"
+          ],
+          "startSec": 169.367,
+          "endSec": 172.0
+        },
+        {
+          "text": "也转给那个跟你约好一起做账号的朋友",
+          "emphasis": [],
+          "startSec": 172.0,
+          "endSec": 175.767
+        }
+      ],
+      "component": "info-board",
+      "variant": "biglist",
+      "screenText": {
+        "variant": "biglist",
+        "headline": "开拍前，先问自己",
+        "points": [
+          {
+            "label": "给谁做",
+            "detail": "下班后的新手"
+          },
+          {
+            "label": "帮什么忙",
+            "detail": "做出第一条视频"
+          },
+          {
+            "label": "怎样算完成",
+            "detail": "先发出一条"
+          }
+        ],
+        "itemTimingsSec": [
+          0.133,
+          0.933,
+          1.7
+        ]
+      },
+      "visual": "三行先显示问题，随后依次填入「下班后的新手」「做出第一条视频」「先发出一条」。 +0.13 秒三个字段出现；+0.55 秒填入对象；+1.55 秒填入问题；+2.58 秒填入完成标准；+3.6 秒三行全部保留到切镜。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 169.367,
+          "atFrame": 5081
+        },
+        {
+          "id": "paper",
+          "trigger": "便签重现",
+          "offsetSec": 0.133,
+          "atSec": 169.5,
+          "atFrame": 5085
+        },
+        {
+          "id": "tick",
+          "trigger": "第二行",
+          "offsetSec": 0.933,
+          "atSec": 170.3,
+          "atFrame": 5109
+        },
+        {
+          "id": "tick",
+          "trigger": "第三行",
+          "offsetSec": 1.7,
+          "atSec": 171.067,
+          "atFrame": 5132
+        }
+      ],
+      "animationPlan": {
+        "registry": "remotion-ui",
+        "name": "form-fill-sequence",
+        "status": "proposed",
+        "reason": "第 14 镜提出三个问题，结尾把答案填回去，让新手能截屏带走。",
+        "beats": [
+          {
+            "offsetSec": 0.13,
+            "action": "三个字段出现"
+          },
+          {
+            "offsetSec": 0.55,
+            "action": "填入对象"
+          },
+          {
+            "offsetSec": 1.55,
+            "action": "填入问题"
+          },
+          {
+            "offsetSec": 2.58,
+            "action": "填入完成标准"
+          },
+          {
+            "offsetSec": 3.6,
+            "action": "三行全部保留到切镜"
+          }
+        ],
+        "proposedProps": {
+          "title": "开拍前，先问自己",
+          "fields": [
+            {
+              "label": "给谁做",
+              "value": "下班后的新手"
+            },
+            {
+              "label": "帮什么忙",
+              "value": "做出第一条视频"
+            },
+            {
+              "label": "怎样算完成",
+              "value": "先发出一条"
+            }
+          ],
+          "theme": "dark",
+          "charsPerSecond": 9
+        },
+        "integrationNote": "需去掉默认注册表单的提交、成功与英文提示，改成便签。最后至少留两秒读完整答案，配音变短时优先压缩输入过程。"
+      }
+    },
+    {
+      "id": "s-38",
+      "pageId": "outro",
+      "layer": "outro",
+      "time": {
+        "startSec": 175.767,
+        "endSec": 179.167,
+        "startFrame": 5273,
+        "endFrame": 5375,
+        "durationSec": 3.4
+      },
+      "narration": "AI 发展得太快了，我也得动起来了。",
+      "subtitles": [
+        {
+          "text": "AI发展得太快了",
+          "emphasis": [],
+          "startSec": 175.767,
+          "endSec": 177.567
+        },
+        {
+          "text": "我也得动起来了",
+          "emphasis": [
+            "动起来"
+          ],
+          "startSec": 177.567,
+          "endSec": 179.167
+        }
+      ],
+      "component": "anime-panel",
+      "variant": "full",
+      "screenText": {
+        "variant": "full"
+      },
+      "visual": "与第一镜匹配构图。一直悬在回车键上方的手终于按下，点到「动」时听见键响，画面不加口号。 复用开盖时的暖光，强度降低，余光随镜头自然淡出。键响跟随口播。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 175.767,
+          "atFrame": 5273
+        },
+        {
+          "id": "click",
+          "trigger": "回车落下",
+          "offsetSec": 2.5,
+          "atSec": 178.267,
+          "atFrame": 5348
+        }
+      ],
+      "character": {
+        "visible": false
+      },
+      "illustrationId": "A10",
+      "visualAsset": "assets/anime/a10.png",
+      "visualAssetStatus": "planned",
+      "overlay": {
+        "src": "assets/fx/light-leak-warm.webm",
+        "atSec": 0,
+        "inSec": 0.8,
+        "durationSec": 4,
+        "opacity": 0.24,
+        "blendMode": "screen"
+      }
+    },
+    {
+      "id": "s-39",
+      "pageId": "outro",
+      "layer": "outro",
+      "time": {
+        "startSec": 179.167,
+        "endSec": 181.6,
+        "startFrame": 5375,
+        "endFrame": 5448,
+        "durationSec": 2.433
+      },
+      "narration": "工具与流程仅为演示参考，",
+      "subtitles": [
+        {
+          "text": "工具与流程仅为演示参考",
+          "emphasis": [
+            "演示参考"
+          ],
+          "startSec": 179.167,
+          "endSec": 181.6
+        }
+      ],
+      "component": "info-board",
+      "variant": "quote",
+      "screenText": {
+        "variant": "quote",
+        "headline": "本期为个人实践"
+      },
+      "visual": "深蓝底简短提示，淡出上一镜的回车声。不插入平台文案。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 179.167,
+          "atFrame": 5375
+        },
+        {
+          "id": "paper",
+          "trigger": "说明页入场",
+          "offsetSec": 0.2,
+          "atSec": 179.367,
+          "atFrame": 5381
+        }
+      ]
+    },
+    {
+      "id": "s-40",
+      "pageId": "outro",
+      "layer": "outro",
+      "time": {
+        "startSec": 181.6,
+        "endSec": 187.633,
+        "startFrame": 5448,
+        "endFrame": 5629,
+        "durationSec": 6.033
+      },
+      "narration": "实际效果受素材质量、平台规则与运营能力影响，不代表收益承诺。",
+      "subtitles": [
+        {
+          "text": "实际效果受素材质量",
+          "emphasis": [],
+          "startSec": 181.6,
+          "endSec": 183.6
+        },
+        {
+          "text": "平台规则与运营能力影响",
+          "emphasis": [],
+          "startSec": 183.6,
+          "endSec": 186.067
+        },
+        {
+          "text": "不代表收益承诺",
+          "emphasis": [
+            "不代表收益承诺"
+          ],
+          "startSec": 186.067,
+          "endSec": 187.633
+        }
+      ],
+      "component": "info-board",
+      "variant": "cards",
+      "screenText": {
+        "variant": "cards",
+        "headline": "不代表收益承诺",
+        "points": [
+          {
+            "label": "素材",
+            "detail": "质量"
+          },
+          {
+            "label": "平台",
+            "detail": "规则"
+          },
+          {
+            "label": "运营",
+            "detail": "实际能力"
+          }
+        ],
+        "itemTimingsSec": [
+          1.133,
+          2.0,
+          3.133
+        ]
+      },
+      "visual": "三项影响因素随口播出现。标题一直保留到末字，落幅干净，不补收益数字或宣传语。",
+      "sfx": [
+        {
+          "id": "whoosh",
+          "trigger": "切页入场",
+          "offsetSec": 0.0,
+          "atSec": 181.6,
+          "atFrame": 5448
+        },
+        {
+          "id": "tick",
+          "trigger": "素材",
+          "offsetSec": 1.133,
+          "atSec": 182.733,
+          "atFrame": 5482
+        },
+        {
+          "id": "tick",
+          "trigger": "平台",
+          "offsetSec": 2.0,
+          "atSec": 183.6,
+          "atFrame": 5508
+        },
+        {
+          "id": "tick",
+          "trigger": "运营",
+          "offsetSec": 3.133,
+          "atSec": 184.733,
+          "atFrame": 5542
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "text": "AI越好用",
+      "emphasis": [],
+      "startSec": 0.0,
+      "endSec": 1.167,
+      "shotId": "s-01",
+      "pageId": "hook"
+    },
+    {
+      "text": "我越不敢辞职",
+      "emphasis": [
+        "不敢辞职"
+      ],
+      "startSec": 1.167,
+      "endSec": 2.533,
+      "shotId": "s-01",
+      "pageId": "hook"
+    },
+    {
+      "text": "我学的是计算机",
+      "emphasis": [],
+      "startSec": 2.533,
+      "endSec": 4.133,
+      "shotId": "s-02",
+      "pageId": "hook"
+    },
+    {
+      "text": "干了两年程序员",
+      "emphasis": [
+        "两年"
+      ],
+      "startSec": 4.133,
+      "endSec": 5.7,
+      "shotId": "s-02",
+      "pageId": "hook"
+    },
+    {
+      "text": "刚毕业那会儿",
+      "emphasis": [],
+      "startSec": 5.7,
+      "endSec": 7.033,
+      "shotId": "s-03",
+      "pageId": "hook"
+    },
+    {
+      "text": "找工作最怕看见一行字",
+      "emphasis": [],
+      "startSec": 7.033,
+      "endSec": 9.3,
+      "shotId": "s-03",
+      "pageId": "hook"
+    },
+    {
+      "text": "要求两年工作经验",
+      "emphasis": [
+        "两年工作经验"
+      ],
+      "startSec": 9.3,
+      "endSec": 11.1,
+      "shotId": "s-03",
+      "pageId": "hook"
+    },
+    {
+      "text": "现在好不容易够两年了",
+      "emphasis": [],
+      "startSec": 11.1,
+      "endSec": 13.333,
+      "shotId": "s-04",
+      "pageId": "hook"
+    },
+    {
+      "text": "反倒不敢轻易换工作了",
+      "emphasis": [
+        "不敢轻易换工作"
+      ],
+      "startSec": 13.333,
+      "endSec": 15.567,
+      "shotId": "s-04",
+      "pageId": "hook"
+    },
+    {
+      "text": "上班的时候",
+      "emphasis": [],
+      "startSec": 15.567,
+      "endSec": 16.7,
+      "shotId": "s-05",
+      "pageId": "hook"
+    },
+    {
+      "text": "我恨不得AI再聪明点",
+      "emphasis": [],
+      "startSec": 16.7,
+      "endSec": 18.967,
+      "shotId": "s-05",
+      "pageId": "hook"
+    },
+    {
+      "text": "最好今天的活儿上午就能帮我干完",
+      "emphasis": [
+        "上午"
+      ],
+      "startSec": 18.967,
+      "endSec": 22.333,
+      "shotId": "s-05",
+      "pageId": "hook"
+    },
+    {
+      "text": "下了班我又想",
+      "emphasis": [],
+      "startSec": 22.333,
+      "endSec": 23.667,
+      "shotId": "s-06",
+      "pageId": "hook"
+    },
+    {
+      "text": "能不能发展得慢一点",
+      "emphasis": [
+        "慢一点"
+      ],
+      "startSec": 23.667,
+      "endSec": 25.7,
+      "shotId": "s-06",
+      "pageId": "hook"
+    },
+    {
+      "text": "好歹再等我挣两年工资",
+      "emphasis": [],
+      "startSec": 25.7,
+      "endSec": 27.933,
+      "shotId": "s-06",
+      "pageId": "hook"
+    },
+    {
+      "text": "可我更想知道哪天离开了这家公司",
+      "emphasis": [],
+      "startSec": 27.933,
+      "endSec": 31.333,
+      "shotId": "s-07",
+      "pageId": "hook"
+    },
+    {
+      "text": "除了再找一家公司",
+      "emphasis": [],
+      "startSec": 31.333,
+      "endSec": 33.133,
+      "shotId": "s-07",
+      "pageId": "hook"
+    },
+    {
+      "text": "我还能靠什么挣钱",
+      "emphasis": [
+        "挣钱"
+      ],
+      "startSec": 33.133,
+      "endSec": 34.933,
+      "shotId": "s-07",
+      "pageId": "hook"
+    },
+    {
+      "text": "我能拿来试的",
+      "emphasis": [],
+      "startSec": 34.933,
+      "endSec": 36.3,
+      "shotId": "s-08",
+      "pageId": "setup"
+    },
+    {
+      "text": "就下班后那点时间",
+      "emphasis": [
+        "下班后"
+      ],
+      "startSec": 36.3,
+      "endSec": 38.1,
+      "shotId": "s-08",
+      "pageId": "setup"
+    },
+    {
+      "text": "趁着还有份工资",
+      "emphasis": [],
+      "startSec": 38.1,
+      "endSec": 39.667,
+      "shotId": "s-09",
+      "pageId": "setup"
+    },
+    {
+      "text": "我想试试用AI做自媒体",
+      "emphasis": [
+        "AI做自媒体"
+      ],
+      "startSec": 39.667,
+      "endSec": 42.133,
+      "shotId": "s-09",
+      "pageId": "setup"
+    },
+    {
+      "text": "可真要开个账号",
+      "emphasis": [],
+      "startSec": 42.133,
+      "endSec": 43.733,
+      "shotId": "s-10",
+      "pageId": "setup"
+    },
+    {
+      "text": "第一条拍什么呢",
+      "emphasis": [
+        "第一条"
+      ],
+      "startSec": 43.733,
+      "endSec": 45.3,
+      "shotId": "s-10",
+      "pageId": "setup"
+    },
+    {
+      "text": "跟着我的视角",
+      "emphasis": [],
+      "startSec": 45.3,
+      "endSec": 46.667,
+      "shotId": "s-11",
+      "pageId": "step-1"
+    },
+    {
+      "text": "我将带你们走完这套流程",
+      "emphasis": [],
+      "startSec": 46.667,
+      "endSec": 49.167,
+      "shotId": "s-11",
+      "pageId": "step-1"
+    },
+    {
+      "text": "正片开始",
+      "emphasis": [
+        "正片开始"
+      ],
+      "startSec": 49.167,
+      "endSec": 50.067,
+      "shotId": "s-11",
+      "pageId": "step-1"
+    },
+    {
+      "text": "我先给自己提了个需求",
+      "emphasis": [],
+      "startSec": 50.067,
+      "endSec": 52.3,
+      "shotId": "s-12",
+      "pageId": "step-1"
+    },
+    {
+      "text": "做个能赚钱的账号",
+      "emphasis": [
+        "能赚钱的账号"
+      ],
+      "startSec": 52.3,
+      "endSec": 54.1,
+      "shotId": "s-12",
+      "pageId": "step-1"
+    },
+    {
+      "text": "这话要是上班的时候听见",
+      "emphasis": [],
+      "startSec": 54.1,
+      "endSec": 56.567,
+      "shotId": "s-13",
+      "pageId": "step-1"
+    },
+    {
+      "text": "我肯定得追着问三句",
+      "emphasis": [
+        "问三句"
+      ],
+      "startSec": 56.567,
+      "endSec": 58.567,
+      "shotId": "s-13",
+      "pageId": "step-1"
+    },
+    {
+      "text": "给谁做",
+      "emphasis": [
+        "给谁"
+      ],
+      "startSec": 58.567,
+      "endSec": 59.267,
+      "shotId": "s-14",
+      "pageId": "step-1"
+    },
+    {
+      "text": "帮忙解决什么问题",
+      "emphasis": [
+        "什么问题"
+      ],
+      "startSec": 59.267,
+      "endSec": 61.067,
+      "shotId": "s-14",
+      "pageId": "step-1"
+    },
+    {
+      "text": "做到什么样算交差",
+      "emphasis": [
+        "交差"
+      ],
+      "startSec": 61.067,
+      "endSec": 62.9,
+      "shotId": "s-14",
+      "pageId": "step-1"
+    },
+    {
+      "text": "这回倒好",
+      "emphasis": [],
+      "startSec": 62.9,
+      "endSec": 63.833,
+      "shotId": "s-15",
+      "pageId": "step-1"
+    },
+    {
+      "text": "提需求的是我",
+      "emphasis": [],
+      "startSec": 63.833,
+      "endSec": 65.2,
+      "shotId": "s-15",
+      "pageId": "step-1"
+    },
+    {
+      "text": "接需求的也是我",
+      "emphasis": [
+        "也是我"
+      ],
+      "startSec": 65.2,
+      "endSec": 66.8,
+      "shotId": "s-15",
+      "pageId": "step-1"
+    },
+    {
+      "text": "给谁做",
+      "emphasis": [],
+      "startSec": 66.8,
+      "endSec": 67.467,
+      "shotId": "s-16",
+      "pageId": "step-2"
+    },
+    {
+      "text": "就给跟我一样想做自媒体",
+      "emphasis": [],
+      "startSec": 67.467,
+      "endSec": 70.0,
+      "shotId": "s-16",
+      "pageId": "step-2"
+    },
+    {
+      "text": "又只有下班才有空的人",
+      "emphasis": [
+        "下班才有空"
+      ],
+      "startSec": 70.0,
+      "endSec": 72.267,
+      "shotId": "s-16",
+      "pageId": "step-2"
+    },
+    {
+      "text": "能帮上什么忙呢",
+      "emphasis": [],
+      "startSec": 72.267,
+      "endSec": 73.833,
+      "shotId": "s-17",
+      "pageId": "step-2"
+    },
+    {
+      "text": "就拿这条视频来说",
+      "emphasis": [],
+      "startSec": 73.833,
+      "endSec": 75.633,
+      "shotId": "s-17",
+      "pageId": "step-2"
+    },
+    {
+      "text": "假如我把第一句话改长两秒",
+      "emphasis": [
+        "改长两秒"
+      ],
+      "startSec": 75.633,
+      "endSec": 78.3,
+      "shotId": "s-17",
+      "pageId": "step-2"
+    },
+    {
+      "text": "配音得重来",
+      "emphasis": [
+        "配音"
+      ],
+      "startSec": 78.3,
+      "endSec": 79.433,
+      "shotId": "s-18",
+      "pageId": "step-2"
+    },
+    {
+      "text": "字幕得跟着挪",
+      "emphasis": [
+        "字幕"
+      ],
+      "startSec": 79.433,
+      "endSec": 80.8,
+      "shotId": "s-18",
+      "pageId": "step-2"
+    },
+    {
+      "text": "后面的画面也得重新对",
+      "emphasis": [
+        "画面"
+      ],
+      "startSec": 80.8,
+      "endSec": 83.067,
+      "shotId": "s-18",
+      "pageId": "step-2"
+    },
+    {
+      "text": "白天改完需求",
+      "emphasis": [],
+      "startSec": 83.067,
+      "endSec": 84.4,
+      "shotId": "s-19",
+      "pageId": "step-2"
+    },
+    {
+      "text": "晚上回来还得改自己的",
+      "emphasis": [
+        "改自己的"
+      ],
+      "startSec": 84.4,
+      "endSec": 86.667,
+      "shotId": "s-19",
+      "pageId": "step-2"
+    },
+    {
+      "text": "可改一个地方",
+      "emphasis": [],
+      "startSec": 86.667,
+      "endSec": 88.033,
+      "shotId": "s-20",
+      "pageId": "step-2"
+    },
+    {
+      "text": "让剩下的跟着一起变",
+      "emphasis": [],
+      "startSec": 88.033,
+      "endSec": 90.067,
+      "shotId": "s-20",
+      "pageId": "step-2"
+    },
+    {
+      "text": "这活儿交给程序干不就行了吗",
+      "emphasis": [
+        "交给程序"
+      ],
+      "startSec": 90.067,
+      "endSec": 93.0,
+      "shotId": "s-20",
+      "pageId": "step-2"
+    },
+    {
+      "text": "我就让AI帮我写代码",
+      "emphasis": [
+        "AI"
+      ],
+      "startSec": 93.0,
+      "endSec": 95.267,
+      "shotId": "s-21",
+      "pageId": "step-3"
+    },
+    {
+      "text": "你看程序员的老毛病又犯了",
+      "emphasis": [
+        "老毛病"
+      ],
+      "startSec": 95.267,
+      "endSec": 97.967,
+      "shotId": "s-21",
+      "pageId": "step-3"
+    },
+    {
+      "text": "本来只想剪一条视频",
+      "emphasis": [
+        "一条视频"
+      ],
+      "startSec": 97.967,
+      "endSec": 99.967,
+      "shotId": "s-22",
+      "pageId": "step-3"
+    },
+    {
+      "text": "结果先给自己做了一套剪视频的工具",
+      "emphasis": [
+        "剪视频的工具"
+      ],
+      "startSec": 99.967,
+      "endSec": 103.5,
+      "shotId": "s-22",
+      "pageId": "step-3"
+    },
+    {
+      "text": "我把文案改好",
+      "emphasis": [],
+      "startSec": 103.5,
+      "endSec": 104.867,
+      "shotId": "s-23",
+      "pageId": "step-3"
+    },
+    {
+      "text": "程序就能按段生成配音",
+      "emphasis": [
+        "按段生成配音"
+      ],
+      "startSec": 104.867,
+      "endSec": 107.133,
+      "shotId": "s-23",
+      "pageId": "step-3"
+    },
+    {
+      "text": "把字幕画面和音效对上再合成一条视频",
+      "emphasis": [
+        "合成"
+      ],
+      "startSec": 107.133,
+      "endSec": 111.0,
+      "shotId": "s-23",
+      "pageId": "step-3"
+    },
+    {
+      "text": "剪完顺不顺",
+      "emphasis": [],
+      "startSec": 111.0,
+      "endSec": 112.133,
+      "shotId": "s-24",
+      "pageId": "step-3"
+    },
+    {
+      "text": "我还得从头看一遍",
+      "emphasis": [
+        "从头看一遍"
+      ],
+      "startSec": 112.133,
+      "endSec": 113.967,
+      "shotId": "s-24",
+      "pageId": "step-3"
+    },
+    {
+      "text": "你现在看的这条视频",
+      "emphasis": [
+        "这条视频"
+      ],
+      "startSec": 113.967,
+      "endSec": 115.967,
+      "shotId": "s-25",
+      "pageId": "step-3"
+    },
+    {
+      "text": "就是我用AI自动剪出来的",
+      "emphasis": [
+        "AI自动剪出来"
+      ],
+      "startSec": 115.967,
+      "endSec": 118.633,
+      "shotId": "s-25",
+      "pageId": "step-3"
+    },
+    {
+      "text": "至于做到什么样算交差",
+      "emphasis": [
+        "交差"
+      ],
+      "startSec": 118.633,
+      "endSec": 120.867,
+      "shotId": "s-26",
+      "pageId": "step-3"
+    },
+    {
+      "text": "你能刷到这条视频",
+      "emphasis": [],
+      "startSec": 120.867,
+      "endSec": 122.667,
+      "shotId": "s-27",
+      "pageId": "step-3"
+    },
+    {
+      "text": "我给自己提的第一个需求",
+      "emphasis": [],
+      "startSec": 122.667,
+      "endSec": 125.133,
+      "shotId": "s-27",
+      "pageId": "step-3"
+    },
+    {
+      "text": "就算完成了一半",
+      "emphasis": [
+        "一半"
+      ],
+      "startSec": 125.133,
+      "endSec": 126.7,
+      "shotId": "s-27",
+      "pageId": "step-3"
+    },
+    {
+      "text": "为什么是一半",
+      "emphasis": [
+        "一半"
+      ],
+      "startSec": 126.7,
+      "endSec": 128.067,
+      "shotId": "s-28",
+      "pageId": "step-4"
+    },
+    {
+      "text": "账号有了",
+      "emphasis": [],
+      "startSec": 128.067,
+      "endSec": 129.0,
+      "shotId": "s-28",
+      "pageId": "step-4"
+    },
+    {
+      "text": "钱能不能挣到我还不知道",
+      "emphasis": [
+        "不知道"
+      ],
+      "startSec": 129.0,
+      "endSec": 131.533,
+      "shotId": "s-28",
+      "pageId": "step-4"
+    },
+    {
+      "text": "以前学编程",
+      "emphasis": [],
+      "startSec": 131.533,
+      "endSec": 132.667,
+      "shotId": "s-29",
+      "pageId": "step-4"
+    },
+    {
+      "text": "是为了找份工作",
+      "emphasis": [
+        "找份工作"
+      ],
+      "startSec": 132.667,
+      "endSec": 134.267,
+      "shotId": "s-29",
+      "pageId": "step-4"
+    },
+    {
+      "text": "现在研究怎么用AI写代码",
+      "emphasis": [
+        "AI写代码"
+      ],
+      "startSec": 134.267,
+      "endSec": 136.9,
+      "shotId": "s-30",
+      "pageId": "step-4"
+    },
+    {
+      "text": "是想让自己有一天",
+      "emphasis": [],
+      "startSec": 136.9,
+      "endSec": 138.667,
+      "shotId": "s-30",
+      "pageId": "step-4"
+    },
+    {
+      "text": "不用那么依赖这份工作",
+      "emphasis": [
+        "依赖"
+      ],
+      "startSec": 138.667,
+      "endSec": 140.867,
+      "shotId": "s-30",
+      "pageId": "step-4"
+    },
+    {
+      "text": "所以我开了这个账号",
+      "emphasis": [
+        "开了这个账号"
+      ],
+      "startSec": 140.867,
+      "endSec": 142.967,
+      "shotId": "s-31",
+      "pageId": "step-4"
+    },
+    {
+      "text": "下一期我打算用AI写代码",
+      "emphasis": [],
+      "startSec": 142.967,
+      "endSec": 145.667,
+      "shotId": "s-32",
+      "pageId": "step-4"
+    },
+    {
+      "text": "做一棵能转起来的立体圣诞树",
+      "emphasis": [
+        "立体圣诞树"
+      ],
+      "startSec": 145.667,
+      "endSec": 148.567,
+      "shotId": "s-32",
+      "pageId": "step-4"
+    },
+    {
+      "text": "从第一句话怎么跟AI说",
+      "emphasis": [],
+      "startSec": 148.567,
+      "endSec": 151.067,
+      "shotId": "s-33",
+      "pageId": "step-4"
+    },
+    {
+      "text": "到最后做出来什么样",
+      "emphasis": [],
+      "startSec": 151.067,
+      "endSec": 153.1,
+      "shotId": "s-33",
+      "pageId": "step-4"
+    },
+    {
+      "text": "哪儿没做好怎么改的我都给你看",
+      "emphasis": [
+        "怎么改"
+      ],
+      "startSec": 153.1,
+      "endSec": 156.267,
+      "shotId": "s-33",
+      "pageId": "step-4"
+    },
+    {
+      "text": "这套自动剪视频的工具",
+      "emphasis": [
+        "自动剪视频"
+      ],
+      "startSec": 156.267,
+      "endSec": 158.533,
+      "shotId": "s-34",
+      "pageId": "step-4"
+    },
+    {
+      "text": "我也会单独拿一期拆开来讲",
+      "emphasis": [
+        "拆开来讲"
+      ],
+      "startSec": 158.533,
+      "endSec": 161.233,
+      "shotId": "s-34",
+      "pageId": "step-4"
+    },
+    {
+      "text": "如果你也想做自媒体",
+      "emphasis": [],
+      "startSec": 161.233,
+      "endSec": 163.233,
+      "shotId": "s-35",
+      "pageId": "outro"
+    },
+    {
+      "text": "第一步卡在哪儿了",
+      "emphasis": [
+        "卡在哪儿"
+      ],
+      "startSec": 163.233,
+      "endSec": 165.033,
+      "shotId": "s-35",
+      "pageId": "outro"
+    },
+    {
+      "text": "不知道拍什么",
+      "emphasis": [
+        "拍什么"
+      ],
+      "startSec": 165.033,
+      "endSec": 166.4,
+      "shotId": "s-36",
+      "pageId": "outro"
+    },
+    {
+      "text": "还是拍完了不会剪",
+      "emphasis": [
+        "不会剪"
+      ],
+      "startSec": 166.4,
+      "endSec": 168.233,
+      "shotId": "s-36",
+      "pageId": "outro"
+    },
+    {
+      "text": "评论区聊聊",
+      "emphasis": [],
+      "startSec": 168.233,
+      "endSec": 169.367,
+      "shotId": "s-36",
+      "pageId": "outro"
+    },
+    {
+      "text": "置顶那三个问题可以先收藏",
+      "emphasis": [
+        "三个问题"
+      ],
+      "startSec": 169.367,
+      "endSec": 172.0,
+      "shotId": "s-37",
+      "pageId": "outro"
+    },
+    {
+      "text": "也转给那个跟你约好一起做账号的朋友",
+      "emphasis": [],
+      "startSec": 172.0,
+      "endSec": 175.767,
+      "shotId": "s-37",
+      "pageId": "outro"
+    },
+    {
+      "text": "AI发展得太快了",
+      "emphasis": [],
+      "startSec": 175.767,
+      "endSec": 177.567,
+      "shotId": "s-38",
+      "pageId": "outro"
+    },
+    {
+      "text": "我也得动起来了",
+      "emphasis": [
+        "动起来"
+      ],
+      "startSec": 177.567,
+      "endSec": 179.167,
+      "shotId": "s-38",
+      "pageId": "outro"
+    },
+    {
+      "text": "工具与流程仅为演示参考",
+      "emphasis": [
+        "演示参考"
+      ],
+      "startSec": 179.167,
+      "endSec": 181.6,
+      "shotId": "s-39",
+      "pageId": "outro"
+    },
+    {
+      "text": "实际效果受素材质量",
+      "emphasis": [],
+      "startSec": 181.6,
+      "endSec": 183.6,
+      "shotId": "s-40",
+      "pageId": "outro"
+    },
+    {
+      "text": "平台规则与运营能力影响",
+      "emphasis": [],
+      "startSec": 183.6,
+      "endSec": 186.067,
+      "shotId": "s-40",
+      "pageId": "outro"
+    },
+    {
+      "text": "不代表收益承诺",
+      "emphasis": [
+        "不代表收益承诺"
+      ],
+      "startSec": 186.067,
+      "endSec": 187.633,
+      "shotId": "s-40",
+      "pageId": "outro"
+    }
+  ],
+  "cover": {
+    "status": "planned",
+    "path": "assets/cover.png",
+    "background": "assets/anime/a01.png",
+    "title": "我不敢辞职了",
+    "titleLines": [
+      "我不敢",
+      "辞职了"
+    ],
+    "kicker": "程序员下班后 01",
+    "subtitle": "AI 越好用，心里越没底",
+    "pills": [
+      "工作两年",
+      "下班做副业",
+      "AI 做视频"
+    ],
+    "note": "沿用 A01，左侧排字，右侧保留蓝发主角的脸与手。确认插画后再合成第 0 帧封面。"
+  },
+  "bgm": {
+    "needed": true,
+    "status": "planned",
+    "path": "assets/bgm.mp3",
+    "tempoBpm": 92,
+    "mood": "开场克制，便签段轻巧，动手后律动增强，结尾留住回车声。无歌词，人声优先。",
+    "sections": [
+      {
+        "pageId": "hook",
+        "note": "开场人声先行，薄合成器铺底。上班用轻快的键盘拍点，下班换成钟表声，最后的反问留白。"
+      },
+      {
+        "pageId": "setup",
+        "note": "收起鼓点，台灯开关带入暖和的音色。"
+      },
+      {
+        "pageId": "step-1",
+        "note": "开盖时轻微上扬，发出审核请求时给一次轻响，回到便签再落三次短音。"
+      },
+      {
+        "pageId": "step-2",
+        "note": "让三次挪动落在同一节奏。说到「自己的」后留口气，转到程序能做什么。"
+      },
+      {
+        "pageId": "step-3",
+        "note": "文件打开后进入轻律动。回看第一镜时建议伴奏让位给人声，「一半」只给单次提示。"
+      },
+      {
+        "pageId": "step-4",
+        "note": "轻一点，别用收款提示音。讲纸树时让高音进来，回到人工尝试与下期约定。"
+      },
+      {
+        "pageId": "outro",
+        "note": "减掉打击乐，留出选择时间。回车落下后只留平稳底音，免责声明完整念完。"
+      }
+    ]
+  },
+  "sfxLibrary": [
+    {
+      "id": "click",
+      "source": "public/sfx/click.wav",
+      "name": "按键"
+    },
+    {
+      "id": "ding",
+      "source": "public/sfx/ding.wav",
+      "name": "轻铃"
+    },
+    {
+      "id": "heartbeat",
+      "source": "public/sfx/heartbeat.wav",
+      "name": "心跳"
+    },
+    {
+      "id": "impact",
+      "source": "public/sfx/impact.wav",
+      "name": "重拍"
+    },
+    {
+      "id": "paper",
+      "source": "public/sfx/paper.wav",
+      "name": "翻纸"
+    },
+    {
+      "id": "pop",
+      "source": "public/sfx/pop.wav",
+      "name": "弹出"
+    },
+    {
+      "id": "riser",
+      "source": "public/sfx/riser.wav",
+      "name": "上扬"
+    },
+    {
+      "id": "stamp",
+      "source": "public/sfx/stamp.wav",
+      "name": "落章"
+    },
+    {
+      "id": "thud",
+      "source": "public/sfx/thud.wav",
+      "name": "闷响"
+    },
+    {
+      "id": "tick",
+      "source": "public/sfx/tick.wav",
+      "name": "轻点"
+    },
+    {
+      "id": "whoosh",
+      "source": "public/sfx/whoosh.wav",
+      "name": "切页"
+    }
+  ],
+  "assetSummary": {
+    "status": "PENDING_ASSETS",
+    "illustrationCount": 10,
+    "sharedDirection": "全组横屏 16:9，1280×720。以账号固定的蓝发小助手与表情表为准，保持头顶小白花、两侧小辫、圆眼黑眼圈、蓝白短袖与牛仔短裤。奶油色绘本纸感，干净墨线和轻水彩阴影。办公室中性日光，家里暖黄台灯。角色、电脑、手指和道具一次画进同一场景。",
+    "avoid": "画面中不写标题、字幕、文字、数字、企业标识、水印、真实代码、账户数据或收益信息。不另加角落头像。脸和关键手势避开右上角与底部字幕区，横幅裁切时优先保住眼睛和关键道具。",
+    "assets": [
+      {
+        "id": "A01",
+        "name": "工位前的迟疑",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a01.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "蓝发主角盯着亮起的显示器，手指停在回车键上方，眉毛微微抬起，嘴角犹豫。桌角有一只橙色马克杯，屏幕只有深浅色行块。",
+        "composition": "斜侧中近景。脸落在画宽约六成、画高四成处，杯和手在中间，左侧墙面低对比。头顶小花避开右上角。",
+        "continuity": "主视觉。封面文字压左侧，横幅和左图裁切均保留眼睛与键盘。上班、下班共用原图，用版式和声音改变含义。",
+        "shotIds": [
+          "s-01",
+          "s-05",
+          "s-06",
+          "s-25"
+        ]
+      },
+      {
+        "id": "A02",
+        "name": "第一次戴上工牌",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a02.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "同一个蓝发主角笑着低头把一张空白工牌挂到胸前，另一手抱着笔记本，窗外一片明亮。",
+        "composition": "平视中景，挂绳和双手构成三角形，胸口工牌在中心。",
+        "continuity": "工牌无企业标识。后面谈到当初学编程时重现，和家中桌面形成对照。",
+        "shotIds": [
+          "s-02",
+          "s-29"
+        ]
+      },
+      {
+        "id": "A03",
+        "name": "手停在鼠标上",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a03.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "蓝发主角缩在椅背里，两手犹豫地停在鼠标和键盘上方，一张折了角的简历搭在桌沿，杯子还冒着热气。",
+        "composition": "从显示器后侧望向主角，眉眼、纸张、手靠近中心，四周留浅色呼吸空间。",
+        "continuity": "沿用工位的橙杯和显示器，简历只画短灰线，不出现公司、姓名或职位。",
+        "shotIds": [
+          "s-04"
+        ]
+      },
+      {
+        "id": "A04",
+        "name": "下班后亮起的台灯",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a04.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "主角刚进家门，肩上还挂着背包，一手拧亮黄铜台灯，一手把钥匙放在桌上。窗外暮蓝，桌上合着一台浅灰笔记本。",
+        "composition": "中远景，暖光形成圆形光池。人物、灯和电脑集中于中部，两侧保留居家细节。",
+        "continuity": "全片从此转到家中，橙杯、左侧台灯和浅灰电脑沿用至结尾。",
+        "shotIds": [
+          "s-08",
+          "s-16"
+        ]
+      },
+      {
+        "id": "A05",
+        "name": "给自己提需求",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a05.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "台灯下，主角俯身摊开一本空白笔记本，笔尖即将碰到一张浅黄便签，后面两张叠放，电脑在远处虚焦。",
+        "composition": "越肩俯拍。三张便签居中，右上露蓝发、白花和半张侧脸，左侧是橙杯，边缘不放关键信息。",
+        "continuity": "在最后一问回到便签，构图接 A06。只画纸张与笔尖，标题后期排版。",
+        "shotIds": [
+          "s-26"
+        ]
+      },
+      {
+        "id": "A06",
+        "name": "甲方和乙方都是我",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a06.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "俯拍同一位主角两只手，一只把黄便签递向右边，另一只拿铅笔准备接。双臂从同一件蓝白短袖伸出，主角苦笑。",
+        "composition": "略高机位，面部和左右手位于画面中间的水平带。桌面没有第二个人。",
+        "continuity": "对照两次返工的笑点，只画一个人、两只手。复用时改横幅构图。",
+        "shotIds": [
+          "s-13",
+          "s-19"
+        ]
+      },
+      {
+        "id": "A07",
+        "name": "下班后做第一条视频",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a07.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "蓝发主角把椅子拉近，卷起袖口盯着电脑敲键盘，三张黄色便签贴在电脑侧边，嘴角带笑。",
+        "composition": "右前方中景，台灯在左，双手靠中间，屏幕只有抽象块状行列。",
+        "continuity": "保持 A04 家中机位关系。强调动手的神态，无可读代码和产品界面。",
+        "shotIds": [
+          "s-30"
+        ]
+      },
+      {
+        "id": "A08",
+        "name": "从头看一遍",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a08.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "主角戴上包耳耳机，左手碰耳罩，右手离开键盘，专心观看电脑，屏幕暖光照亮眼睛。",
+        "composition": "侧面特写，眼睛、耳罩、显示器斜边处于画面中央，背景简洁。",
+        "continuity": "第 24 镜戴耳机复看，第 34 镜回到这张图预告第四期。",
+        "shotIds": [
+          "s-24",
+          "s-34"
+        ]
+      },
+      {
+        "id": "A09",
+        "name": "下一件小作品",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a09.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "蓝发主角把一棵小巧的绿色折纸圣诞树放到掌心，另一只手托着纸星星，窗边灯光映在桌上。",
+        "composition": "桌面近景，树在正中，脸在树后清晰可见，树顶避开横幅裁切。",
+        "continuity": "仅用纸模型表达下期想法，不能当成已经完成的立体程序演示。",
+        "shotIds": [
+          "s-32"
+        ]
+      },
+      {
+        "id": "A10",
+        "name": "这回按下去",
+        "status": "planned",
+        "role": "illustration",
+        "proposedOutput": "assets/anime/a10.png",
+        "width": 1280,
+        "height": 720,
+        "scene": "回到开头的斜侧机位，主角笑着把指尖按在回车键上，眼睛望向屏幕，橙杯和三张便签留在一旁。",
+        "composition": "与 A01 的脸和手位置匹配，手指接触键帽要清楚，屏幕边缘露一点暖光。",
+        "continuity": "开头手指悬停，结尾手指落下。背景仍为家中书桌。",
+        "shotIds": [
+          "s-38"
+        ]
+      },
+      {
+        "id": "R01",
+        "name": "Claude 桌面端审核本期视频脚本（真人录屏，含放大动效）",
+        "status": "ready",
+        "role": "recording",
+        "file": "assets/claudecode-demo.mp4",
+        "stillFrame": "assets/recording/claudecode-in-frame.png",
+        "durationSec": 18.367,
+        "shotIds": [
+          "s-11",
+          "s-12",
+          "s-21",
+          "s-22"
+        ],
+        "note": "整段原素材只读复用：s-11 用第 0 帧静帧（visualAsset），s-12 / s-21 / s-22 用 videoClip 区间播放（scene: screen-recording），s-21/s-22 以 camera 1.14 倍裁掉右侧壁纸。"
+      },
+      {
+        "id": "FX01",
+        "name": "暖色胶片漏光叠层（HyperFrames 烘焙，透明 WebM）",
+        "status": "ready",
+        "role": "fx-overlay",
+        "file": "assets/fx/light-leak-warm.webm",
+        "durationSec": 4.0,
+        "source": "src/hyperframes/organic-light-leak（HyperFrames 目录组件 organic-light-leak-overlay，Apache-2.0）",
+        "shotIds": [
+          "s-11",
+          "s-38"
+        ],
+        "note": "暖色漏光。第 11 镜开盖，第 38 镜回到按键动作。1920×1080 / 30 fps / VP9 alpha。具体入点、强度以各镜 overlay 为准。"
+      },
+      {
+        "id": "FX02",
+        "name": "折纸树画框边缘飘雪",
+        "role": "fx-overlay",
+        "file": "assets/fx/snow-left.webm",
+        "status": "ready",
+        "durationSec": 4.8,
+        "source": "src/hyperframes/snow（HyperFrames 目录 snow，左图遮罩版）",
+        "shotIds": [
+          "s-32"
+        ],
+        "note": "1920×1080 / 30 fps / VP9 alpha。只给左侧插画加稀疏慢雪。按原组件时间线逐帧取位置，CPU 绘制后由 FFmpeg 编码。"
+      }
+    ],
+    "pendingAudioAndCover": [
+      "配音",
+      "背景音乐",
+      "第 0 帧封面"
+    ],
+    "note": "R01 与两条透明效果片已在期目录，录屏切点待预览核对。插画、封面与配乐只登记未来产物。确认前不生图、不配音、不出片。",
+    "recordingIds": [
+      "R01"
+    ],
+    "fxIds": [
+      "FX01",
+      "FX02"
+    ]
+  },
+  "assumptions": [
+    "所有秒数仅供分镜审阅，暂无配音。保留整句转场，电脑开盖、推近跟随该句时长。",
+    "第一句加长两秒是假设。立体圣诞树只作下期预告，不呈现未验证的成品或收入。",
+    "插画、封面和配乐均为待确认的制作计划，素材齐备前不可渲染。",
+    "R01 已登记。取时依据项目现有的 18.367 秒版本，勿与口述的约 23 秒原录屏混用。文件存在，未逐帧核验。审核刚开始，不能暗示审核通过或演示了渲染。",
+    "第 12、13、21–23、25、34 镜待确认口播。保留 script.md 正式原稿与字幕，确认后先改原稿及平台文案，再同步口播与字幕、重排时间。当前不配音、不出片。"
+  ],
+  "registryReview": {
+    "date": "2026-12-22",
+    "cli": "remotion-ui 0.11.2",
+    "scope": "storyboard-only",
+    "catalogEntries": 257,
+    "queries": [
+      "audio",
+      "chat",
+      "code",
+      "compare",
+      "cursor",
+      "data-flow-pipes",
+      "editor",
+      "gantt-timeline",
+      "handwriting-text",
+      "kanban-move",
+      "list",
+      "media-frame",
+      "player",
+      "poll-overlay",
+      "render",
+      "search-results-populate",
+      "sticky",
+      "task",
+      "terminal",
+      "timeline-steps",
+      "timeline",
+      "typing",
+      "video",
+      "window",
+      "workflow"
+    ],
+    "uniqueHits": 51,
+    "inspected": [
+      "audio-scrubber",
+      "chat-to-preview",
+      "code-accordion",
+      "code-diff-wipe",
+      "code-reveal",
+      "data-flow-pipes",
+      "feature-list",
+      "file-tree-reveal",
+      "form-fill-sequence",
+      "gantt-timeline",
+      "handwriting-text",
+      "kanban-move",
+      "live-code-split",
+      "media-frame",
+      "poll-overlay",
+      "search-results-populate",
+      "simulated-cursor",
+      "strikethrough-replace",
+      "terminal-simulator",
+      "timeline-steps"
+    ],
+    "note": "animationPlan 为分镜选型提案，未安装、未接入。component 与 screenText.variant 仍为已登记的基础版式。定稿后先通过 CLI add，核对依赖、帧驱动、字体与安全区，登记后再接入；正式配音后重新校准各节拍。",
+    "screenCaptureReview": {
+      "queries": [
+        "device",
+        "video",
+        "media",
+        "zoom",
+        "screen",
+        "browser"
+      ],
+      "inspected": [
+        "device-mockup-3d",
+        "device-mockup-zoom",
+        "media-frame",
+        "media-sequence",
+        "zoom-pan-frame",
+        "browser-flow"
+      ],
+      "decision": "第 11 镜取 R01 静帧，第 12 镜看 Claude 桌面端 Code 页输入审核请求，第 21 镜看文件树，第 22 镜打开 script.md。实录不叠光效。",
+      "status": "configured_pending_visual_check"
+    },
+    "atmosphereReview": {
+      "remotionUIQueries": [
+        "light",
+        "overlay",
+        "glow"
+      ],
+      "inspected": [
+        "transition-light-leak",
+        "animated-noise-grain",
+        "glow-pulse"
+      ],
+      "hyperFramesCatalog": {
+        "version": "0.10.60",
+        "entries": 452,
+        "selected": [
+          "organic-light-leak-overlay",
+          "snow"
+        ]
+      },
+      "decision": "第 11、38 镜用同一束暖光呼应，第 32 镜为折纸树预告留出文字和主体。实录保持清楚，不叠闪光、脉冲或额外颗粒。",
+      "status": "configured_pending_preview"
+    }
+  },
+  "recordingPlan": {
+    "status": "ready",
+    "source": "本人授权的个人项目录屏（含素材自带的放大/拉远动效）",
+    "file": "assets/claudecode-demo.mp4",
+    "stillFrame": "assets/recording/claudecode-in-frame.png",
+    "notes": "按已有素材记录，使用 1920×1080 / 30fps（1752×1080 / 60fps 原素材等比放大后居中裁去上下壁纸边缘）并保留素材自带的放大镜头，静音。原始文件不做物理切割：第 11/12/21/22 镜共用同一文件，由 Remotion 的 videoClip 区间控制播放（区间时长与镜头时长不一致时自动按 playbackRate 适配）。放大段右侧自带约 118px 桌面壁纸与悬浮按钮，第 21/22 镜用外层 camera（缩放 1.14、中心 x=0.4703）裁掉，目标是只保留应用窗口。",
+    "assets": [
+      {
+        "id": "R01",
+        "title": "Claude 桌面端 Code 页审核本期视频脚本（含放大动效版）",
+        "shotIds": [
+          "s-11",
+          "s-12",
+          "s-21",
+          "s-22"
+        ],
+        "required": true,
+        "status": "ready",
+        "file": "assets/claudecode-demo.mp4",
+        "durationSec": 18.367,
+        "uses": [
+          {
+            "shotId": "s-11",
+            "kind": "still",
+            "sourceSec": 0,
+            "note": "取录屏第 0 帧静帧 assets/recording/claudecode-in-frame.png 贴在 3D 笔记本屏幕，与第 12 镜首帧同帧。"
+          },
+          {
+            "shotId": "s-12",
+            "kind": "video",
+            "sourceRangeSec": [
+              0,
+              6
+            ],
+            "note": "0–6 秒：放大视图里输入「审核一下当前的视频脚本」并发送（源约 4.7 秒），镜头拉回完整窗口。镜头 1.042→1.0 承接第 11 镜 3D 推近。"
+          },
+          {
+            "shotId": "s-21",
+            "kind": "video",
+            "sourceRangeSec": [
+              10.35,
+              15.3
+            ],
+            "note": "10.35–15.3 秒：素材自带推近文件树，展开到 ep-01 露出 script.md、storyboard.md、visual-script.json（源约 13.97 秒完全展开）。外层 camera 1.14 倍裁掉右侧壁纸。"
+          },
+          {
+            "shotId": "s-22",
+            "kind": "video",
+            "sourceRangeSec": [
+              15.3,
+              18.367
+            ],
+            "note": "15.3–18.37 秒：点开 script.md（源约 15.7 秒），放大视图聚焦口播稿开场文案，17.37 秒起镜头拉远回到完整窗口。外层 camera 1.14 倍。"
+          }
+        ]
+      }
+    ],
+    "transition": "第 11 镜推满输入框静帧，第 12 镜以同帧从 1.042 倍回到原幅。第 21、22 镜以相同的 1.14 倍裁切衔接文件树与口播稿。接缝、警告避让和可读性待看片核对。"
+  }
+}

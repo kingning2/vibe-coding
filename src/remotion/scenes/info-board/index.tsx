@@ -72,6 +72,7 @@ export type InfoBoardProps = {
   };
   durationFrames?: number;
   accentColor: string;
+  chapterNoColor?: string;
   surfaceColor: string;
   backgroundColor: string;
   textColor: string;
@@ -122,6 +123,7 @@ export const InfoBoard: React.FC<InfoBoardProps> = ({
   mapFlight,
   durationFrames,
   accentColor,
+  chapterNoColor,
   surfaceColor,
   backgroundColor,
   textColor,
@@ -131,6 +133,7 @@ export const InfoBoard: React.FC<InfoBoardProps> = ({
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const u = width / 1920;
+  const chapterTint = chapterNoColor ?? accentColor;
   const deviceUiOpacity =
     variant === "device" && durationFrames
       ? interpolate(
@@ -357,7 +360,7 @@ export const InfoBoard: React.FC<InfoBoardProps> = ({
   if (variant === "device" && mediaSrc) {
     return (
       <div style={{ width, height, position: "relative", overflow: "hidden", background: backgroundColor, fontFamily: FONT }}>
-        <DeviceMockup3D src={mediaSrc} durationFrames={durationFrames} screenAspect={16 / 9} />
+        <DeviceMockup3D src={mediaSrc} durationFrames={durationFrames} screenAspect={16 / 9} accentColor={accentColor} />
         <div style={{ position: "absolute", left: Math.round(72 * u), top: Math.round(46 * u), maxWidth: Math.round(1100 * u), pointerEvents: "none", zIndex: 5, opacity: deviceUiOpacity }}>
           {kicker ? (
             <div style={{ color: accentColor, fontFamily: MONO, fontSize: Math.round(24 * u), letterSpacing: "0.16em", fontWeight: 700, marginBottom: Math.round(10 * u) }}>
@@ -397,14 +400,14 @@ export const InfoBoard: React.FC<InfoBoardProps> = ({
           {chapterNo ? (
             <div
               style={{
-                color: accentColor,
+                color: chapterTint,
                 fontSize: Math.round(360 * u),
                 fontWeight: 900,
                 lineHeight: 0.82,
                 letterSpacing: "-0.04em",
                 opacity: Math.min(1, noIn * 1.2),
                 transform: `translateY(${(1 - noIn) * 40 * u}px) scale(${0.92 + noIn * 0.08})`,
-                textShadow: `0 0 ${Math.round(60 * u)}px ${accentColor}33`,
+                textShadow: `0 0 ${Math.round(60 * u)}px ${chapterTint}33`,
               }}
             >
               {chapterNo}

@@ -15,6 +15,7 @@ export const MANIFEST_SCENES = [
   "talk-stage",
   "anime-panel",
   "info-board",
+  "screen-recording",
 ] as const;
 export const sceneSchema = z.enum(MANIFEST_SCENES);
 export type SceneName = z.infer<typeof sceneSchema>;
@@ -130,6 +131,82 @@ export const emojisSchema = z
   )
   .min(1);
 
+/**
+ * Digital camera over a screen recording frame. `x`/`y` are the normalized
+ * [0,1] source point kept at the centre of the canvas; `zoom` ≥ 1 magnifies
+ * around it. `videoClip.camera.from` → `to` eases across the whole shot.
+ */
+export const recordingCameraSchema = z
+  .object({
+    x: z.number().min(0).max(1),
+    y: z.number().min(0).max(1),
+    zoom: z.number().min(1),
+  })
+  .passthrough();
+export type RecordingCamera = z.infer<typeof recordingCameraSchema>;
+
+/**
+ * A playback window into a (never physically cut) screen recording. Remotion
+ * plays `[startSec, endSec)` of `src` across the shot's own duration: the
+ * window is time-fitted to the shot (playbackRate = window ÷ shot length).
+ */
+export const videoClipSchema = z
+  .object({
+    src: z.string().min(1),
+    startSec: z.number().min(0),
+    endSec: z.number().positive(),
+    camera: z
+      .object({
+        from: recordingCameraSchema,
+        to: recordingCameraSchema.optional(),
+      })
+      .passthrough()
+      .optional(),
+    muted: z.boolean().optional(),
+  })
+  .passthrough()
+  .refine((clip) => clip.endSec > clip.startSec, {
+    message: "videoClip.endSec 必须大于 startSec",
+  });
+export type VideoClip = z.infer<typeof videoClipSchema>;
+
+/** CSS `mix-blend-mode` choices for a baked effect overlay. */
+export const FX_OVERLAY_BLEND_MODES = [
+  "normal",
+  "screen",
+  "lighten",
+  "soft-light",
+  "overlay",
+  "hard-light",
+  "multiply",
+] as const;
+export type FxOverlayBlendMode = (typeof FX_OVERLAY_BLEND_MODES)[number];
+
+/**
+ * A baked effect clip (rendered by HyperFrames, e.g. a transparent WebM
+ * light leak / grain / ray sweep) laid over one shot. The clip plays at 1×
+ * from `inSec` for at most its own length (`durationSec`) minus the shot's
+ * remaining time; it is the opposite of `videoClip` (which time-fits a
+ * recording to the shot). `atSec` delays the overlay inside the shot.
+ */
+export const fxOverlaySchema = z
+  .object({
+    src: z.string().min(1),
+    /** Seconds after the shot starts before the overlay begins playing. */
+    atSec: z.number().min(0).optional(),
+    /** In-point inside the baked clip (default 0). */
+    inSec: z.number().min(0).optional(),
+    /** Total baked clip length in seconds; the overlay unmounts at clip end. */
+    durationSec: z.number().positive(),
+    opacity: z.number().min(0).max(1).optional(),
+    blendMode: z.enum(FX_OVERLAY_BLEND_MODES).optional(),
+  })
+  .passthrough()
+  .refine((fx) => fx.durationSec > (fx.inSec ?? 0), {
+    message: "overlay.durationSec 必须大于 inSec",
+  });
+export type FxOverlaySpec = z.infer<typeof fxOverlaySchema>;
+
 export const sfxCueSchema = z
   .object({
     id: z.string().min(1),
@@ -177,6 +254,10 @@ export const shotSchema = z
     characterAsset: z.string().min(1).optional(),
     visual: z.string().default(""),
     visualAsset: z.string().min(1).optional(),
+    /** Screen-recording playback window (scene `screen-recording`). */
+    videoClip: videoClipSchema.optional(),
+    /** Baked effect overlay (HyperFrames-rendered clip) laid over the shot. */
+    overlay: fxOverlaySchema.optional(),
     sfx: z.array(sfxCueSchema).optional(),
     /** Legacy per-shot top-right code; new episodes set the global `manifest.code` instead. */
     code: z.string().min(1).optional(),
@@ -220,6 +301,8 @@ export const sectionSchema = z
     characterAsset: z.string().min(1).optional(),
     visual: z.string().default(""),
     visualAsset: z.string().min(1).optional(),
+    videoClip: videoClipSchema.optional(),
+    overlay: fxOverlaySchema.optional(),
     sfx: z.array(sfxCueSchema).optional(),
     code: z.string().min(1).optional(),
     chapterNo: z.string().min(1).optional(),
@@ -348,8 +431,13 @@ export const themeSchema = z
     motion: z
       .object({
         pace: z.string(),
-        defaultTransition: z.string(),
-        maxTransitionFrames: z.number().int().min(0),
+        // Rule: every page switch must be a smooth frame-driven transition
+        // (never a hard cut). "mixed" = cross-dissolve + subtle scale/slide,
+        // "fade" = pure cross-dissolve, "slide-up" = fade + rise. "cut" is rejected.
+        defaultTransition: z.enum(["mixed", "fade", "slide-up"]),
+        // At least 8 frames (~0.27s @30fps); the renderer also enforces a
+        // 0.45s overlap floor so short themes cannot turn into hard cuts.
+        maxTransitionFrames: z.number().int().min(8),
       })
       .passthrough(),
   })
@@ -363,6 +451,8 @@ export const resolvedAssetsSchema = z.object({
   visualSrcs: z.record(z.string(), z.string()),
   /** section or shot id → path inside public/ for characterAsset (pose override). */
   characterSrcs: z.record(z.string(), z.string()),
+  /** section/shot id → path inside public/ for videoClip.src and `<id>:overlay` → overlay.src. */
+  videoSrcs: z.record(z.string(), z.string()).default({}),
   /** theme.fixedAssets.character → path inside public/, when staged. */
   characterSrc: z.string().nullable(),
 });

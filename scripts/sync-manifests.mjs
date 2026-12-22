@@ -326,6 +326,7 @@ export function syncManifests({ rootDir = DEFAULT_ROOT, quiet = false } = {}) {
         assetSrcs: {},
         visualSrcs: {},
         characterSrcs: {},
+        videoSrcs: {},
         characterSrc: null,
       };
 
@@ -407,12 +408,21 @@ export function syncManifests({ rootDir = DEFAULT_ROOT, quiet = false } = {}) {
         if (section.characterAsset) {
           stageFile(section.characterAsset, resolved.characterSrcs, section.id);
         }
+        if (section.videoClip?.src) {
+          stageFile(section.videoClip.src, resolved.videoSrcs, section.id);
+        }
         for (const shot of section.shots ?? []) {
           if (shot.visualAsset) {
             stageFile(shot.visualAsset, resolved.visualSrcs, shot.id);
           }
           if (shot.characterAsset) {
             stageFile(shot.characterAsset, resolved.characterSrcs, shot.id);
+          }
+          if (shot.videoClip?.src) {
+            stageFile(shot.videoClip.src, resolved.videoSrcs, shot.id);
+          }
+          if (shot.overlay?.src) {
+            stageFile(shot.overlay.src, resolved.videoSrcs, `${shot.id}:overlay`);
           }
         }
       }

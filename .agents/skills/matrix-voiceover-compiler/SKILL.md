@@ -1,6 +1,6 @@
 ---
 name: matrix-voiceover-compiler
-description: 多账号短视频矩阵口播母版与固定类型子 Agent 派生器。先维护四层爆款口播通用母版，再按账号定位、平台调性、受众与风控边界拆解生成固定类型子 Agent 提示词（SKILL.md/Prompt），并落盘为 accounts/<slug>/AGENTS.md + theme.json（含账号固定资产：人物小人 character + TTS 音色，全期统一）+ episodes/；也可把任意新素材（长故事/成片字幕/案件通报）先走 references/styles/ 风格库选风格（可用风格≥2 时必须先让用户选），再按所选风格骨架拆解重写为爆款口播脚本（当前风格 viral-breakdown·悬念互动版：约 6 分钟；钩子层→筹备层→干货层四步法→收尾层+自查清单，每步悬念提问 + 评论区互动）。适用于建号、矩阵换皮、拆解重写反诈/AI工作流/工具测评等固定账号类型口播稿。
+description: 多账号短视频矩阵口播母版与固定类型子 Agent 派生器。先维护四层爆款口播通用母版，再按账号定位、平台调性、受众与风控边界拆解生成固定类型子 Agent 提示词（SKILL.md/Prompt），并落盘为 accounts/<slug>/AGENTS.md + theme.json（含账号固定资产：人物小人 character + TTS 音色，全期统一）+ episodes/；也可把任意新素材（长故事/成片字幕/案件通报）先走 references/styles/ 风格库选风格（可用风格≥2 时必须先让用户选），再按所选风格骨架拆解重写为爆款口播脚本（当前风格 viral-breakdown·悬念互动版：篇幅按单期需求确定；钩子层→筹备层→干货层四步法→收尾层+自查清单，每步悬念提问 + 评论区互动）。适用于建号、矩阵换皮、拆解重写反诈/AI工作流/工具测评等固定账号类型口播稿。
 ---
 
 # Matrix Voiceover Compiler
@@ -34,6 +34,10 @@ description: 多账号短视频矩阵口播母版与固定类型子 Agent 派生
 - 未选定写 `"status": "unset"` 并留空其余字段，**禁止编造 id / voiceId / 路径或随机选**；任一 `status != "set"` 时禁止生成对应配音 / 角色画面，先向用户确认并回填 `theme.json`。
 - 变更仅按用户明确要求改账号级 `theme.json`（并同步账号 `AGENTS.md` 3.6 记录）；禁止单期 manifest / `.tsx` 覆盖或每期更换。细则见 `references/fixed-assets.md`。
 
+### 阶段二附加：账号专用 skill 归属（放账号目录）
+- 根 `.agents/skills/` 只保留本基类 `matrix-voiceover-compiler` 与通用检索工具（`hyperframes-registry`、`remotionui-agent`）；**账号专用 skill（写作手法、页面脚本编译器）一律放所属账号目录** `accounts/<slug>/skills/<name>/SKILL.md`（例：`accounts/ai-video-tutorial/skills/matrix-growth-voiceover-compiler/`、`accounts/anti-fraud/skills/matrix-page-script-compiler/`），不放根目录，也不为单个账号修改本基类。
+- 账号专用 skill 继承本基类的四层母版与合规词库，只承载该账号的锁定模板 / 写作手法 / 页面脚本与样例；根目录不新增账号专用 skill。
+
 ### 阶段三：素材拆解与重写（Breakdown → Rewrite）
 当用户的请求是“拆解 / 重写 / 改写这个文案”，或直接丢来一段成片字幕稿、长故事、案件通报要求转成口播脚本时：
 - **先选风格（多风格门）**：读 `references/styles/README.md` 的「可用风格」表。
@@ -63,6 +67,7 @@ description: 多账号短视频矩阵口播母版与固定类型子 Agent 派生
 - **配音友好**：短句为主、动词靠前、信息密度高，适配真人或 TTS 断句；口播句子带自然标点，字幕去标点、每条 ≤20 字。
 - **合规克制**：涉及灰产、违规、敏感词时以揭露、拆解、风控视角表达，不提供可执行作恶教程。
 - **母子强对齐**：派生出的子 Agent 必须能反推回同一套四层骨架。
+- **踩坑记录**：写稿 / 审稿 / 建号中踩到的坑（校验规则、模板歧义、平台规则、工具链）开工前先读根 `PITFALLS.md` 与 `accounts/<slug>/PITFALLS.md`，当次任务结束前追加到对应文件（通用写根，账号专属写账号文件），只增不删，格式见根 `PITFALLS.md`。
 
 ### 口播写法准则（v12 悬念互动版，通用；账号 `AGENTS.md` 或所选风格文件更严格者优先）
 
@@ -72,7 +77,7 @@ description: 多账号短视频矩阵口播母版与固定类型子 Agent 派生
 - **人称**：故事统一第三人称「他」，人物随出场交代身份；「你」只用于互动、反问和防骗提醒。
 - **正片转场句**：筹备层全部说完后，正文首镜固定「跟着我的视角，我将带你们走进这个套路，正片开始。」（全片仅一次，页面脚本中对应 `info-board/device` 3D 笔记本转场，屏幕图与下一镜 `anime-panel/full` 同图）。
 - **内部术语不上屏**：钩子 / 悬念 / 筹备 / 干货 / 收尾 / 转折 / 分镜等内部结构词和脚本批注（引用块）只留在制作文档，严禁写进 `screenText` 等屏上文案。
-- **目标时长约 6 分钟**（5.5–6.5 分钟，有效口播约 1500–1700 字），四步篇幅均衡；保留事实锚点，不改事实、不编数字。
+- **篇幅按单期确定**：本期明确给出时长或字数时按要求写作和校验。未指定则按信息量和口播节奏安排详略，不预设总时长、总字数或每步字数，不因篇幅单独阻断。字数与时长估算仅供参考，实际时长以配音为准。保留事实锚点，不改事实、不编数字。
 - **唯一文案源**：`script.md`；改文案先改 `script.md` 并经用户确认，再同步 `visual-script.json`（shots 拼接逐字一致）；画面素材优先复用已有，TTS 按镜头文本 hash 缓存只重生成改动镜头（见 page-script-compiler runbook）。
 - **平台发布文案（随 `script.md` 一并生成）**：每次生成或修改 `script.md`，都在文末附 `## 附：平台发布文案（不朗读 · 不进入配音与时间轴）`，按账号 `AGENTS.md` 平台清单逐平台输出（默认至少 抖音 / 小红书 / 视频号；账号平台表列了 YouTube Shorts 等其他平台也一并补齐），每个平台给出 **标题 / 正文 / 标签** 三件套，并另附 **首评（发布后置顶）**——可直接整段复制的首条评论（一句引入 + 4–6 条编号清单，可复用附录自查清单 + 一句互动提问 + 固定免责声明）；正文末尾原样附账号固定免责声明，同样过 3.4/词库合规（BLOCK 清零、无 WARN 未改写），不写内部结构术语与脚本批注，不朗读、不写入 `visual-script.json` / `manifest.json`。
 
@@ -100,7 +105,7 @@ description: 多账号短视频矩阵口播母版与固定类型子 Agent 派生
 
 **slug 规则**：小写 kebab-case（如 `anti-fraud`、`ai-commerce`、`tool-review`）。
 
-- **下游交接**：口播 `script.md` 确认落盘后，若用户需要画面 / 分镜 / manifest，转入 `.agents/skills/matrix-page-script-compiler/SKILL.md`（读 `script.md` + `theme.json` + 账号 `AGENTS.md`，产出 `visual-script.json` 与编译后的 `manifest.json`）。后续改稿同样先改 `script.md` 并确认，再同步 `visual-script.json`；TTS 分段按镜头文本 hash 缓存于 `accounts/<slug>/episodes/<episode-id>/cache/`，只重生成改动镜头，画面素材优先复用已有。
+- **下游交接**：口播 `script.md` 确认落盘后，若用户需要画面 / 分镜 / manifest，转入 `accounts/anti-fraud/skills/matrix-page-script-compiler/SKILL.md`（读 `script.md` + `theme.json` + 账号 `AGENTS.md`，产出 `visual-script.json` 与编译后的 `manifest.json`）。后续改稿同样先改 `script.md` 并确认，再同步 `visual-script.json`；TTS 分段按镜头文本 hash 缓存于 `accounts/<slug>/episodes/<episode-id>/cache/`，只重生成改动镜头，画面素材优先复用已有。
 
 **已有目录处理**：先读取现有 `AGENTS.md` / `theme.json` / `episodes/`；增量更新映射章节，保留用户手改项与既有期数；不得静默覆盖或删除。
 

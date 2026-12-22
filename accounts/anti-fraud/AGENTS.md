@@ -1,6 +1,6 @@
 # AGENTS.md — 反诈 / 黑灰产揭露（anti-fraud）
 
-> 本文件由 `matrix-voiceover-compiler` 生成，作用域为 `accounts/anti-fraud/` 及其全部子目录（含 `episodes/`）。在本目录内生成或修改脚本、manifest、素材与 Remotion 代码时，必须同时遵守本文件与仓库根 `AGENTS.md`：根 `AGENTS.md` 的 Remotion / RemotionUI / manifest 硬约束继续有效，本文件追加该账号类型的创作与合规约束；两者冲突时，以更严格者为准。
+> 本文件由 `matrix-voiceover-compiler` 生成，作用域为 `accounts/anti-fraud/` 及其全部子目录（含 `episodes/`、`skills/matrix-page-script-compiler/`）。在本目录内生成或修改脚本、manifest、素材与 Remotion 代码时，必须同时遵守本文件与仓库根 `AGENTS.md`：根 `AGENTS.md` 的 Remotion / RemotionUI / manifest 硬约束继续有效，本文件追加该账号类型的创作与合规约束；两者冲突时，以更严格者为准。
 
 ## 1. 账号类型档案
 
@@ -94,7 +94,7 @@
 - **TTS 音色（tts）**：`fixedAssets.tts { provider, model, voiceId, name, speed, status }`。当前绑定：`doubao`（豆包语音合成 2.0）/ `doubao-seed-tts-2.0` / `zh_male_m191_uranus_bigtts`（云舟 2.0，通用场景男声·S2S 主打音色；2026-12-21 用户试听后确认，替换原刘飞 2.0）/ `speed: 1.0`，`status: "set"`；生成脚本 `scripts/generate-voiceover-doubao.mjs`（Agent Plan 共用 `ARK_API_KEY`，经 `scripts/doubao_tts.py` WebSocket 接口逐镜头合成）。
 - **阻断**：任一 `status` 不为 `"set"` 时，禁止生成对应配音或角色画面，先向用户确认选型并回填 `theme.json`；不得编造 id / voiceId / 路径或随机选择。
 - **变更**：仅按用户明确要求改账号级 `theme.json`（并同步本节记录），对之后新期数生效；不得在单期 manifest 或 `.tsx` 中覆盖。
-- **v12 出片流程**：新会话按 `.agents/skills/matrix-page-script-compiler/references/v12-production-runbook.md` 执行（原始口播 → 7 页多镜 `visual-script.json` → 动漫插画/静态图/封面 → `node scripts/build-episode.mjs anti-fraud <episode-id>` 一键出片）；成片 1920x1080 / 30fps / 约 6 分钟（5.5–6.5 分钟），含云舟 2.0 配音、BGM、SFX、第 0 帧隐藏封面。`script.md` 是唯一文案源（先改它并经确认，再同步 `visual-script.json`）；TTS 分段按文本 hash 缓存在 `episodes/<episode-id>/cache/`（已 gitignore、长期保留不删），改文案只重生成改动镜头；画面素材优先复用期目录已有文件，确实没有再生成。
+- **v12 出片流程**：新会话按 `accounts/anti-fraud/skills/matrix-page-script-compiler/references/v12-production-runbook.md` 执行（原始口播 → 7 页多镜 `visual-script.json` → 动漫插画/静态图/封面 → `node scripts/build-episode.mjs anti-fraud <episode-id>` 一键出片）；成片 1920x1080 / 30fps / 约 6 分钟（5.5–6.5 分钟），含云舟 2.0 配音、BGM、SFX、第 0 帧隐藏封面。`script.md` 是唯一文案源（先改它并经确认，再同步 `visual-script.json`）；TTS 分段按文本 hash 缓存在 `episodes/<episode-id>/cache/`（已 gitignore、长期保留不删），改文案只重生成改动镜头；画面素材优先复用期目录已有文件，确实没有再生成。
 - 细则见 `.agents/skills/matrix-voiceover-compiler/references/fixed-assets.md`。
 
 ### 3.7 口播文案写法（v12 悬念互动版）
@@ -121,8 +121,9 @@
 6. **合规闸门**：写或改 manifest 中的口播文案前，先按第 3.4 节与 `.agents/skills/matrix-voiceover-compiler/references/compliance-rules.md` 自检；BLOCK 清零，WARN 已改写或标记人工复核。
 7. **假设显式化**：补齐的默认值、未核实数字、测试条件与样本，必须写入该期 manifest 的 `assumptions[]`，不得伪装成事实。
 8. **统一出片入口**：只用 `scripts/render-episode.mjs` 读取该期 `manifest.json` 渲染，输出到 `episodes/<episode-id>/out/final.mp4`；不得另写渲染脚本，不得把输出路径或 `theme.json` 路径硬编码进组件。
-9. **交付验证**：`npx tsc --noEmit` 通过 → 用统一入口渲染 → 抽查至少 3 个关键帧（开头钩子、中段高潮、结尾 CTA）→ 报告 `PASS / WARN / BLOCK`、输出路径、总帧数与时长。
+9. **交付验证**：`npx tsc --noEmit` 通过 → 用统一入口渲染 → 抽查至少 3 个关键帧（开头钩子、中段高潮、结尾 CTA）→ 另在镜切点前后抽帧确认是交叉溶解过渡、无硬切（页面切换禁止硬切，规则见根 `AGENTS.md` 硬约束第 8 条）→ 报告 `PASS / WARN / BLOCK`、输出路径、总帧数与时长。
 10. **固定资产复用**：生成配音（voiceover）与人物小人图层前，必须读 `accounts/anti-fraud/theme.json` → `fixedAssets`（`character` / `tts`）；任一 `status` 不为 `"set"` 即阻断询问。全期统一复用，禁止每期另选或在 manifest / `.tsx` 硬编码音色 id、voiceId 或角色路径。
+11. **踩坑记录（PITFALLS）**：每期写稿、分镜、素材、配音、编译、渲染、QA 开工前先读根 `PITFALLS.md` 与本账号 `accounts/anti-fraud/PITFALLS.md`；过程中踩到的坑（报错、返工、与预期不符、校验 / 工具 / 平台陷阱）在当次任务结束前追加到对应文件（通用工具链坑写根，账号专属坑写本账号文件），只增不删，写清「现象 / 原因 / 解决 / 防再踩」；不要重复记录已有条目。
 
 ### episodes 目录约定
 

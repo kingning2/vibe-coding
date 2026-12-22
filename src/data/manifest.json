@@ -6207,6 +6207,7 @@
           "s-o6": "episodes/anti-fraud/ep-01/assets/anime/h8.png"
         },
         "characterSrcs": {},
+        "videoSrcs": {},
         "characterSrc": "fixed-assets/anti-fraud/hero-anime.png"
       },
       "compositionId": "anti-fraud--ep-01",
@@ -12395,6 +12396,7 @@
           "s-o4": "episodes/anti-fraud/ep-02/assets/anime/b4-5.png"
         },
         "characterSrcs": {},
+        "videoSrcs": {},
         "characterSrc": "fixed-assets/anti-fraud/hero-anime.png"
       },
       "compositionId": "anti-fraud--ep-02",
